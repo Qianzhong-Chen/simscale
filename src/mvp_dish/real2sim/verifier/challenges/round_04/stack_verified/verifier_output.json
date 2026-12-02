@@ -1,0 +1,76 @@
+{
+  "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/stack_verified/two_object_stack.mp4",
+  "old_strict_validation_passed": null,
+  "status": "pass",
+  "confidence": "provisional",
+  "objects": [
+    {
+      "asset": "marble_smoky_tumbler",
+      "instance_id": "marble_smoky_tumbler",
+      "checks": {
+        "inside_bin": {
+          "status": "pass",
+          "evidence": "Isaac settled state and exact compiled mesh footprint",
+          "note": "visual_containment=yes"
+        },
+        "released": {
+          "status": "pass",
+          "evidence": "sim_gripper_distance_proxy",
+          "note": ""
+        },
+        "stable": {
+          "status": "pass",
+          "evidence": "sim_two_second_dwell",
+          "note": ""
+        },
+        "functional_orientation": {
+          "status": "pass",
+          "evidence": "sim_final_quaternion_and_declared_functional_axis",
+          "note": "functional_up_cosine=0.685"
+        },
+        "supported": {
+          "status": "pass",
+          "evidence": "Isaac settled state and exact compiled mesh footprint",
+          "note": ""
+        }
+      },
+      "status": "pass"
+    },
+    {
+      "asset": "white_marble_blue_bowl",
+      "instance_id": "white_marble_blue_bowl",
+      "checks": {
+        "inside_bin": {
+          "status": "pass",
+          "evidence": "sim_rotated_local_bounds_vs_nominal_bin_rectangle",
+          "note": ""
+        },
+        "released": {
+          "status": "pass",
+          "evidence": "sim_gripper_distance_proxy",
+          "note": ""
+        },
+        "stable": {
+          "status": "pass",
+          "evidence": "sim_two_second_dwell",
+          "note": ""
+        },
+        "functional_orientation": {
+          "status": "pass",
+          "evidence": "sim_final_quaternion_and_declared_functional_axis",
+          "note": "functional_up_cosine=1.000"
+        },
+        "supported": {
+          "status": "pass",
+          "evidence": "Isaac settled state and exact compiled mesh footprint",
+          "note": ""
+        }
+      },
+      "status": "pass"
+    }
+  ],
+  "execution_diagnostics": [],
+  "limits": [
+    "support based on visual review, not measured contact graph"
+  ]
+}

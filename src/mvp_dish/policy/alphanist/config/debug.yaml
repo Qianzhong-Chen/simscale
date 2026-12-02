@@ -1,0 +1,20 @@
+base: train.yaml
+model_name: debug_alphanist_pointcloud_sgs
+env:
+  assets_assignment: assets_assignment/debug_plates_bins_reach.json
+  num_envs: 6
+  episode_seconds: 5
+curriculum:
+  bank: /nfs_us/david_chen/real2sim2real_data/alphanist_reset_bank/delivery_single_dish/debug_reset_bank_all_plates_bins_reach.pt
+  entries_per_pair_arm: 1
+  max_generation_attempts: 6
+training:
+  total_updates: 100
+  init_checkpoint: null  # debug runs never start from the production checkpoint in train.yaml
+checkpoint:
+  every_updates: 50
+wandb:
+  mode: disabled
+evaluation:
+  every_updates: 0
+  trajectories: 4

@@ -1,0 +1,214 @@
+{
+  "selected_episode_ids": [
+    "episode_0197f5af-39da-7ece-814a-3a12e5d875e8",
+    "episode_0197f7b4-abd7-7e21-aa80-64cc3e8ddd4e",
+    "episode_0198111d-561e-7e36-bc24-83f9b7af2e78",
+    "episode_0199d3de-16c4-7671-9e54-37dfb4ba5e5e",
+    "episode_0199d4ee-3acb-7f8e-8a29-7bb4d53f5a48"
+  ],
+  "asset_count": 20,
+  "all_pass": true,
+  "assets": [
+    {
+      "asset": "blue_floral_small_bowl",
+      "class_id": "bowl",
+      "material": "porcelain",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.19419999420642853,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "cream_blue_round_plate",
+      "class_id": "plate_shallow",
+      "material": "porcelain",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.5454000234603882,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "yellow_flower_bowl",
+      "class_id": "bowl",
+      "material": "porcelain",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.2257000058889389,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "fruit_graphic_plate",
+      "class_id": "plate_shallow",
+      "material": "porcelain",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.5501000285148621,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "pale_yellow_mug",
+      "class_id": "mug",
+      "material": "ceramic",
+      "colliders": 90,
+      "meshes": 93,
+      "mass_kg": 0.23389999568462372,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "white_round_bowl",
+      "class_id": "bowl",
+      "material": "ceramic",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.23739999532699585,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "olive_translucent_cup",
+      "class_id": "cup",
+      "material": "plastic",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.056699998676776886,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "speckled_cream_plate",
+      "class_id": "plate_shallow",
+      "material": "ceramic",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.28940001130104065,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "sky_blue_plate",
+      "class_id": "plate_shallow",
+      "material": "plastic",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.12620000541210175,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "orange_square_dish",
+      "class_id": "plate_square",
+      "material": "plastic",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.11460000276565552,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "taupe_tumbler",
+      "class_id": "cup",
+      "material": "ceramic",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.22499999403953552,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "ivory_small_bowl",
+      "class_id": "bowl",
+      "material": "ceramic",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.21089999377727509,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "cream_deep_dish",
+      "class_id": "plate_deep",
+      "material": "ceramic",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.5778999924659729,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "black_glaze_bowl",
+      "class_id": "bowl",
+      "material": "ceramic",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.262800008058548,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "rose_handle_mug",
+      "class_id": "mug",
+      "material": "ceramic",
+      "colliders": 90,
+      "meshes": 93,
+      "mass_kg": 0.23430000245571136,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "blue_ornate_saucer",
+      "class_id": "plate_shallow",
+      "material": "porcelain",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.3352000117301941,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "white_square_platter",
+      "class_id": "plate_square",
+      "material": "ceramic",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.5286999940872192,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "turquoise_dot_plate",
+      "class_id": "plate_shallow",
+      "material": "ceramic",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.41589999198913574,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "red_lettered_plate",
+      "class_id": "plate_shallow",
+      "material": "porcelain",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.4918000102043152,
+      "source_trace": true,
+      "passes_static_audit": true
+    },
+    {
+      "asset": "gold_glaze_bowl",
+      "class_id": "bowl",
+      "material": "ceramic",
+      "colliders": 72,
+      "meshes": 74,
+      "mass_kg": 0.27570000290870667,
+      "source_trace": true,
+      "passes_static_audit": true
+    }
+  ],
+  "distinct_from_old_pilot": true
+}

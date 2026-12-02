@@ -1,0 +1,356 @@
+{
+  "source_manifest": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/full_asset_walkaround/manifest.json",
+  "archived_compiled_assets": [
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/method_b/assets/blue_cyan_handled_cup.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_02/method_b/assets/blue_cyan_handled_cup.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/method_b/assets/blue_square_floral_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_02/method_b/assets/blue_square_floral_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/method_b/assets/olive_copper_cup.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_02/method_b/assets/olive_copper_cup.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/method_b/assets/olive_pale_rim_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_02/method_b/assets/olive_pale_rim_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/method_b/assets/red_gray_handled_mug.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_02/method_b/assets/red_gray_handled_mug.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/method_b/assets/stone_orange_bowl.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_02/method_b/assets/stone_orange_bowl.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/method_b/assets/stone_white_square_dish.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_02/method_b/assets/stone_white_square_dish.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/method_b/bins/source_bin_01_green_open_tray.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_02/method_b/bins/source_bin_01_green_open_tray.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/method_b/bins/source_bin_02_white_rounded_tub.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_02/method_b/bins/source_bin_02_white_rounded_tub.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/method_b/bins/source_bin_03_orange_slotted_basket.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_02/method_b/bins/source_bin_03_orange_slotted_basket.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/method_b/bins/source_bin_04_orange_slotted_basket.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_02/method_b/bins/source_bin_04_orange_slotted_basket.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/method_b/bins/source_bin_05_brown_translucent_tub.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_02/method_b/bins/source_bin_05_brown_translucent_tub.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_a/assets/gray_fluted_white_bowl.usdc",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_a/assets/gray_fluted_white_bowl.usdc"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_a/assets/gray_orange_woven_square.usdc",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_a/assets/gray_orange_woven_square.usdc"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_a/assets/gray_yellow_woven_plate.usdc",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_a/assets/gray_yellow_woven_plate.usdc"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_a/assets/leaf_green_flower_cup.usdc",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_a/assets/leaf_green_flower_cup.usdc"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_a/assets/white_beige_woven_plate.usdc",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_a/assets/white_beige_woven_plate.usdc"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/assets/blue_table_deep_bowl.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/assets/blue_table_deep_bowl.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/assets/gray_fluted_white_bowl.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/assets/gray_fluted_white_bowl.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/assets/gray_teal_scallop_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/assets/gray_teal_scallop_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/assets/jasper_blue_spotted_scallop.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/assets/jasper_blue_spotted_scallop.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/assets/leaf_green_flower_cup.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/assets/leaf_green_flower_cup.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/assets/marble_yellow_sunflower_dish.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/assets/marble_yellow_sunflower_dish.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/assets/slate_blue_flat_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/assets/slate_blue_flat_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/assets/white_blue_lettered_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/assets/white_blue_lettered_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/assets/white_small_flower_dish.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/assets/white_small_flower_dish.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/assets/white_tan_cup.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/assets/white_tan_cup.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/assets/wood_pink_floral_mug.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/assets/wood_pink_floral_mug.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/assets/wood_red_metal_cup.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/assets/wood_red_metal_cup.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/bins/source_bin_01_blue_open_tub.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/bins/source_bin_01_blue_open_tub.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_20/method_b/bins/source_bin_02_red_shallow_tray.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/hybrid_batch_20/method_b/bins/source_bin_02_red_shallow_tray.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/bins/material_trials/bin_02_opaque_pale_trial.usdc",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_a/bins/material_trials/bin_02_opaque_pale_trial.usdc"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/leaf_blue_floral_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/leaf_blue_floral_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/leaf_blue_split_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/leaf_blue_split_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/leaf_brown_rim_dish.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/leaf_brown_rim_dish.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/leaf_fruit_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/leaf_fruit_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/marble_blue_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/marble_blue_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/marble_red_handled_cup.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/marble_red_handled_cup.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/marble_smoky_tumbler.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/marble_smoky_tumbler.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/marble_white_deep_dish.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/marble_white_deep_dish.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/speckled_black_radial_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/speckled_black_radial_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/speckled_blue_split_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/speckled_blue_split_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/speckled_teal_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/speckled_teal_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/speckled_yellow_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/speckled_yellow_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/white_marble_black_bowl.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/white_marble_black_bowl.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/white_marble_blue_bowl.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/white_marble_blue_bowl.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/white_marble_orange_bowl.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/white_marble_orange_bowl.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/white_marble_yellow_saucer.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/white_marble_yellow_saucer.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/wood_brown_rim_dish.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/wood_brown_rim_dish.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/wood_fruit_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/wood_fruit_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/wood_pale_split_plate.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/wood_pale_split_plate.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/assets/wood_small_floral_bowl.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/assets/wood_small_floral_bowl.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/bins/source_bin_01_yellow_shallow_tray.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/bins/source_bin_01_yellow_shallow_tray.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/bins/source_bin_02_white_deep_tub.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/bins/source_bin_02_white_deep_tub.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/bins/source_bin_03_green_shallow_tray.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/ab_test/team_b/bins/source_bin_03_green_shallow_tray.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/assets/objects/real2sim/bins/source_bin_01.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/assets/objects/real2sim/bins/source_bin_01.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/assets/objects/real2sim/bins/source_bin_02.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/assets/objects/real2sim/bins/source_bin_02.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/assets/objects/real2sim/bins/source_bin_03.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/assets/objects/real2sim/bins/source_bin_03.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/assets/objects/real2sim/bins/source_bin_04.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/assets/objects/real2sim/bins/source_bin_04.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/assets/objects/real2sim/bins/source_bin_05.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/assets/objects/real2sim/bins/source_bin_05.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/assets/objects/real2sim/bins/source_bin_06.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/assets/objects/real2sim/bins/source_bin_06.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/assets/objects/real2sim/bins/source_bin_07.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/assets/objects/real2sim/bins/source_bin_07.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/assets/objects/real2sim/bins/source_bin_08.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/assets/objects/real2sim/bins/source_bin_08.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/assets/objects/real2sim/bins/source_bin_09.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/assets/objects/real2sim/bins/source_bin_09.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/assets/objects/real2sim/bins/source_bin_10.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/assets/objects/real2sim/bins/source_bin_10.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/black_glaze_bowl_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/black_glaze_bowl_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/blue_floral_small_bowl_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/blue_floral_small_bowl_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/blue_ornate_saucer_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/blue_ornate_saucer_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/cream_blue_round_plate_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/cream_blue_round_plate_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/cream_deep_dish_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/cream_deep_dish_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/fruit_graphic_plate_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/fruit_graphic_plate_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/gold_glaze_bowl_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/gold_glaze_bowl_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/ivory_small_bowl_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/ivory_small_bowl_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/olive_translucent_cup_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/olive_translucent_cup_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/orange_square_dish_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/orange_square_dish_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/pale_yellow_mug_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/pale_yellow_mug_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/red_lettered_plate_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/red_lettered_plate_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/rose_handle_mug_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/rose_handle_mug_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/sky_blue_plate_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/sky_blue_plate_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/speckled_cream_plate_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/speckled_cream_plate_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/taupe_tumbler_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/taupe_tumbler_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/turquoise_dot_plate_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/turquoise_dot_plate_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/white_round_bowl_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/white_round_bowl_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/white_square_platter_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/white_square_platter_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/output/reset_2026_10_13/variants/seed_20261013/yellow_flower_bowl_v00.usd",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/output/reset_2026_10_13/variants/seed_20261013/yellow_flower_bowl_v00.usd"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/assets/objects/real2sim/bowls/stone_orange_bowl__variant_01/asset.usdc",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/retired_duplicate_candidates/stone_orange_bowl/asset.usdc",
+      "reason": "removed duplicate variant_01 from active library"
+    },
+    {
+      "old_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/assets/objects/real2sim/dishes/stone_white_square_dish__variant_01/asset.usdc",
+      "archived_path": "/home/david_chen/yamlab/src/mvp_dish/real2sim/archive/assets/retired_duplicate_candidates/stone_white_square_dish/asset.usdc",
+      "reason": "removed duplicate variant_01 from active library"
+    }
+  ],
+  "note": "Historical paths are compatibility links to the archived files."
+}

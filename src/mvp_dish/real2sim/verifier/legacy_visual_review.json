@@ -1,0 +1,312 @@
+{
+  "team_a/output/interactions/success/single_marble_white_deep_dish_seed_0.mp4": {
+    "marble_white_deep_dish": {
+      "functional_orientation": "down",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_marble_white_deep_dish_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/fail/single_marble_smoky_tumbler_seed_0.mp4": {
+    "marble_smoky_tumbler": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_marble_smoky_tumbler_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.mp4": {
+    "leaf_blue_floral_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.mp4": {
+    "leaf_brown_rim_dish": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/fail/single_marble_blue_plate_seed_0.mp4": {
+    "marble_blue_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_marble_blue_plate_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/fail/single_speckled_black_radial_plate_seed_0.mp4": {
+    "speckled_black_radial_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_speckled_black_radial_plate_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/fail/single_white_marble_black_bowl_seed_0.mp4": {
+    "white_marble_black_bowl": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_white_marble_black_bowl_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.mp4": {
+    "white_marble_yellow_saucer": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/fail/single_wood_small_floral_bowl_seed_0.mp4": {
+    "wood_small_floral_bowl": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_wood_small_floral_bowl_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/success/single_leaf_fruit_plate_seed_0.mp4": {
+    "leaf_fruit_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_leaf_fruit_plate_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/success/single_marble_red_handled_cup_seed_0.mp4": {
+    "marble_red_handled_cup": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_marble_red_handled_cup_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/success/single_wood_brown_rim_dish_seed_0.mp4": {
+    "wood_brown_rim_dish": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_wood_brown_rim_dish_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/success/single_wood_fruit_plate_seed_0.mp4": {
+    "wood_fruit_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_wood_fruit_plate_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/fail/single_white_marble_blue_bowl_seed_0.mp4": {
+    "white_marble_blue_bowl": {
+      "functional_orientation": "down",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_white_marble_blue_bowl_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/fail/single_white_marble_orange_bowl_seed_0.mp4": {
+    "white_marble_orange_bowl": {
+      "functional_orientation": "down",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_white_marble_orange_bowl_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/success/single_speckled_yellow_plate_seed_0.mp4": {
+    "speckled_yellow_plate": {
+      "functional_orientation": "down",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_speckled_yellow_plate_seed_0.mp4"
+    }
+  },
+  "team_a/output/interactions/success/single_wood_pale_split_plate_seed_0.mp4": {
+    "wood_pale_split_plate": {
+      "functional_orientation": "down",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_wood_pale_split_plate_seed_0.mp4"
+    }
+  },
+  "team_b/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.mp4": {
+    "leaf_blue_floral_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.mp4"
+    }
+  },
+  "team_b/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.mp4": {
+    "leaf_brown_rim_dish": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.mp4"
+    }
+  },
+  "team_b/output/interactions/fail/single_marble_blue_plate_seed_0.mp4": {
+    "marble_blue_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_marble_blue_plate_seed_0.mp4"
+    }
+  },
+  "team_b/output/interactions/fail/single_marble_white_deep_dish_seed_0.mp4": {
+    "marble_white_deep_dish": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_marble_white_deep_dish_seed_0.mp4"
+    }
+  },
+  "team_b/output/interactions/fail/single_speckled_black_radial_plate_seed_0.mp4": {
+    "speckled_black_radial_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_speckled_black_radial_plate_seed_0.mp4"
+    }
+  },
+  "team_b/output/interactions/fail/single_speckled_teal_plate_seed_0.mp4": {
+    "speckled_teal_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_speckled_teal_plate_seed_0.mp4"
+    }
+  },
+  "team_b/output/interactions/fail/single_white_marble_black_bowl_seed_0.mp4": {
+    "white_marble_black_bowl": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_white_marble_black_bowl_seed_0.mp4"
+    }
+  },
+  "team_b/output/interactions/fail/single_speckled_yellow_plate_seed_0.mp4": {
+    "speckled_yellow_plate": {
+      "functional_orientation": "down",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_speckled_yellow_plate_seed_0.mp4"
+    }
+  },
+  "team_b/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.mp4": {
+    "white_marble_yellow_saucer": {
+      "functional_orientation": "down",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.mp4"
+    }
+  },
+  "team_b/output/interactions/fail/single_wood_brown_rim_dish_seed_0.mp4": {
+    "wood_brown_rim_dish": {
+      "functional_orientation": "down",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_wood_brown_rim_dish_seed_0.mp4"
+    }
+  },
+  "team_b/output/interactions/fail/single_white_marble_orange_bowl_seed_0.mp4": {
+    "white_marble_orange_bowl": {
+      "functional_orientation": "side",
+      "support": "unknown",
+      "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_white_marble_orange_bowl_seed_0.mp4"
+    }
+  },
+  "team_b/output/interactions/success/single_marble_smoky_tumbler_seed_0.mp4": {
+    "marble_smoky_tumbler": {
+      "functional_orientation": "side",
+      "support": "unknown",
+      "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/success/single_marble_smoky_tumbler_seed_0.mp4"
+    }
+  },
+  "hybrid_batch_02/output/interactions/fail/single_blue_green_floral_bowl_seed_0.mp4": {
+    "blue_green_floral_bowl": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video hybrid_batch_02/output/interactions/fail/single_blue_green_floral_bowl_seed_0.mp4"
+    }
+  },
+  "hybrid_batch_02/output/interactions/fail/single_jasper_white_floral_dish_seed_0.mp4": {
+    "jasper_white_floral_dish": {
+      "functional_orientation": "down",
+      "support": "yes",
+      "evidence": "agent review of final top and oblique frames; source video hybrid_batch_02/output/interactions/fail/single_jasper_white_floral_dish_seed_0.mp4"
+    }
+  },
+  "hybrid_batch_02/output/interactions/fail/pair_jasper_tan_cup_jasper_fruit_plate_seed_0.mp4": {
+    "jasper_tan_cup": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/000_pair_jasper_tan_cup_jasper_fruit_plate_seed_0.png; final top and oblique views at approximately 23.65 s; visual review shows upright object resting in bin"
+    },
+    "jasper_fruit_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/000_pair_jasper_tan_cup_jasper_fruit_plate_seed_0.png; final top and oblique views at approximately 23.65 s; visual review shows upright object resting in bin"
+    }
+  },
+  "hybrid_batch_02/output/interactions/fail/pair_stone_orange_bowl_stone_green_cup_seed_0.mp4": {
+    "stone_orange_bowl": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/001_pair_stone_orange_bowl_stone_green_cup_seed_0.png; final top and oblique views at approximately 23.65 s; visual review shows upright object resting in bin"
+    },
+    "stone_green_cup": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/001_pair_stone_orange_bowl_stone_green_cup_seed_0.png; final top and oblique views at approximately 23.65 s; visual review shows upright object resting in bin"
+    }
+  },
+  "hybrid_batch_02/output/interactions/fail/single_olive_copper_cup_seed_0.mp4": {
+    "olive_copper_cup": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/002_single_olive_copper_cup_seed_0.png; final top and oblique views at approximately 11.65 s; visual review shows upright object resting in bin"
+    }
+  },
+  "hybrid_batch_02/output/interactions/fail/single_olive_pale_rim_plate_seed_0.mp4": {
+    "olive_pale_rim_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/003_single_olive_pale_rim_plate_seed_0.png; final top and oblique views at approximately 11.65 s; visual review shows upright object resting in bin"
+    }
+  },
+  "hybrid_batch_02/output/interactions/fail/single_red_cream_plate_seed_0.mp4": {
+    "red_cream_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/004_single_red_cream_plate_seed_0.png; final top and oblique views at approximately 11.65 s; visual review shows upright object resting in bin"
+    }
+  },
+  "hybrid_batch_02/output/interactions/fail/single_stone_white_square_dish_seed_0.mp4": {
+    "stone_white_square_dish": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/005_single_stone_white_square_dish_seed_0.png; final top and oblique views at approximately 11.65 s; visual review shows upright object resting in bin"
+    }
+  },
+  "team_a/output/interactions/fail/single_leaf_blue_split_plate_seed_0.mp4": {
+    "leaf_blue_split_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/006_single_leaf_blue_split_plate_seed_0.png; final top and oblique views at approximately 12.55 s; visual review shows upright object resting in bin"
+    }
+  },
+  "team_a/output/interactions/fail/single_speckled_blue_split_plate_seed_0.mp4": {
+    "speckled_blue_split_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/007_single_speckled_blue_split_plate_seed_0.png; final top and oblique views at approximately 12.55 s; visual review shows upright object resting in bin"
+    }
+  },
+  "team_a/output/interactions/fail/single_speckled_teal_plate_seed_0.mp4": {
+    "speckled_teal_plate": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/008_single_speckled_teal_plate_seed_0.png; final top and oblique views at approximately 12.55 s; visual review shows upright object resting in bin"
+    }
+  },
+  "team_b/output/interactions/fail/single_white_marble_blue_bowl_seed_0.mp4": {
+    "white_marble_blue_bowl": {
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/010_single_white_marble_blue_bowl_seed_0.png; final top and oblique views at approximately 12.55 s; visual review shows upright object resting in bin"
+    }
+  },
+  "hybrid_batch_02/output/interactions/fail/pair_olive_blue_floral_bowl_olive_small_floral_dish_seed_0.mp4": {
+    "olive_blue_floral_bowl": {
+      "functional_orientation": "side",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_failed_review_2026_10_15/001_pair_olive_blue_floral_bowl_olive_small_floral_dish_seed_0.png; final top and oblique views show the bowl resting on its side in the bin"
+    },
+    "olive_small_floral_dish": {
+      "inside_bin": "yes",
+      "functional_orientation": "up",
+      "support": "yes",
+      "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_failed_review_2026_10_15/001_pair_olive_blue_floral_bowl_olive_small_floral_dish_seed_0.png; final top and oblique views show the dish upright within the bin; legacy radius proxy reports false near the wall"
+    }
+  }
+}

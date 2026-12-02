@@ -1,0 +1,18 @@
+{
+  "round": "round_02",
+  "frozen_at_utc": "2026-10-15T22:52:45.054544+00:00",
+  "inputs": {
+    "src/mvp_dish/real2sim/verifier/outcome.py": "c6c400ae8ba17546621ac28c68a7d97b33bcbeed25e8e1fb9170ddb49cb8ed4b",
+    "src/mvp_dish/real2sim/verifier/task_contract.json": "078856e1a580052af74965fbcf4e8c77926be9abced4a17c69e1c1f99afe3dec",
+    "src/mvp_dish/real2sim/verifier/legacy_visual_review.json": "00f73b33d6d6a934e6b3f3573506e40415ef21995f8bb0772a0ec2232b8acba7",
+    "src/mvp_dish/real2sim/verifier/reports/interaction_retest.json": "b437da02f8c632e7eafac8953b422f5e5b2ebdc5be581e93a0d59a4f90bcb21f"
+  },
+  "baseline_result": {
+    "evaluated": 55,
+    "pass_provisional": 30,
+    "fail": 24,
+    "unknown": 1
+  },
+  "prior_round": "../round_01/findings.md",
+  "scope": "Read-only independent challenge of repaired verifier; no repeat of C01-C04"
+}

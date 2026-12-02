@@ -1,0 +1,16 @@
+# Successful sim episodes from a frozen AlphaNIST checkpoint, written in the raw YAM
+# recording format (tshirt_pref_300_raw). Environment and policy come from the checkpoint.
+collection:
+  episodes: 10  # successful episodes to save
+  num_envs: 12  # episodes per wave; each slot keeps one plate/bin pair, with a new layout every wave
+  seed: 200_000  # slot i uses pair (seed + i) % pairs; differs from the evaluation seed
+  action_mode: deterministic  # mean action; stochastic samples the Gaussian like training
+  fps: 30  # video and array rate; the policy still acts at 25 Hz
+  release_force: 0.05  # N; finger-plate contact below this is released (the training release_force)
+  tail_seconds: 0.5  # kept after the release frame (first frame without finger-plate contact); the plate lands within it
+  task_name: place the mixed dishes into the plastic bin  # real dish recordings' task and VLA prompt
+  gripper_visual:  # render-only crank_4310 material; the asset's near-black matte shows just a silhouette
+    diffuse: [0.04, 0.04, 0.042]  # under the scene dome light: claws median ~20, highlights ~40 (real ~10 / ~45)
+    roughness: 0.3
+  output_root: /nfs_us_2/david_chen/yamlab_output/mvp_dish/rl  # summary: <root>/<task>/<algorithm>/<run>/collections/<date>/<time>
+  algorithm_name: alphanist

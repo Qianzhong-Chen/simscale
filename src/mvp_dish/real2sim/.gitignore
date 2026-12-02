@@ -1,0 +1,17 @@
+/cache/*
+/runs/*
+/vendor/*
+/assets/external/
+/output/*.mp4
+/output/*.log
+/output/archive_mujoco/
+/output/logs/
+__pycache__/
+*.pyc
+*.mp4
+output
+*.usd
+*.usdc
+*.log
+*.jpg
+*.png

@@ -1,0 +1,437 @@
+{
+  "status": "runtime_smoke_only",
+  "steps": 240,
+  "batch_start": 0,
+  "batch_count": 20,
+  "time_s": 2.0,
+  "all_no_gross_fallthrough": true,
+  "results": [
+    {
+      "asset": "blue_floral_small_bowl",
+      "initial_mass_kg": 0.1942,
+      "final_position_m": [
+        -0.5249993801116943,
+        -0.17499978840351105,
+        -3.5390257835388184e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        2.302685970789753e-06,
+        -2.075685415547923e-06,
+        4.836395419260953e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -5.1569018978625536e-05,
+        9.559253521729261e-05,
+        -2.67770083155483e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "cream_blue_round_plate",
+      "initial_mass_kg": 0.5454,
+      "final_position_m": [
+        -0.17500947415828705,
+        -0.17499233782291412,
+        5.783513188362122e-07
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        2.447921815473819e-06,
+        -8.187610944787593e-08,
+        -2.1178600945859216e-05
+      ],
+      "final_linear_velocity_m_s": [
+        -9.27600558497943e-05,
+        8.806375262793154e-05,
+        -0.0005967912147752941
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "yellow_flower_bowl",
+      "initial_mass_kg": 0.2257,
+      "final_position_m": [
+        0.17500075697898865,
+        -0.17499972879886627,
+        -1.2852251529693604e-07
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        2.236238515251898e-06,
+        -2.2510014332510764e-06,
+        3.417768994040671e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -7.282847946044058e-05,
+        0.00011340068158460781,
+        -3.6269149859435856e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "fruit_graphic_plate",
+      "initial_mass_kg": 0.5501,
+      "final_position_m": [
+        0.5249948501586914,
+        -0.17499876022338867,
+        3.3155083656311035e-07
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        2.0134932583459886e-06,
+        -1.949305669768364e-06,
+        2.284817492181901e-05
+      ],
+      "final_linear_velocity_m_s": [
+        -5.519591650227085e-05,
+        9.152710845228285e-05,
+        -0.0004805775824934244
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "pale_yellow_mug",
+      "initial_mass_kg": 0.2339,
+      "final_position_m": [
+        -0.524941086769104,
+        0.17495813965797424,
+        7.82310962677002e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999982118606567,
+        -9.281308848585468e-06,
+        -1.9142209566780366e-05,
+        0.0019125660182908177
+      ],
+      "final_linear_velocity_m_s": [
+        0.0011432993924245238,
+        0.0004782108298968524,
+        -0.00013986972044222057
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "white_round_bowl",
+      "initial_mass_kg": 0.2374,
+      "final_position_m": [
+        -0.17499940097332,
+        0.1750001460313797,
+        -8.381903171539307e-08
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        9.269173233406036e-07,
+        -3.6113165151618887e-06,
+        3.0270412025856785e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -2.8010665118927136e-05,
+        0.00010934055171674117,
+        3.350953193148598e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "olive_translucent_cup",
+      "initial_mass_kg": 0.0567,
+      "final_position_m": [
+        0.17491675913333893,
+        0.1751890331506729,
+        3.725290298461914e-09
+      ],
+      "final_quaternion_wxyz": [
+        0.9999975562095642,
+        -1.76015128090512e-05,
+        -1.9813493054243736e-05,
+        0.00220095063559711
+      ],
+      "final_linear_velocity_m_s": [
+        0.0016020493349060416,
+        -0.00025571638252586126,
+        -0.00010754405229818076
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "speckled_cream_plate",
+      "initial_mass_kg": 0.2894,
+      "final_position_m": [
+        0.524993896484375,
+        0.17500226199626923,
+        -1.0617077350616455e-07
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        -1.1170145626238082e-06,
+        9.662950105848722e-06,
+        4.65010671177879e-05
+      ],
+      "final_linear_velocity_m_s": [
+        9.894324648485053e-06,
+        -0.00011767563410103321,
+        -0.000475830165669322
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "sky_blue_plate",
+      "initial_mass_kg": 0.1262,
+      "final_position_m": [
+        -0.5250803828239441,
+        0.5250101685523987,
+        -5.4016709327697754e-08
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        2.437256625853479e-06,
+        7.920437383290846e-06,
+        0.00019817637803498656
+      ],
+      "final_linear_velocity_m_s": [
+        -9.41037287702784e-05,
+        -1.4039745792615577e-06,
+        -0.0007721446454524994
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "orange_square_dish",
+      "initial_mass_kg": 0.1146,
+      "final_position_m": [
+        -0.17502276599407196,
+        0.5250148177146912,
+        7.692724466323853e-07
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        1.1743450158974156e-06,
+        1.1153865671076346e-06,
+        5.122533912071958e-05
+      ],
+      "final_linear_velocity_m_s": [
+        -9.200462227454409e-05,
+        7.070197170833126e-05,
+        -0.0007163533591665328
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "taupe_tumbler",
+      "initial_mass_kg": 0.225,
+      "final_position_m": [
+        0.17526942491531372,
+        0.5249953269958496,
+        5.21540641784668e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        -1.266116578335641e-05,
+        -1.0682498214009684e-05,
+        -4.2216674046358094e-05
+      ],
+      "final_linear_velocity_m_s": [
+        0.0016285828314721584,
+        -0.0006284736446104944,
+        -5.2322673582239076e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "ivory_small_bowl",
+      "initial_mass_kg": 0.2109,
+      "final_position_m": [
+        0.5250005722045898,
+        0.5250000953674316,
+        -1.0058283805847168e-07
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        3.689536470119492e-06,
+        4.764924028677342e-07,
+        4.155048372922465e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -0.00023771314590703696,
+        0.00011459458619356155,
+        -0.00014227398787625134
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "cream_deep_dish",
+      "initial_mass_kg": 0.5779,
+      "final_position_m": [
+        -0.5250001549720764,
+        0.8749999403953552,
+        5.774199962615967e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        4.0935244527418035e-08,
+        -1.0414310480655331e-07,
+        -9.565271907874262e-10
+      ],
+      "final_linear_velocity_m_s": [
+        2.30112232202373e-06,
+        1.5946396842991817e-06,
+        4.098125828022603e-06
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "black_glaze_bowl",
+      "initial_mass_kg": 0.2628,
+      "final_position_m": [
+        -0.17499956488609314,
+        0.8750002384185791,
+        -1.1548399925231934e-07
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        2.5135709620371927e-06,
+        -1.8474752323527355e-06,
+        2.9788122901663883e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -0.00018306236597709358,
+        9.643012890592217e-05,
+        -5.9618905652314425e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "rose_handle_mug",
+      "initial_mass_kg": 0.2343,
+      "final_position_m": [
+        0.17506566643714905,
+        0.8748484253883362,
+        2.60770320892334e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999977350234985,
+        2.902815822380944e-06,
+        1.960375811904669e-06,
+        0.0021001973655074835
+      ],
+      "final_linear_velocity_m_s": [
+        -0.0003114475402981043,
+        -0.00023127219174057245,
+        -0.0001338083966402337
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "blue_ornate_saucer",
+      "initial_mass_kg": 0.3352,
+      "final_position_m": [
+        0.5249903202056885,
+        0.8750057816505432,
+        8.568167686462402e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        1.0645552492860588e-06,
+        8.524843906343449e-06,
+        6.005510385875823e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -0.00012018172128591686,
+        -9.225944086210802e-05,
+        -0.0012190128909423947
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "white_square_platter",
+      "initial_mass_kg": 0.5287,
+      "final_position_m": [
+        -0.5249988436698914,
+        1.2249994277954102,
+        6.51925802230835e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        1.2531251059044735e-07,
+        1.504186997181023e-07,
+        4.440723841980798e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -3.947846835217206e-06,
+        -1.8852409766623168e-06,
+        -3.0202572816051543e-06
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "turquoise_dot_plate",
+      "initial_mass_kg": 0.4159,
+      "final_position_m": [
+        -0.1750045269727707,
+        1.2250014543533325,
+        -3.259629011154175e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        -1.088960061679245e-06,
+        8.958041689766105e-06,
+        3.5838565963786095e-05
+      ],
+      "final_linear_velocity_m_s": [
+        2.5090314011322334e-05,
+        -7.369586091954261e-05,
+        -0.0005264415522105992
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "red_lettered_plate",
+      "initial_mass_kg": 0.4918,
+      "final_position_m": [
+        0.1749909222126007,
+        1.225007176399231,
+        4.153698682785034e-07
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        3.349711278133327e-06,
+        -9.408742585037544e-07,
+        -1.69329832715448e-05
+      ],
+      "final_linear_velocity_m_s": [
+        -8.878623339114711e-05,
+        9.426744509255514e-05,
+        -0.000529669167008251
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "gold_glaze_bowl",
+      "initial_mass_kg": 0.2757,
+      "final_position_m": [
+        0.5250008702278137,
+        1.2250001430511475,
+        -3.166496753692627e-07
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        4.159519448876381e-06,
+        -4.55344388683443e-06,
+        2.4199803192459513e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -0.00019804082694463432,
+        0.00024376815417781472,
+        -6.948418558749836e-06
+      ],
+      "no_gross_fallthrough": true
+    }
+  ],
+  "not_validated": [
+    "mass against hardware",
+    "friction",
+    "rim contact",
+    "nesting",
+    "grasping"
+  ]
+}

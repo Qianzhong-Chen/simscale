@@ -1,0 +1,14 @@
+base: train.yaml
+env:
+  num_envs: 32  # 64 and 48 exhausted memory with Isaac + VLA on this GPU
+  episode_seconds: 30
+  reset_max_attempts: 5
+warmup:
+  trajectories: 128
+  cache:
+    save: true
+    load: null
+vla:
+  microbatch_size: 0
+wandb:
+  mode: disabled

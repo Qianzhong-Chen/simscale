@@ -1,0 +1,61 @@
+task: delivery_variable_dish
+model_name: siglip_qcfql_chunk50
+model: qcfql_visual_motor.yaml
+env:
+  device: cuda:0
+  num_envs: 16
+  seed: 42
+  episode_seconds: 30
+  env_spacing: 2.5
+  settle_steps: 60
+  robot_usd: null  # auto-resolve the existing serrated USD, including its archived location
+  reset:
+    number_of_objects: 3
+    varying_object_number: true
+    randomize_background: true
+    object_type: null
+    object_mass_scale: 0.65
+    object_static_friction_scale: 1.60
+    object_dynamic_friction_scale: 1.45
+warmup:
+  trajectories: 500
+  updates: 2000
+  validation_fraction: 0.1
+  capacity: 100000
+training:
+  total_updates: 1000000  # one actor optimizer update + one critic optimizer update
+  batch_size: 256
+  replay_capacity: 100000
+  learning_starts: 256  # actor-generated chunk transitions; no VLA data in RL replay
+  updates_per_chunk: 1
+  log_every_updates: 10
+algorithm:
+  actor_lr: 0.0003
+  critic_lr: 0.0003
+  gamma: 0.99  # per control step, not per chunk
+  tau: 0.005
+  distill_weight: 10.0
+  max_grad_norm: 10.0
+reward:
+  initial_weight: 0.9
+  final_weight: 0.0
+  anneal_updates: 800000  # policy optimizer updates; starts AFTER BC
+actions:
+  center: [0, 0, 0, 0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0.5]
+  scale: [3.141593, 3.141593, 3.141593, 3.141593, 3.141593, 3.141593, 0.5, 3.141593, 3.141593, 3.141593, 3.141593, 3.141593, 3.141593, 0.5]
+vla:
+  host: 127.0.0.1
+  port: 8111
+  timeout_seconds: 300
+checkpoint:
+  root: /nfs_us/david_chen/rl_ckpt
+  every_updates: 250000
+wandb:
+  mode: disabled  # enable online/offline explicitly; disabled never imports wandb
+  project: mvp_dish_rl
+  entity: null
+evaluation:
+  at_end: true
+  trajectories: 16
+  seed: 100000
+  record_video: true

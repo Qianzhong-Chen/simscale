@@ -1,0 +1,649 @@
+{
+  "description": "Authored USD object physics snapshot for CPU reset generation; regenerate when catalog assets change.",
+  "assets": {
+    "blue_cyan_handled_cup": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/cups/blue_cyan_handled_cup.usd",
+      "mass_kg": 0.07587263733148575,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "blue_square_floral_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/blue_square_floral_plate.usd",
+      "mass_kg": 0.32516756653785706,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "olive_copper_cup": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/cups/olive_copper_cup.usd",
+      "mass_kg": 0.3042527735233307,
+      "static_friction": 0.3499999940395355,
+      "dynamic_friction": 0.25,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "olive_pale_rim_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/olive_pale_rim_plate.usd",
+      "mass_kg": 0.16031542420387268,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "red_gray_handled_mug": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/mugs/red_gray_handled_mug.usd",
+      "mass_kg": 0.10566020011901855,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "blue_dark_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/blue_dark_bowl.usd",
+      "mass_kg": 0.17966410517692566,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "blue_green_floral_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/blue_green_floral_bowl.usd",
+      "mass_kg": 0.2213585078716278,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "jasper_blue_dotted_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/jasper_blue_dotted_plate.usd",
+      "mass_kg": 0.04778721556067467,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "jasper_fruit_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/jasper_fruit_plate.usd",
+      "mass_kg": 0.14123964309692383,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "jasper_tan_cup": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/cups/jasper_tan_cup.usd",
+      "mass_kg": 0.2929267883300781,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "jasper_white_floral_dish": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/jasper_white_floral_dish.usd",
+      "mass_kg": 0.19357429444789886,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "olive_blue_floral_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/olive_blue_floral_bowl.usd",
+      "mass_kg": 0.13107648491859436,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "olive_small_floral_dish": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/olive_small_floral_dish.usd",
+      "mass_kg": 0.13793446123600006,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "olive_watermelon_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/olive_watermelon_plate.usd",
+      "mass_kg": 0.1201443001627922,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "red_cream_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/red_cream_plate.usd",
+      "mass_kg": 0.139779195189476,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "red_teal_cup": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/cups/red_teal_cup.usd",
+      "mass_kg": 0.2465517818927765,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "stone_gray_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/stone_gray_plate.usd",
+      "mass_kg": 0.21942992508411407,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "stone_green_cup": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/cups/stone_green_cup.usd",
+      "mass_kg": 0.1961965709924698,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "gray_teal_scallop_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/gray_teal_scallop_plate.usd",
+      "mass_kg": 0.2698884606361389,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "marble_yellow_sunflower_dish": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/marble_yellow_sunflower_dish.usd",
+      "mass_kg": 0.10681640356779099,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "white_small_flower_dish": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/white_small_flower_dish.usd",
+      "mass_kg": 0.029999999329447746,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "wood_pink_floral_mug": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/mugs/wood_pink_floral_mug.usd",
+      "mass_kg": 0.029999999329447746,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "black_marble_coral_cup": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/cups/black_marble_coral_cup.usd",
+      "mass_kg": 0.2401031106710434,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "gray_orange_woven_square": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/gray_orange_woven_square.usd",
+      "mass_kg": 0.1270597130060196,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "gray_yellow_woven_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/gray_yellow_woven_plate.usd",
+      "mass_kg": 0.07877085357904434,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "jasper_blue_lettered_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/jasper_blue_lettered_plate.usd",
+      "mass_kg": 0.09858178347349167,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "leaf_black_red_cup": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/cups/leaf_black_red_cup.usd",
+      "mass_kg": 0.24812857806682587,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "marble_green_tumbler": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/tumblers/marble_green_tumbler.usd",
+      "mass_kg": 0.21839815378189087,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "speckle_orange_floral_dish": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/speckle_orange_floral_dish.usd",
+      "mass_kg": 0.10831539332866669,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "white_beige_woven_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/white_beige_woven_plate.usd",
+      "mass_kg": 0.05475396290421486,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "white_red_blue_landscape_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/white_red_blue_landscape_plate.usd",
+      "mass_kg": 0.13483771681785583,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "white_tan_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/white_tan_bowl.usd",
+      "mass_kg": 0.13107648491859436,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "leaf_blue_floral_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/leaf_blue_floral_plate.usd",
+      "mass_kg": 0.15746809542179108,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "leaf_blue_split_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/leaf_blue_split_plate.usd",
+      "mass_kg": 0.26603904366493225,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "leaf_brown_rim_dish": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/leaf_brown_rim_dish.usd",
+      "mass_kg": 0.2552925646305084,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "leaf_fruit_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/leaf_fruit_plate.usd",
+      "mass_kg": 0.2459581047296524,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "marble_blue_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/marble_blue_plate.usd",
+      "mass_kg": 0.12120591849088669,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "marble_red_handled_cup": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/cups/marble_red_handled_cup.usd",
+      "mass_kg": 0.17706431448459625,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "marble_smoky_tumbler": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/tumblers/marble_smoky_tumbler.usd",
+      "mass_kg": 0.04945235326886177,
+      "static_friction": 0.44999998807907104,
+      "dynamic_friction": 0.3199999928474426,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "marble_white_deep_dish": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/marble_white_deep_dish.usd",
+      "mass_kg": 0.20422491431236267,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "speckled_black_radial_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/speckled_black_radial_plate.usd",
+      "mass_kg": 0.18675847351551056,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "speckled_blue_split_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/speckled_blue_split_plate.usd",
+      "mass_kg": 0.10302097350358963,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "speckled_teal_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/speckled_teal_plate.usd",
+      "mass_kg": 0.1293582171201706,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "speckled_yellow_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/speckled_yellow_plate.usd",
+      "mass_kg": 0.119008868932724,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "white_marble_black_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/white_marble_black_bowl.usd",
+      "mass_kg": 0.05545296519994736,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "white_marble_blue_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/white_marble_blue_bowl.usd",
+      "mass_kg": 0.037086501717567444,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "white_marble_orange_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/white_marble_orange_bowl.usd",
+      "mass_kg": 0.060419656336307526,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "white_marble_yellow_saucer": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/white_marble_yellow_saucer.usd",
+      "mass_kg": 0.11733667552471161,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "wood_brown_rim_dish": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/wood_brown_rim_dish.usd",
+      "mass_kg": 0.23491187393665314,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "wood_fruit_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/wood_fruit_plate.usd",
+      "mass_kg": 0.23903322219848633,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "wood_pale_split_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/wood_pale_split_plate.usd",
+      "mass_kg": 0.21137972176074982,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "wood_small_floral_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/wood_small_floral_bowl.usd",
+      "mass_kg": 0.05644446238875389,
+      "static_friction": 0.550000011920929,
+      "dynamic_friction": 0.4000000059604645,
+      "material_path": "/Asset/Looks/PhysicsPrior"
+    },
+    "black_glaze_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/black_glaze_bowl.usd",
+      "mass_kg": 0.262800008058548,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "black_marble_pink_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/black_marble_pink_plate.usd",
+      "mass_kg": 0.5085999965667725,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "black_marble_teal_leaf_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/black_marble_teal_leaf_plate.usd",
+      "mass_kg": 0.4198000133037567,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "black_marble_white_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/black_marble_white_bowl.usd",
+      "mass_kg": 0.2791999876499176,
+      "static_friction": 0.41999998688697815,
+      "dynamic_friction": 0.3199999928474426,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "black_marble_yellow_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/black_marble_yellow_plate.usd",
+      "mass_kg": 0.28940001130104065,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "blue_floral_small_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/blue_floral_small_bowl.usd",
+      "mass_kg": 0.19419999420642853,
+      "static_friction": 0.41999998688697815,
+      "dynamic_friction": 0.3199999928474426,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "blue_ornate_saucer": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/blue_ornate_saucer.usd",
+      "mass_kg": 0.3352000117301941,
+      "static_friction": 0.41999998688697815,
+      "dynamic_friction": 0.3199999928474426,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "blue_table_cobalt_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/blue_table_cobalt_bowl.usd",
+      "mass_kg": 0.243599995970726,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "blue_table_cream_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/blue_table_cream_bowl.usd",
+      "mass_kg": 0.34119999408721924,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "blue_table_floral_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/blue_table_floral_plate.usd",
+      "mass_kg": 0.3675999939441681,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "blue_table_white_mug": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/mugs/blue_table_white_mug.usd",
+      "mass_kg": 0.22499999403953552,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "cream_blue_round_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/cream_blue_round_plate.usd",
+      "mass_kg": 0.5454000234603882,
+      "static_friction": 0.41999998688697815,
+      "dynamic_friction": 0.3199999928474426,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "cream_deep_dish": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/cream_deep_dish.usd",
+      "mass_kg": 0.5778999924659729,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "fruit_graphic_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/fruit_graphic_plate.usd",
+      "mass_kg": 0.5501000285148621,
+      "static_friction": 0.41999998688697815,
+      "dynamic_friction": 0.3199999928474426,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "gold_glaze_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/gold_glaze_bowl.usd",
+      "mass_kg": 0.27570000290870667,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "ivory_small_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/ivory_small_bowl.usd",
+      "mass_kg": 0.21089999377727509,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "marble_gold_saucer": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/marble_gold_saucer.usd",
+      "mass_kg": 0.21220000088214874,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "marble_grey_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/marble_grey_bowl.usd",
+      "mass_kg": 0.21320000290870667,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "marble_white_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/marble_white_bowl.usd",
+      "mass_kg": 0.23250000178813934,
+      "static_friction": 0.41999998688697815,
+      "dynamic_friction": 0.3199999928474426,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "marble_white_rim_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/marble_white_rim_plate.usd",
+      "mass_kg": 0.49630001187324524,
+      "static_friction": 0.41999998688697815,
+      "dynamic_friction": 0.3199999928474426,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "olive_translucent_cup": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/cups/olive_translucent_cup.usd",
+      "mass_kg": 0.056699998676776886,
+      "static_friction": 0.5799999833106995,
+      "dynamic_friction": 0.4300000071525574,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "orange_square_dish": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/orange_square_dish.usd",
+      "mass_kg": 0.11460000276565552,
+      "static_friction": 0.5799999833106995,
+      "dynamic_friction": 0.4300000071525574,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "pale_yellow_mug": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/mugs/pale_yellow_mug.usd",
+      "mass_kg": 0.23389999568462372,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "red_lettered_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/red_lettered_plate.usd",
+      "mass_kg": 0.4918000102043152,
+      "static_friction": 0.41999998688697815,
+      "dynamic_friction": 0.3199999928474426,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "rose_handle_mug": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/mugs/rose_handle_mug.usd",
+      "mass_kg": 0.23430000245571136,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "sky_blue_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/sky_blue_plate.usd",
+      "mass_kg": 0.12620000541210175,
+      "static_friction": 0.5799999833106995,
+      "dynamic_friction": 0.4300000071525574,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "speckled_cream_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/speckled_cream_plate.usd",
+      "mass_kg": 0.28940001130104065,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "stone_black_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/stone_black_bowl.usd",
+      "mass_kg": 0.2531999945640564,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "stone_blue_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/stone_blue_plate.usd",
+      "mass_kg": 0.4672999978065491,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "stone_orange_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/stone_orange_bowl.usd",
+      "mass_kg": 0.17080000042915344,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "stone_white_square_dish": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/stone_white_square_dish.usd",
+      "mass_kg": 0.21770000457763672,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "taupe_tumbler": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/tumblers/taupe_tumbler.usd",
+      "mass_kg": 0.22499999403953552,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "turquoise_dot_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/turquoise_dot_plate.usd",
+      "mass_kg": 0.41589999198913574,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "white_round_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/white_round_bowl.usd",
+      "mass_kg": 0.23739999532699585,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "white_square_platter": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/white_square_platter.usd",
+      "mass_kg": 0.5286999940872192,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "wood_lime_plate": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/dishes/wood_lime_plate.usd",
+      "mass_kg": 0.10249999910593033,
+      "static_friction": 0.5799999833106995,
+      "dynamic_friction": 0.4300000071525574,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "wood_teal_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/wood_teal_bowl.usd",
+      "mass_kg": 0.22910000383853912,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "wood_umber_mug": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/mugs/wood_umber_mug.usd",
+      "mass_kg": 0.23989999294281006,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "wood_white_mug": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/mugs/wood_white_mug.usd",
+      "mass_kg": 0.22689999639987946,
+      "static_friction": 0.5199999809265137,
+      "dynamic_friction": 0.38999998569488525,
+      "material_path": "/Asset/Looks/initial_physics"
+    },
+    "yellow_flower_bowl": {
+      "usd": "/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/bowls/yellow_flower_bowl.usd",
+      "mass_kg": 0.2257000058889389,
+      "static_friction": 0.41999998688697815,
+      "dynamic_friction": 0.3199999928474426,
+      "material_path": "/Asset/Looks/initial_physics"
+    }
+  }
+}

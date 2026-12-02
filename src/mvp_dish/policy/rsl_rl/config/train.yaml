@@ -1,0 +1,84 @@
+task: delivery_variable_dish
+model_name: siglip_ppo_chunk50
+model: visual_motor.yaml
+env:
+  device: cuda:0
+  num_envs: 16
+  seed: 42
+  episode_seconds: 30
+  env_spacing: 2.5
+  settle_steps: 60
+  robot_usd: null
+  reset:
+    number_of_objects: 3
+    varying_object_number: true
+    randomize_background: true
+    object_type: null
+    object_mass_scale: 0.65
+    object_static_friction_scale: 1.60
+    object_dynamic_friction_scale: 1.45
+warmup:
+  trajectories: 500
+  updates: 2000
+  validation_fraction: 0.1
+  capacity: 100000
+  cache:
+    save: true  # only VLA demonstrations; no PPO rollout data is saved
+    load: null  # local LeRobot root; set to skip fresh VLA collection for BC
+    root: /nfs_us/david_chen/real2sim2real_data/vla_warmup_cache
+    render_mode: dense
+    fps: 30
+    encode_batch_size: 8  # frozen SigLIP calls when loading a cache
+training:
+  total_updates: 1000000  # actual PPO optimizer steps, excluding BC
+  batch_size: 256  # BC minibatch size; PPO uses num_mini_batches below
+  rollout_steps: 16  # chunk decisions per slot collected with a frozen policy
+  log_every_updates: 10
+algorithm:
+  name: ppo
+  bc_lr: 0.0003
+  std_min: 0.01
+  std_max: 0.5
+  max_rollout_kl: 0.1  # summed over the executed latent dimensions; recollect if exceeded
+  ppo:
+    num_learning_epochs: 5
+    num_mini_batches: 4
+    clip_param: 0.2
+    gamma: 0.99  # per 30 Hz control, so a full chunk uses gamma**50
+    lam: 0.95  # GAE trace coefficient per chunk decision
+    value_loss_coef: 1.0
+    entropy_coef: 0.001
+    learning_rate: 0.000001
+    max_grad_norm: 1.0
+    optimizer: adam
+    use_clipped_value_loss: true
+    schedule: fixed  # RSL adaptive LR has a 1e-5 floor, too high for this 700-D actor
+    desired_kl: 0.02
+    normalize_advantage_per_mini_batch: false
+reward:
+  initial_weight: 0.9
+  final_weight: 0.0
+  anneal_updates: 800000
+  # Weight is fixed while collecting/optimizing one on-policy rollout.
+actions:
+  center: [0, 0, 0, 0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0.5]
+  scale: [3.141593, 3.141593, 3.141593, 3.141593, 3.141593, 3.141593, 0.5, 3.141593, 3.141593, 3.141593, 3.141593, 3.141593, 3.141593, 0.5]
+vla:
+  host: 127.0.0.1
+  port: 8111
+  timeout_seconds: 300
+  microbatch_size: 0  # client cap; 0 sends the full active request
+  checkpoint_dir: /nfs_us/david_chen/pi05_ckpt/delivery_variable_dish_full_30k/10000
+  checkpoint_name: null  # derives delivery_variable_dish_full_30k_10000
+checkpoint:
+  root: /nfs_us/david_chen/rl_ckpt
+  every_updates: 250000
+wandb:
+  mode: disabled
+  project: mvp_dish_rl
+  entity: null
+evaluation:
+  at_end: true
+  trajectories: 16
+  seed: 100000
+  record_video: true

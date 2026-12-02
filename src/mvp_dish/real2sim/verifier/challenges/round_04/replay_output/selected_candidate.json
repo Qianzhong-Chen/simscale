@@ -1,0 +1,38 @@
+[
+  {
+    "initial_angle_deg": 50,
+    "initial_y_offset_m": 0.055,
+    "final_position_m": [
+      0.6460414528846741,
+      0.18954505026340485,
+      0.7576999664306641
+    ],
+    "final_quaternion_wxyz": [
+      0.9986789226531982,
+      1.4987707075420076e-08,
+      -4.826191570828087e-07,
+      0.051385123282670975
+    ],
+    "functional_up_cosine": 0.9999999999995337,
+    "final_tilt_deg": 5.533085616490995e-05,
+    "dwell_2s_max_displacement_m": 0.0,
+    "dwell_2s_max_speed_m_s": 2.86790736936382e-06,
+    "support_bowl_position_m": [
+      0.6466923952102661,
+      0.1243818923830986,
+      0.7691088318824768
+    ],
+    "support_bowl_quaternion_wxyz": [
+      0.9416640996932983,
+      0.33050408959388733,
+      -0.06309973448514938,
+      0.007349985186010599
+    ],
+    "support_bowl_functional_up_cosine": 0.7735709017437387,
+    "support_bowl_dwell_2s_max_displacement_m": 2.0967452655895613e-05,
+    "support_bowl_dwell_2s_max_speed_m_s": 0.003156997263431549,
+    "support_bowl_projected_bounds_containment": "pass",
+    "projected_bounds_containment": "unknown",
+    "final_image": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/replay_output/plate_initial_50deg_offset_55mm.png"
+  }
+]

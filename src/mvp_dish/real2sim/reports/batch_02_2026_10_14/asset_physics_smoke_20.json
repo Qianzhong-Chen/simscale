@@ -1,0 +1,437 @@
+{
+  "status": "runtime_smoke_only",
+  "steps": 240,
+  "batch_start": 20,
+  "batch_count": 20,
+  "time_s": 2.0,
+  "all_no_gross_fallthrough": true,
+  "results": [
+    {
+      "asset": "marble_gold_saucer",
+      "initial_mass_kg": 0.2122,
+      "final_position_m": [
+        -0.5250100493431091,
+        -0.17500363290309906,
+        2.039596438407898e-07
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        -7.726420335529838e-06,
+        1.1245981113461312e-05,
+        -3.088474113610573e-05
+      ],
+      "final_linear_velocity_m_s": [
+        -8.976973913377151e-05,
+        -0.00016210475587286055,
+        -0.0011687715305015445
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "marble_grey_bowl",
+      "initial_mass_kg": 0.2132,
+      "final_position_m": [
+        -0.17499947547912598,
+        -0.17499996721744537,
+        -7.450580596923828e-08
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        2.0326558569649933e-06,
+        -2.2054377950553317e-06,
+        4.4428211367630865e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -5.536229218705557e-05,
+        9.560226317262277e-05,
+        -3.209027272532694e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "marble_white_rim_plate",
+      "initial_mass_kg": 0.4963,
+      "final_position_m": [
+        0.17499439418315887,
+        -0.17499683797359467,
+        5.178153514862061e-07
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        1.419658360646281e-06,
+        -8.870237593328056e-07,
+        1.4916791769792326e-05
+      ],
+      "final_linear_velocity_m_s": [
+        -7.153892511269078e-05,
+        8.600873843533918e-05,
+        -0.0005097367684356868
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "marble_white_bowl",
+      "initial_mass_kg": 0.2325,
+      "final_position_m": [
+        0.5250005722045898,
+        -0.17499969899654388,
+        -1.8998980522155762e-07
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        1.884358425741084e-06,
+        -1.9963999875471927e-06,
+        4.6346717681444716e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -5.6178163504227996e-05,
+        0.00010517448390601203,
+        -2.6095513021573424e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "blue_table_cobalt_bowl",
+      "initial_mass_kg": 0.2436,
+      "final_position_m": [
+        -0.5249992609024048,
+        0.17500007152557373,
+        -9.12696123123169e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        9.10716664748179e-07,
+        -3.508542704366846e-06,
+        3.960158210247755e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -5.294039146974683e-05,
+        0.00014935198123566806,
+        1.5216765859804582e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "blue_table_floral_plate",
+      "initial_mass_kg": 0.3676,
+      "final_position_m": [
+        -0.1750032752752304,
+        0.17500239610671997,
+        -2.2351741790771484e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999998807907104,
+        -1.1706199529726291e-06,
+        1.0346615454182029e-05,
+        2.506262535462156e-05
+      ],
+      "final_linear_velocity_m_s": [
+        1.8011236534221098e-05,
+        -6.469776417361572e-05,
+        -0.0005213822587393224
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "blue_table_white_mug",
+      "initial_mass_kg": 0.225,
+      "final_position_m": [
+        0.1750691682100296,
+        0.17498379945755005,
+        2.123415470123291e-07
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        -1.253972095582867e-05,
+        -9.429592864762526e-06,
+        0.00022295235248748213
+      ],
+      "final_linear_velocity_m_s": [
+        0.0015275602927431464,
+        -0.0002811989688780159,
+        -0.00022296837414614856
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "blue_table_cream_bowl",
+      "initial_mass_kg": 0.3412,
+      "final_position_m": [
+        0.525000274181366,
+        0.1749998927116394,
+        -1.6577541828155518e-07
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        1.425697860213404e-06,
+        -2.4028579446166987e-06,
+        2.6252564566675574e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -3.0784699447394814e-06,
+        0.00013031077105551958,
+        3.692007521749474e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "wood_lime_plate",
+      "initial_mass_kg": 0.1025,
+      "final_position_m": [
+        -0.5250455737113953,
+        0.5250456929206848,
+        6.901100277900696e-07
+      ],
+      "final_quaternion_wxyz": [
+        1.0000001192092896,
+        2.965375415442395e-06,
+        -2.453106731081789e-07,
+        8.91948820935795e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -8.6195272160694e-05,
+        0.00011249877570662647,
+        -0.0006144606159068644
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "wood_white_mug",
+      "initial_mass_kg": 0.2269,
+      "final_position_m": [
+        -0.17495448887348175,
+        0.5249114036560059,
+        1.0058283805847168e-07
+      ],
+      "final_quaternion_wxyz": [
+        0.9999988675117493,
+        -1.0432430599394138e-06,
+        3.349277619690838e-07,
+        0.0015172791900113225
+      ],
+      "final_linear_velocity_m_s": [
+        0.00027282582595944405,
+        -4.407479354995303e-05,
+        -4.156731301918626e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "wood_teal_bowl",
+      "initial_mass_kg": 0.2291,
+      "final_position_m": [
+        0.17500033974647522,
+        0.5249999165534973,
+        -1.471489667892456e-07
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        3.2556013138673734e-06,
+        -8.638903068458603e-07,
+        1.7489925312474952e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -0.00021121730969753116,
+        3.5675184335559607e-05,
+        -6.795763329137117e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "wood_umber_mug",
+      "initial_mass_kg": 0.2399,
+      "final_position_m": [
+        0.5250555276870728,
+        0.5249029397964478,
+        4.470348358154297e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999986290931702,
+        -1.8989603631780483e-06,
+        1.7692697156235226e-06,
+        0.0016814417904242873
+      ],
+      "final_linear_velocity_m_s": [
+        0.00010552300227573141,
+        -0.0003020061121787876,
+        -4.7797380830161273e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "black_marble_yellow_plate",
+      "initial_mass_kg": 0.2894,
+      "final_position_m": [
+        -0.5250059962272644,
+        0.8750023245811462,
+        -1.1082738637924194e-07
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        -1.8481987353879958e-06,
+        9.674719876784366e-06,
+        4.6370922063943e-05
+      ],
+      "final_linear_velocity_m_s": [
+        1.2114202036173083e-05,
+        -5.14066887262743e-05,
+        -0.0003606544341892004
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "black_marble_white_bowl",
+      "initial_mass_kg": 0.2792,
+      "final_position_m": [
+        -0.1749991923570633,
+        0.8750002980232239,
+        -3.3527612686157227e-08
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        2.3574173155793687e-06,
+        2.9635277769557433e-06,
+        4.590531261783326e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -0.00017835047037806362,
+        -4.21044351242017e-05,
+        -0.00020240581943653524
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "black_marble_pink_plate",
+      "initial_mass_kg": 0.5086,
+      "final_position_m": [
+        0.17500050365924835,
+        0.8750007748603821,
+        -1.5273690223693848e-07
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        -4.523873897710473e-08,
+        3.1594274219060026e-07,
+        6.73600152367726e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -0.00010966593981720507,
+        1.853744288382586e-05,
+        -0.0001418662432115525
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "black_marble_teal_leaf_plate",
+      "initial_mass_kg": 0.4198,
+      "final_position_m": [
+        0.525000274181366,
+        0.8750009536743164,
+        -3.119930624961853e-07
+      ],
+      "final_quaternion_wxyz": [
+        1.0,
+        1.4893021216266789e-06,
+        -5.112778467264434e-07,
+        8.844767762639094e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -8.823030657367781e-05,
+        2.4232504074461758e-05,
+        -0.00015325013373512775
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "stone_blue_plate",
+      "initial_mass_kg": 0.4673,
+      "final_position_m": [
+        -0.5249994397163391,
+        1.2250010967254639,
+        7.729977369308472e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        -2.1198109152464895e-06,
+        1.3049829021838377e-06,
+        8.435525160166435e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -3.814882438746281e-05,
+        4.5062574827170465e-06,
+        -0.0001243917504325509
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "stone_orange_bowl",
+      "initial_mass_kg": 0.1708,
+      "final_position_m": [
+        -0.1749994307756424,
+        1.2250001430511475,
+        -1.0989606380462646e-07
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        5.633010005112737e-06,
+        1.62706299988713e-07,
+        1.225572191287938e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -0.00036279234336689115,
+        0.00011199976870557293,
+        -0.00019523181254044175
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "stone_white_square_dish",
+      "initial_mass_kg": 0.2177,
+      "final_position_m": [
+        0.17500199377536774,
+        1.2249975204467773,
+        -5.029141902923584e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        2.1579373310487426e-07,
+        7.743694254713773e-07,
+        4.75425940749119e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -1.1766077477659564e-05,
+        -7.72148177929921e-06,
+        -2.062344537989702e-05
+      ],
+      "no_gross_fallthrough": true
+    },
+    {
+      "asset": "stone_black_bowl",
+      "initial_mass_kg": 0.2532,
+      "final_position_m": [
+        0.5250005125999451,
+        1.225000262260437,
+        -7.450580596923828e-08
+      ],
+      "final_quaternion_wxyz": [
+        0.9999999403953552,
+        1.891404167508881e-06,
+        3.5277246297482634e-06,
+        4.746893864648882e-06
+      ],
+      "final_linear_velocity_m_s": [
+        -0.0002626391942612827,
+        -3.6527388147078454e-05,
+        -0.0002952755894511938
+      ],
+      "no_gross_fallthrough": true
+    }
+  ],
+  "not_validated": [
+    "mass against hardware",
+    "friction",
+    "rim contact",
+    "nesting",
+    "grasping"
+  ]
+}

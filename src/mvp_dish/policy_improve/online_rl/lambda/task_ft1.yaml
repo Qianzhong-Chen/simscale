@@ -1,0 +1,41 @@
+# Flow-GRPO online RL from FT1 on Lambda 4 x A6000 (user 2026-11-22: "run on 4*pro6000. better on lambda"; Lambda has
+# no RTX Pro 6000, the user left the choice to me -> 4 x A6000, the 2026-11-20 setup). Same run modes as task.yaml.
+# Every catalog region for gpu_4x_a6000 is listed (any_of): without it SkyPilot 0.10.3 tried us-east-1 only.
+#   MODE=noop  : provisioning only
+#   MODE=train : run_train.sh (torchrun, 4 ranks; args in TRAIN_ARGS)
+name: pim-online-rl-ft1
+
+resources:
+  accelerators: A6000:4
+  any_of:
+    - infra: lambda/asia-northeast-1
+    - infra: lambda/asia-northeast-2
+    - infra: lambda/asia-south-1
+    - infra: lambda/australia-east-1
+    - infra: lambda/europe-central-1
+    - infra: lambda/europe-south-1
+    - infra: lambda/me-west-1
+    - infra: lambda/us-east-1
+    - infra: lambda/us-east-2
+    - infra: lambda/us-east-3
+    - infra: lambda/us-midwest-1
+    - infra: lambda/us-south-1
+    - infra: lambda/us-south-2
+    - infra: lambda/us-south-3
+    - infra: lambda/us-west-1
+    - infra: lambda/us-west-2
+    - infra: lambda/us-west-3
+
+envs:
+  MODE: noop
+  RUN_NAME: ""
+  TRAIN_ARGS: ""
+
+setup: |
+  echo "setup: nothing here (install_remote.sh runs over ssh after launch)"
+
+run: |
+  set -eo pipefail
+  if [ "$MODE" = noop ]; then nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader; echo "noop: instance up"; exit 0; fi
+  [ -f /home/ubuntu/pim/INSTALL_DONE ] || { echo "install not done"; exit 1; }
+  bash /home/ubuntu/pim/yamlab/src/mvp_dish/policy_improve/online_rl/lambda/run_train.sh

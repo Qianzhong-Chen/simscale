@@ -1,0 +1,32 @@
+[
+  {
+    "recipe": "complex_01.json",
+    "minimum_initial_gap_m": 0.09060484159625234,
+    "minimum_target_wall_margin_m": 0.017683598428366754,
+    "passes_analytic": true
+  },
+  {
+    "recipe": "complex_02.json",
+    "minimum_initial_gap_m": 0.12621870552400546,
+    "minimum_target_wall_margin_m": 0.025507774773029235,
+    "passes_analytic": true
+  },
+  {
+    "recipe": "complex_03.json",
+    "minimum_initial_gap_m": 0.0991699204678077,
+    "minimum_target_wall_margin_m": 0.01988248630686147,
+    "passes_analytic": true
+  },
+  {
+    "recipe": "complex_04.json",
+    "minimum_initial_gap_m": 0.09123010793816952,
+    "minimum_target_wall_margin_m": 0.021043545627333043,
+    "passes_analytic": true
+  },
+  {
+    "recipe": "complex_05.json",
+    "minimum_initial_gap_m": 0.044575190518907806,
+    "minimum_target_wall_margin_m": 0.018788642610676698,
+    "passes_analytic": true
+  }
+]

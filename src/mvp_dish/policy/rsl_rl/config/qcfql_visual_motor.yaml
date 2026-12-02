@@ -1,0 +1,12 @@
+siglip_checkpoint: /nfs_us/david_chen/pi05_ckpt/delivery_variable_dish_full_30k/pytorch_ckpt/10000/siglip/
+num_cameras: 3
+proprio_dim: 14
+action_dim: 14
+chunk_size: 50
+actor_hidden_dims: [1024, 1024, 1024]
+critic_hidden_dims: [1024, 1024, 1024]
+flow_steps: 10
+num_qs: 5
+# Resolved from the simulator state schema by the training runner.
+privileged_dim: 1
+activation: elu

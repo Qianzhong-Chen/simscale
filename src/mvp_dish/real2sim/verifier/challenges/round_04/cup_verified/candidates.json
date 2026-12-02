@@ -1,0 +1,36 @@
+[
+  {
+    "initial_angle_deg": 50,
+    "initial_y_offset_m": 0.03,
+    "position_m": [
+      0.649833619594574,
+      0.15211212635040283,
+      0.7781669497489929
+    ],
+    "quaternion_wxyz": [
+      0.8821519613265991,
+      -0.4709521234035492,
+      -0.0022583187092095613,
+      -0.002655225107446313
+    ],
+    "final_tilt_deg": 56.19293657311902,
+    "functional_up_cosine": 0.5563980550842935,
+    "projected_bounds_containment": "unknown",
+    "exact_mesh_footprint": {
+      "vertex_count": 2208,
+      "min_xy_relative_to_bin_m": [
+        -0.04002892154259885,
+        0.018406693621106363
+      ],
+      "max_xy_relative_to_bin_m": [
+        0.03943508359769965,
+        0.12899998781151084
+      ],
+      "inside_nominal_bin_footprint": true
+    },
+    "dwell_2s_max_displacement_m": 3.039252476355614e-07,
+    "dwell_2s_max_speed_m_s": 0.0003345576405990869,
+    "dwell_2s_min_net_contact_force_n": 0.8436296582221985,
+    "final_image": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/cup_verified/cup_50deg_30mm.png"
+  }
+]

@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Python launcher that runs any yamlab script through remapped.py (host path remap; see remapped.py).
+# PIM_REMAP_PYTHON = the interpreter (dgx02: /data/david_chen/envs/yam_lab/bin/python, Isaac Sim 5.1.0 / IsaacLab 0.54.3).
+exec "${PIM_REMAP_PYTHON:?set PIM_REMAP_PYTHON}" "$(dirname "$(readlink -f "$0")")/remapped.py" "$@"

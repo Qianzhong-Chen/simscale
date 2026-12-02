@@ -1,0 +1,24 @@
+# Flow-GRPO online RL on Lambda 4 x A6000 (user, 2026-11-20: "Lambda 4xA6000, wait").
+# No workdir / file_mounts: launch.sh rsyncs code + assets from us05 NFS and pulls the PyTorch 10k from S3 by presigned
+# GETs after the instance is up, then runs install_remote.sh over ssh. No credentials are placed on the instance.
+#   MODE=noop  : provisioning only
+#   MODE=train : run_train.sh (torchrun, 4 ranks; args in TRAIN_ARGS)
+name: pim-online-rl
+
+resources:
+  infra: lambda
+  accelerators: A6000:4
+
+envs:
+  MODE: noop
+  RUN_NAME: ""
+  TRAIN_ARGS: ""
+
+setup: |
+  echo "setup: nothing here (install_remote.sh runs over ssh after launch)"
+
+run: |
+  set -eo pipefail
+  if [ "$MODE" = noop ]; then nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader; echo "noop: instance up"; exit 0; fi
+  [ -f /home/ubuntu/pim/INSTALL_DONE ] || { echo "install not done"; exit 1; }
+  bash /home/ubuntu/pim/yamlab/src/mvp_dish/policy_improve/online_rl/lambda/run_train.sh

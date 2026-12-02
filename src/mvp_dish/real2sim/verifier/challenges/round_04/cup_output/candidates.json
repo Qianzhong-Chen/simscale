@@ -1,0 +1,170 @@
+[
+  {
+    "initial_angle_deg": 50,
+    "initial_y_offset_m": 0.03,
+    "position_m": [
+      0.649833619594574,
+      0.15211212635040283,
+      0.7781669497489929
+    ],
+    "quaternion_wxyz": [
+      0.8821519613265991,
+      -0.4709521234035492,
+      -0.0022583187092095613,
+      -0.002655225107446313
+    ],
+    "final_tilt_deg": 56.19293657311902,
+    "functional_up_cosine": 0.5563980550842935,
+    "projected_bounds_containment": "unknown",
+    "dwell_2s_max_displacement_m": 3.039252476355614e-07,
+    "dwell_2s_max_speed_m_s": 0.0003345576405990869,
+    "final_image": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/cup_output/cup_50deg_30mm.png"
+  },
+  {
+    "initial_angle_deg": 55,
+    "initial_y_offset_m": 0.025,
+    "position_m": [
+      0.6499666571617126,
+      0.15133297443389893,
+      0.7814607620239258
+    ],
+    "quaternion_wxyz": [
+      0.8034408092498779,
+      -0.595379650592804,
+      -0.0022404331248253584,
+      -0.0008835936896502972
+    ],
+    "final_tilt_deg": 73.08000958275451,
+    "functional_up_cosine": 0.29103600681758623,
+    "projected_bounds_containment": "unknown",
+    "dwell_2s_max_displacement_m": 1.341104507446289e-07,
+    "dwell_2s_max_speed_m_s": 0.00026021074154414237,
+    "final_image": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/cup_output/cup_55deg_25mm.png"
+  },
+  {
+    "initial_angle_deg": 50,
+    "initial_y_offset_m": 0.025,
+    "position_m": [
+      0.6359038949012756,
+      0.1513347029685974,
+      0.7810958623886108
+    ],
+    "quaternion_wxyz": [
+      0.7755545377731323,
+      -0.5650528073310852,
+      -0.19699430465698242,
+      -0.20105651021003723
+    ],
+    "final_tilt_deg": 73.51184412820413,
+    "functional_up_cosine": 0.2838171323474,
+    "projected_bounds_containment": "unknown",
+    "dwell_2s_max_displacement_m": 4.380028997275076e-07,
+    "dwell_2s_max_speed_m_s": 0.0007559789810329676,
+    "final_image": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/cup_output/cup_50deg_25mm.png"
+  },
+  {
+    "initial_angle_deg": 55,
+    "initial_y_offset_m": 0.03,
+    "position_m": [
+      0.6499286890029907,
+      0.15141776204109192,
+      0.778788685798645
+    ],
+    "quaternion_wxyz": [
+      0.8708481788635254,
+      -0.49154987931251526,
+      -0.0008412509341724217,
+      -0.0011946704471483827
+    ],
+    "final_tilt_deg": 58.88509899717599,
+    "functional_up_cosine": 0.5167560021131279,
+    "projected_bounds_containment": "unknown",
+    "dwell_2s_max_displacement_m": 2.4755667027420714e-07,
+    "dwell_2s_max_speed_m_s": 0.00036555022234097123,
+    "final_image": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/cup_output/cup_55deg_30mm.png"
+  },
+  {
+    "initial_angle_deg": 45,
+    "initial_y_offset_m": 0.035,
+    "position_m": [
+      0.6499776840209961,
+      0.15579967200756073,
+      0.7758632898330688
+    ],
+    "quaternion_wxyz": [
+      0.9152845144271851,
+      -0.40280768275260925,
+      -0.00024302095698658377,
+      -0.0003835492243524641
+    ],
+    "final_tilt_deg": 47.5076457977404,
+    "functional_up_cosine": 0.6754918161097683,
+    "projected_bounds_containment": "unknown",
+    "dwell_2s_max_displacement_m": 1.4057727071303816e-07,
+    "dwell_2s_max_speed_m_s": 4.008984979009256e-05,
+    "final_image": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/cup_output/cup_45deg_35mm.png"
+  },
+  {
+    "initial_angle_deg": 50,
+    "initial_y_offset_m": 0.035,
+    "position_m": [
+      0.6499797105789185,
+      0.1543256938457489,
+      0.776681661605835
+    ],
+    "quaternion_wxyz": [
+      0.9048004746437073,
+      -0.4258342981338501,
+      0.0007170777535066009,
+      0.0008550166385248303
+    ],
+    "final_tilt_deg": 50.407043026874334,
+    "functional_up_cosine": 0.6373292703568685,
+    "projected_bounds_containment": "unknown",
+    "dwell_2s_max_displacement_m": 1.341104507446289e-07,
+    "dwell_2s_max_speed_m_s": 4.7051416913745925e-05,
+    "final_image": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/cup_output/cup_50deg_35mm.png"
+  },
+  {
+    "initial_angle_deg": 55,
+    "initial_y_offset_m": 0.02,
+    "position_m": [
+      0.6446887254714966,
+      0.15160198509693146,
+      0.7838308215141296
+    ],
+    "quaternion_wxyz": [
+      0.7613017559051514,
+      -0.6411668658256531,
+      -0.07184802740812302,
+      -0.06451842933893204
+    ],
+    "final_tilt_deg": 80.35832462378855,
+    "functional_up_cosine": 0.16748588897055106,
+    "projected_bounds_containment": "unknown",
+    "dwell_2s_max_displacement_m": 8.56006536764653e-08,
+    "dwell_2s_max_speed_m_s": 0.001838542870245874,
+    "final_image": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/cup_output/cup_55deg_20mm.png"
+  },
+  {
+    "initial_angle_deg": 45,
+    "initial_y_offset_m": 0.03,
+    "position_m": [
+      0.6498926877975464,
+      0.15289188921451569,
+      0.7775890827178955
+    ],
+    "quaternion_wxyz": [
+      0.8916125893592834,
+      -0.4527934491634369,
+      -0.001531349727883935,
+      -0.0016881588380783796
+    ],
+    "final_tilt_deg": 53.846430545149616,
+    "functional_up_cosine": 0.5899515406596377,
+    "projected_bounds_containment": "unknown",
+    "dwell_2s_max_displacement_m": 4.217318121391145e-07,
+    "dwell_2s_max_speed_m_s": 0.0004514596948865801,
+    "final_image": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/cup_output/cup_45deg_30mm.png"
+  }
+]

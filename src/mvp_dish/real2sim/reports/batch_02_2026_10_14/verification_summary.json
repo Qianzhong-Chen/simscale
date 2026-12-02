@@ -1,0 +1,41 @@
+{
+  "batch_episode_ids": [
+    "episode_0197f538-cd15-7182-846a-8817190d5f7b",
+    "episode_0197f8c5-70d0-7498-b3dd-e1841e4448db",
+    "episode_01980fd8-cfd5-7b16-b995-feedbacf302b",
+    "episode_01981107-b4d8-72ce-9ec6-3bd5cc00f3f5",
+    "episode_01981217-c61d-7b72-99f9-a360a6834e2e"
+  ],
+  "disjoint_from_first_five": true,
+  "new_assets": 20,
+  "registry_assets": 40,
+  "bin_checks": [
+    {
+      "bin": "source_bin_06",
+      "collision_prims": 1,
+      "usd_exists": true
+    },
+    {
+      "bin": "source_bin_07",
+      "collision_prims": 1,
+      "usd_exists": true
+    },
+    {
+      "bin": "source_bin_08",
+      "collision_prims": 1,
+      "usd_exists": true
+    },
+    {
+      "bin": "source_bin_09",
+      "collision_prims": 1,
+      "usd_exists": true
+    },
+    {
+      "bin": "source_bin_10",
+      "collision_prims": 1,
+      "usd_exists": true
+    }
+  ],
+  "background_assets": 10,
+  "disjoint_from_earlier_pilot": true
+}

@@ -1,0 +1,24 @@
+base: qcfql_train.yaml
+model_name: debug_siglip_qcfql_chunk50
+env:
+  num_envs: 4
+  episode_seconds: 5
+warmup:
+  trajectories: 16
+  updates: 100
+training:
+  total_updates: 1000
+  batch_size: 16
+  replay_capacity: 2048
+  learning_starts: 4
+  updates_per_chunk: 10  # reuse the small debug replay; budget still counts actual optimizer updates
+  log_every_updates: 1
+reward:
+  anneal_updates: 1000
+checkpoint:
+  every_updates: 500
+wandb:
+  mode: disabled
+evaluation:
+  trajectories: 4
+  record_video: true

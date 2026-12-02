@@ -1,0 +1,21 @@
+# Cumulative transfer, batch 02: review index
+
+Five new episodes add 20 objects and five bins to the first batch, for **40 objects and 10 source-specific bins total**. The source episodes are disjoint from the first batch and earlier pilot. The [batch selection](../../configs/selection_batch_02.json) records every object's frame, crop, class, estimated dimensions, material and mass/contact uncertainty. No ABC or other prefabricated object geometry or texture was used. All physical values are provisional priors, not real measurements.
+
+The episode metadata identifies all five walls as **white**; their observed pixel tints vary with exposure. The tabletops are genuinely different: teal-brown marble, light blue, red wood, black marble with white veins, and Qingshan stone. The [background registry](../../assets/backgrounds/video_derived/registry.json) records metadata, clean pixel crops, sampled colors and the visual-only USD overlays. Workstation collision geometry stays unchanged. Distractors are excluded.
+
+| Episode | Source frame | Isaac station/asset preview |
+| --- | --- | --- |
+| 01, teal-brown marble | [Source](batch02_source_01.jpg) | [Video](../../output/reset_2026_10_13/background_previews/batch_02/episode_01_background_assets.mp4) |
+| 02, light blue | [Source](batch02_source_02.jpg) | [Video](../../output/reset_2026_10_13/background_previews/batch_02/episode_02_background_assets.mp4) |
+| 03, red wood | [Source](batch02_source_03.jpg) | [Video](../../output/reset_2026_10_13/background_previews/batch_02/episode_03_background_assets.mp4) |
+| 04, black marble | [Source](batch02_source_04.jpg) | [Video](../../output/reset_2026_10_13/background_previews/batch_02/episode_04_background_assets.mp4) |
+| 05, Qingshan stone | [Source](batch02_source_05.jpg) | [Video](../../output/reset_2026_10_13/background_previews/batch_02/episode_05_background_assets.mp4) |
+
+Review the [20 source object crops](source_object_crops.jpg) against four Isaac object-only videos: [group 1](../../output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_1.mp4), [group 2](../../output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_2.mp4), [group 3](../../output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_3.mp4), and [group 4](../../output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_4.mp4). The [source/bin/background verification summary](verification_summary.json) checks batch disjointness, registry totals and bin collision prims. The [preview montage](background_preview_montage.jpg) shows all five station finishes together. The [object registry](../../assets/objects/real2sim/registry.json), [bin registry](../../assets/objects/real2sim/legacy_bins_registry.json), and [static audit](static_audit.json) provide source and physical-property checks. The [Isaac floor smoke result](asset_physics_smoke_20.json) checks only gross collision/fall-through.
+
+The [cumulative coverage matrix](coverage.json) maps all 40 assets to gallery and accepted-demo videos. All 40 appear in a gallery; four currently appear in accepted IK diagnostics.
+
+No new IK demonstration was attempted for this batch. The first batch already has strict [one](../../output/reset_2026_10_13/ik_demos/simple_01_yellow_flower_bowl_seed_20261013.mp4), [two](../../output/reset_2026_10_13/ik_demos/two_02_deep_saucer_seed_20261013.mp4), and [three-object](../../output/reset_2026_10_13/ik_demos/medium_03_deep_saucer_bowl_seed_20261013.mp4) contact-driven examples. The [failure triage](failure_triage.md) explains which harder attempts point toward asset or verifier work and which should be left for later policy development. Station previews are static scene checks, not task-completion claims.
+
+Current limitations for review: dimensions and hidden sides are estimated from RGB; material labels, mass, friction and restitution are not measured; textured radial templates cannot exactly reconstruct every square rim, handle or deep bowl; translucent bin walls remain visually faint in some camera angles. The black YAM gripper preview still uses the source robot's sliding-finger kinematics rather than a modeled crank mechanism. Review the visual and contact evidence before promoting assets beyond provisional status.

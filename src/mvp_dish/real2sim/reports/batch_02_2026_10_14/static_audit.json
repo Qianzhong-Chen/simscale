@@ -1,0 +1,251 @@
+{
+  "total_registry_assets": 40,
+  "batch_assets": 20,
+  "batch_episodes": 5,
+  "batch_objects_pass": true,
+  "batch_backgrounds_pass": true,
+  "objects": [
+    {
+      "asset": "marble_gold_saucer",
+      "episode": "episode_0197f538-cd15-7182-846a-8817190d5f7b",
+      "class_id": "plate_shallow",
+      "texture": true,
+      "mass_kg": 0.21220000088214874,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "marble_grey_bowl",
+      "episode": "episode_0197f538-cd15-7182-846a-8817190d5f7b",
+      "class_id": "bowl",
+      "texture": true,
+      "mass_kg": 0.21320000290870667,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "marble_white_rim_plate",
+      "episode": "episode_0197f538-cd15-7182-846a-8817190d5f7b",
+      "class_id": "plate_shallow",
+      "texture": true,
+      "mass_kg": 0.49630001187324524,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "marble_white_bowl",
+      "episode": "episode_0197f538-cd15-7182-846a-8817190d5f7b",
+      "class_id": "bowl",
+      "texture": true,
+      "mass_kg": 0.23250000178813934,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "blue_table_cobalt_bowl",
+      "episode": "episode_0197f8c5-70d0-7498-b3dd-e1841e4448db",
+      "class_id": "bowl",
+      "texture": true,
+      "mass_kg": 0.243599995970726,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "blue_table_floral_plate",
+      "episode": "episode_0197f8c5-70d0-7498-b3dd-e1841e4448db",
+      "class_id": "plate_shallow",
+      "texture": true,
+      "mass_kg": 0.3675999939441681,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "blue_table_white_mug",
+      "episode": "episode_0197f8c5-70d0-7498-b3dd-e1841e4448db",
+      "class_id": "mug",
+      "texture": true,
+      "mass_kg": 0.22499999403953552,
+      "colliders": 90,
+      "meshes": 93,
+      "pass_static": true
+    },
+    {
+      "asset": "blue_table_cream_bowl",
+      "episode": "episode_0197f8c5-70d0-7498-b3dd-e1841e4448db",
+      "class_id": "bowl",
+      "texture": true,
+      "mass_kg": 0.34119999408721924,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "wood_lime_plate",
+      "episode": "episode_01980fd8-cfd5-7b16-b995-feedbacf302b",
+      "class_id": "plate_shallow",
+      "texture": true,
+      "mass_kg": 0.10249999910593033,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "wood_white_mug",
+      "episode": "episode_01980fd8-cfd5-7b16-b995-feedbacf302b",
+      "class_id": "mug",
+      "texture": true,
+      "mass_kg": 0.22689999639987946,
+      "colliders": 90,
+      "meshes": 93,
+      "pass_static": true
+    },
+    {
+      "asset": "wood_teal_bowl",
+      "episode": "episode_01980fd8-cfd5-7b16-b995-feedbacf302b",
+      "class_id": "bowl",
+      "texture": true,
+      "mass_kg": 0.22910000383853912,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "wood_umber_mug",
+      "episode": "episode_01980fd8-cfd5-7b16-b995-feedbacf302b",
+      "class_id": "mug",
+      "texture": true,
+      "mass_kg": 0.23989999294281006,
+      "colliders": 90,
+      "meshes": 93,
+      "pass_static": true
+    },
+    {
+      "asset": "black_marble_yellow_plate",
+      "episode": "episode_01981107-b4d8-72ce-9ec6-3bd5cc00f3f5",
+      "class_id": "plate_shallow",
+      "texture": true,
+      "mass_kg": 0.28940001130104065,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "black_marble_white_bowl",
+      "episode": "episode_01981107-b4d8-72ce-9ec6-3bd5cc00f3f5",
+      "class_id": "bowl",
+      "texture": true,
+      "mass_kg": 0.2791999876499176,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "black_marble_pink_plate",
+      "episode": "episode_01981107-b4d8-72ce-9ec6-3bd5cc00f3f5",
+      "class_id": "plate_shallow",
+      "texture": true,
+      "mass_kg": 0.5085999965667725,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "black_marble_teal_leaf_plate",
+      "episode": "episode_01981107-b4d8-72ce-9ec6-3bd5cc00f3f5",
+      "class_id": "plate_shallow",
+      "texture": true,
+      "mass_kg": 0.4198000133037567,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "stone_blue_plate",
+      "episode": "episode_01981217-c61d-7b72-99f9-a360a6834e2e",
+      "class_id": "plate_shallow",
+      "texture": true,
+      "mass_kg": 0.4672999978065491,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "stone_orange_bowl",
+      "episode": "episode_01981217-c61d-7b72-99f9-a360a6834e2e",
+      "class_id": "bowl",
+      "texture": true,
+      "mass_kg": 0.17080000042915344,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "stone_white_square_dish",
+      "episode": "episode_01981217-c61d-7b72-99f9-a360a6834e2e",
+      "class_id": "plate_square",
+      "texture": true,
+      "mass_kg": 0.21770000457763672,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    },
+    {
+      "asset": "stone_black_bowl",
+      "episode": "episode_01981217-c61d-7b72-99f9-a360a6834e2e",
+      "class_id": "bowl",
+      "texture": true,
+      "mass_kg": 0.2531999945640564,
+      "colliders": 72,
+      "meshes": 74,
+      "pass_static": true
+    }
+  ],
+  "backgrounds": [
+    {
+      "episode": "episode_0197f538-cd15-7182-846a-8817190d5f7b",
+      "surface": "Teal-brown marble veining",
+      "walls": "white",
+      "panels": 4,
+      "table_texture": true,
+      "pass_static": true
+    },
+    {
+      "episode": "episode_0197f8c5-70d0-7498-b3dd-e1841e4448db",
+      "surface": "light blue",
+      "walls": "white",
+      "panels": 4,
+      "table_texture": true,
+      "pass_static": true
+    },
+    {
+      "episode": "episode_01980fd8-cfd5-7b16-b995-feedbacf302b",
+      "surface": "red wooden",
+      "walls": "white",
+      "panels": 4,
+      "table_texture": true,
+      "pass_static": true
+    },
+    {
+      "episode": "episode_01981107-b4d8-72ce-9ec6-3bd5cc00f3f5",
+      "surface": "Black base with white veins",
+      "walls": "white",
+      "panels": 4,
+      "table_texture": true,
+      "pass_static": true
+    },
+    {
+      "episode": "episode_01981217-c61d-7b72-99f9-a360a6834e2e",
+      "surface": "Qingshan Stone pattern",
+      "walls": "white",
+      "panels": 4,
+      "table_texture": true,
+      "pass_static": true
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Real2Sim Task Builder"
+  short_description: "Build verified robot environments from real demos"
+  default_prompt: "Use $real2sim-task to build a simulator task from my real demonstrations, prepare human review bundles, and validate it with a fixed VLA."

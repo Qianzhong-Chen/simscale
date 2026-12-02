@@ -1,0 +1,53 @@
+{
+  "requested_assets": [
+    "marble_smoky_tumbler",
+    "white_marble_blue_bowl"
+  ],
+  "objects": [
+    {
+      "asset": "marble_smoky_tumbler",
+      "instance_id": "marble_smoky_tumbler",
+      "functional_up_axis_local": [
+        0,
+        0,
+        1
+      ],
+      "gripper_clear_after_release": true
+    },
+    {
+      "asset": "white_marble_blue_bowl",
+      "instance_id": "white_marble_blue_bowl",
+      "functional_up_axis_local": [
+        0,
+        0,
+        1
+      ],
+      "gripper_clear_after_release": true
+    }
+  ],
+  "final_checks": {
+    "marble_smoky_tumbler": {
+      "projected_bounds_containment": "unknown",
+      "dwell_2s_stable": true
+    },
+    "white_marble_blue_bowl": {
+      "projected_bounds_containment": "pass",
+      "dwell_2s_stable": true
+    }
+  },
+  "final_object_quaternions_wxyz": {
+    "marble_smoky_tumbler": [
+      0.9247245788574219,
+      -0.38061198592185974,
+      0.003822705242782831,
+      0.0020871032029390335
+    ],
+    "white_marble_blue_bowl": [
+      0.9999939203262329,
+      -2.8373362511047162e-05,
+      -5.1114868256263435e-05,
+      -0.003477623453363776
+    ]
+  },
+  "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/stack_clear_start/two_object_stack.mp4"
+}

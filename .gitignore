@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.bak
+.DS_Store
+recorded_data/
+**/interaction_jobs/
+/src/mvp_dish/policy/vla/output/
+codex-yamlab-transfer/
+/deps/

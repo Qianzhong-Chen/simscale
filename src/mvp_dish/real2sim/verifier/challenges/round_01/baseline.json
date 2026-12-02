@@ -1,0 +1,35 @@
+{
+  "round": "round_01",
+  "frozen_at_utc": "2026-10-15T22:48:07.413916+00:00",
+  "git_head": "c032bc7e724110a409a07a3d560979d085d06aa3",
+  "inputs": {
+    "src/mvp_dish/real2sim/verifier/outcome.py": {
+      "sha256": "2453fcc97fb4ba3a7397414879c41aa6d6ed18234a9084f32076082edc8e09f8",
+      "bytes": 13502
+    },
+    "src/mvp_dish/real2sim/verifier/task_contract.json": {
+      "sha256": "abaee3fc4c868310e9fca84b31df2537d7644c2e96b08f5eceeb0af10ab9c12a",
+      "bytes": 2750
+    },
+    "src/mvp_dish/real2sim/verifier/legacy_visual_review.json": {
+      "sha256": "00f73b33d6d6a934e6b3f3573506e40415ef21995f8bb0772a0ec2232b8acba7",
+      "bytes": 16637
+    },
+    "src/mvp_dish/real2sim/verifier/reports/interaction_retest.json": {
+      "sha256": "f7117c412cf01fe35855656bae7732171a6bf09ef7390904947471d08faade79",
+      "bytes": 140885
+    },
+    "src/mvp_dish/real2sim/verifier/reports/episode_index.json": {
+      "sha256": "264cae9fc382e357cdd5b418a74b7a78c752647470be622df8eb1996533b7c33",
+      "bytes": 241103
+    }
+  },
+  "baseline_result": {
+    "evaluated": 55,
+    "pass_provisional": 30,
+    "fail": 24,
+    "unknown": 1
+  },
+  "scope": "Read-only independent challenge of task outcome contract and measurement. No rule changes until findings are adjudicated.",
+  "target_findings_per_round": "3 to 5 evidence-backed distinct issues; fewer if unsupported"
+}

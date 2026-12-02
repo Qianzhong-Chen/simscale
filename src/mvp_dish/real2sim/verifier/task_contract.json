@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task_id": "place_the_mixed_dishes_into_the_plastic_bin",
+  "status": "initial_draft",
+  "source_evidence": {
+    "episode_index": "reports/episode_index.json",
+    "human_demonstrations_are_successful": true,
+    "same_task": true,
+    "primary_camera_views": ["top", "left", "right"],
+    "representative_frames": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/review_manifest.json"
+  },
+  "required_outcomes": [
+    {
+      "id": "all_requested_objects_present",
+      "meaning": "Every requested manipulated physical instance has a distinct final state and is evaluated. Identical asset types need distinct instance IDs.",
+      "basis": "task_instruction"
+    },
+    {
+      "id": "inside_bin",
+      "meaning": "Each object's center lies inside the bin footprint and its conservative projected bounding box exceeds the nominal bin rectangle by at most 15 mm; a stack may rise above its rim.",
+      "basis": "task_instruction_and_existing_contract",
+      "projected_bounds_overhang_tolerance_m": 0.015,
+      "bin_opening_rule": {
+        "applies_when": "the scene's bin entry declares `opening` (inner wall profile, floor and rim heights, outer rim rectangle); otherwise the projected-bounds rule above is used in the bin's own (yawed) frame",
+        "pass": "object centre inside the inner opening, no part embedded in a wall below the rim or in the floor beyond the tolerance, and the centre below the rim or the object resting on another contained object",
+        "fail": "centre outside the outer rim rectangle, or wall/floor penetration beyond the tolerance (a simulator contact fault, flagged wall_penetration)",
+        "unknown": "centre above the wall itself, or centre above the rim with no contained object under it",
+        "flags": ["rim_resting", "stacked_above_rim", "wall_contact", "wall_penetration", "centre_outside_bin", "centre_over_wall", "above_rim"],
+        "rim_resting_counts_as": "pass (flagged); default chosen by the agent 2026-11-16, the user approved the proposal without choosing",
+        "penetration_tolerance_m": 0.010,
+        "penetration_tolerance_basis": "objects pressed by the gripper sink a few mm into thin colliders (two re-scored placements at 6 mm look normal in video); plates pushed through walls go 14-77 mm",
+        "rim_band_m": 0.005,
+        "rim_flag_m": 0.005,
+        "status": "user_approved_proposal_2026-11-16"
+      }
+    },
+    {
+      "id": "released",
+      "meaning": "No requested object is held or supported by the gripper at the end.",
+      "basis": "task_intent_and_human_demonstrations"
+    },
+    {
+      "id": "supported_and_stable",
+      "meaning": "Each object is supported by the bin or another contained object and remains stable after release.",
+      "basis": "task_intent_and_existing_contract",
+      "target_dwell_s": 2.0
+    },
+    {
+      "id": "functional_orientation",
+      "meaning": "Dishware opening or food side may tilt up to 120 degrees from world up; more inverted placements fail.",
+      "basis": "user_correction_for_upside_down_deep_dish; user_correction_allowing_sideways_placements",
+      "status": "user_confirmed_tolerance",
+      "applicability": "dishware with a defined opening or food-facing side",
+      "measurement": "Compare each final quaternion with a declared local functional-up axis; the initial pose is not an orientation reference.",
+      "orientation_cosine_min": -0.5
+    }
+  ],
+  "valid_alternatives": ["either arm", "any grasp style", "any placement order", "stable stacking above bin rim"],
+  "execution_diagnostics_excluded_from_outcome": ["finger_closure_blocked_during_lift", "rim_bracket_at_close", "preclose_object_stable", "lifted_by_contact"],
+  "current_measurement_limits": [
+    "Existing interaction JSON records final position and one speed sample, but no final object quaternion or contact support graph.",
+    "Legacy inside_bin flags use a circular radius proxy rather than the full rotated object footprint. New reports include a conservative rotated-AABB certificate, which can be inconclusive near a bin wall.",
+    "Legacy reports contain only a final speed sample, not a measured two-second stability dwell. New Isaac reports include a two-second sampled dwell; this path has not yet been exercised in a new run.",
+    "Visual support labels from final frames are provisional until contact-based support is measured."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/verifier/challenges/round_04/cup_verified/wall_leaning_tumbler.mp4",
+  "old_strict_validation_passed": null,
+  "status": "unknown",
+  "confidence": "insufficient_evidence",
+  "objects": [
+    {
+      "asset": "marble_smoky_tumbler",
+      "instance_id": "marble_smoky_tumbler",
+      "checks": {
+        "inside_bin": {
+          "status": "pass",
+          "evidence": "Isaac final-state render and exact compiled mesh vertices inside nominal bin footprint",
+          "note": "visual_containment=yes"
+        },
+        "released": {
+          "status": "pass",
+          "evidence": "sim_gripper_distance_proxy",
+          "note": ""
+        },
+        "stable": {
+          "status": "pass",
+          "evidence": "sim_two_second_dwell",
+          "note": ""
+        },
+        "functional_orientation": {
+          "status": "unknown",
+          "evidence": "conflicting_sim_orientation_and_visual_review",
+          "note": "functional_up_cosine=0.556; visual_review=side; Isaac final-state render and exact compiled mesh vertices inside nominal bin footprint"
+        },
+        "supported": {
+          "status": "pass",
+          "evidence": "Isaac final-state render and exact compiled mesh vertices inside nominal bin footprint",
+          "note": ""
+        }
+      },
+      "status": "unknown"
+    }
+  ],
+  "execution_diagnostics": [],
+  "limits": [
+    "support based on visual review, not measured contact graph"
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "total_assets": 40,
+  "gallery_covered": 40,
+  "accepted_demo_covered": 4,
+  "rows": [
+    {
+      "asset": "blue_floral_small_bowl",
+      "episode": "episode_0197f5af-39da-7ece-814a-3a12e5d875e8",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "cream_blue_round_plate",
+      "episode": "episode_0197f5af-39da-7ece-814a-3a12e5d875e8",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "yellow_flower_bowl",
+      "episode": "episode_0197f5af-39da-7ece-814a-3a12e5d875e8",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo": [
+        "output/reset_2026_10_13/ik_demos/simple_01_yellow_flower_bowl_seed_20261013.mp4"
+      ]
+    },
+    {
+      "asset": "fruit_graphic_plate",
+      "episode": "episode_0197f5af-39da-7ece-814a-3a12e5d875e8",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "pale_yellow_mug",
+      "episode": "episode_0197f7b4-abd7-7e21-aa80-64cc3e8ddd4e",
+      "class_id": "mug",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "white_round_bowl",
+      "episode": "episode_0197f7b4-abd7-7e21-aa80-64cc3e8ddd4e",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "olive_translucent_cup",
+      "episode": "episode_0197f7b4-abd7-7e21-aa80-64cc3e8ddd4e",
+      "class_id": "cup",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "speckled_cream_plate",
+      "episode": "episode_0197f7b4-abd7-7e21-aa80-64cc3e8ddd4e",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "sky_blue_plate",
+      "episode": "episode_0198111d-561e-7e36-bc24-83f9b7af2e78",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "orange_square_dish",
+      "episode": "episode_0198111d-561e-7e36-bc24-83f9b7af2e78",
+      "class_id": "plate_square",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "taupe_tumbler",
+      "episode": "episode_0198111d-561e-7e36-bc24-83f9b7af2e78",
+      "class_id": "cup",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "ivory_small_bowl",
+      "episode": "episode_0198111d-561e-7e36-bc24-83f9b7af2e78",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "cream_deep_dish",
+      "episode": "episode_0199d3de-16c4-7671-9e54-37dfb4ba5e5e",
+      "class_id": "plate_deep",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo": [
+        "output/reset_2026_10_13/ik_demos/two_02_deep_saucer_seed_20261013.mp4",
+        "output/reset_2026_10_13/ik_demos/medium_03_deep_saucer_bowl_seed_20261013.mp4"
+      ]
+    },
+    {
+      "asset": "black_glaze_bowl",
+      "episode": "episode_0199d3de-16c4-7671-9e54-37dfb4ba5e5e",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo": [
+        "output/reset_2026_10_13/ik_demos/medium_03_deep_saucer_bowl_seed_20261013.mp4"
+      ]
+    },
+    {
+      "asset": "rose_handle_mug",
+      "episode": "episode_0199d3de-16c4-7671-9e54-37dfb4ba5e5e",
+      "class_id": "mug",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "blue_ornate_saucer",
+      "episode": "episode_0199d3de-16c4-7671-9e54-37dfb4ba5e5e",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo": [
+        "output/reset_2026_10_13/ik_demos/two_02_deep_saucer_seed_20261013.mp4",
+        "output/reset_2026_10_13/ik_demos/medium_03_deep_saucer_bowl_seed_20261013.mp4"
+      ]
+    },
+    {
+      "asset": "white_square_platter",
+      "episode": "episode_0199d4ee-3acb-7f8e-8a29-7bb4d53f5a48",
+      "class_id": "plate_square",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "turquoise_dot_plate",
+      "episode": "episode_0199d4ee-3acb-7f8e-8a29-7bb4d53f5a48",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "red_lettered_plate",
+      "episode": "episode_0199d4ee-3acb-7f8e-8a29-7bb4d53f5a48",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "gold_glaze_bowl",
+      "episode": "episode_0199d4ee-3acb-7f8e-8a29-7bb4d53f5a48",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "marble_gold_saucer",
+      "episode": "episode_0197f538-cd15-7182-846a-8817190d5f7b",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "marble_grey_bowl",
+      "episode": "episode_0197f538-cd15-7182-846a-8817190d5f7b",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "marble_white_rim_plate",
+      "episode": "episode_0197f538-cd15-7182-846a-8817190d5f7b",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "marble_white_bowl",
+      "episode": "episode_0197f538-cd15-7182-846a-8817190d5f7b",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "blue_table_cobalt_bowl",
+      "episode": "episode_0197f8c5-70d0-7498-b3dd-e1841e4448db",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "blue_table_floral_plate",
+      "episode": "episode_0197f8c5-70d0-7498-b3dd-e1841e4448db",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "blue_table_white_mug",
+      "episode": "episode_0197f8c5-70d0-7498-b3dd-e1841e4448db",
+      "class_id": "mug",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "blue_table_cream_bowl",
+      "episode": "episode_0197f8c5-70d0-7498-b3dd-e1841e4448db",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "wood_lime_plate",
+      "episode": "episode_01980fd8-cfd5-7b16-b995-feedbacf302b",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "wood_white_mug",
+      "episode": "episode_01980fd8-cfd5-7b16-b995-feedbacf302b",
+      "class_id": "mug",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "wood_teal_bowl",
+      "episode": "episode_01980fd8-cfd5-7b16-b995-feedbacf302b",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "wood_umber_mug",
+      "episode": "episode_01980fd8-cfd5-7b16-b995-feedbacf302b",
+      "class_id": "mug",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "black_marble_yellow_plate",
+      "episode": "episode_01981107-b4d8-72ce-9ec6-3bd5cc00f3f5",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "black_marble_white_bowl",
+      "episode": "episode_01981107-b4d8-72ce-9ec6-3bd5cc00f3f5",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "black_marble_pink_plate",
+      "episode": "episode_01981107-b4d8-72ce-9ec6-3bd5cc00f3f5",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "black_marble_teal_leaf_plate",
+      "episode": "episode_01981107-b4d8-72ce-9ec6-3bd5cc00f3f5",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "stone_blue_plate",
+      "episode": "episode_01981217-c61d-7b72-99f9-a360a6834e2e",
+      "class_id": "plate_shallow",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "stone_orange_bowl",
+      "episode": "episode_01981217-c61d-7b72-99f9-a360a6834e2e",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "stone_white_square_dish",
+      "episode": "episode_01981217-c61d-7b72-99f9-a360a6834e2e",
+      "class_id": "plate_square",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo": []
+    },
+    {
+      "asset": "stone_black_bowl",
+      "episode": "episode_01981217-c61d-7b72-99f9-a360a6834e2e",
+      "class_id": "bowl",
+      "gallery": [
+        "output/reset_2026_10_13/asset_showcase/batch_02/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo": []
+    }
+  ]
+}

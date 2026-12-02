@@ -1,0 +1,7 @@
+{
+  "marble_smoky_tumbler": {
+    "support": "yes",
+    "inside_bin": "yes",
+    "evidence": "Isaac final-state render and exact compiled mesh vertices inside nominal bin footprint"
+  }
+}

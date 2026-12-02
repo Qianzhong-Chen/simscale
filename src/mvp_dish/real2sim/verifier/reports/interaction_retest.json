@@ -1,0 +1,3505 @@
+{
+  "schema_version": 1,
+  "contract": "task_contract.json",
+  "count": 55,
+  "status_counts": {
+    "fail": 24,
+    "pass": 30,
+    "unknown": 1
+  },
+  "old_strict_passes": 8,
+  "new_outcomes": [
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/pair_blue_dark_bowl_blue_cyan_handled_cup_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "blue_dark_bowl",
+          "instance_id": "blue_dark_bowl",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        },
+        {
+          "asset": "blue_cyan_handled_cup",
+          "instance_id": "blue_cyan_handled_cup",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "blue_dark_bowl",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "blue_dark_bowl",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        },
+        {
+          "asset": "blue_cyan_handled_cup",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "blue_cyan_handled_cup",
+          "check": "rim_bracket_at_close",
+          "severity": "failure"
+        },
+        {
+          "asset": "blue_cyan_handled_cup",
+          "check": "lifted_by_contact",
+          "severity": "failure"
+        },
+        {
+          "asset": "blue_cyan_handled_cup",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "blue_cyan_handled_cup",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        },
+        {
+          "asset": "blue_cyan_handled_cup",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/pair_blue_dark_bowl_blue_cyan_handled_cup_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/pair_blue_dark_bowl_blue_cyan_handled_cup_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/pair_jasper_tan_cup_jasper_fruit_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "jasper_tan_cup",
+          "instance_id": "jasper_tan_cup",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/000_pair_jasper_tan_cup_jasper_fruit_plate_seed_0.png; final top and oblique views at approximately 23.65 s; visual review shows upright object resting in bin",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/000_pair_jasper_tan_cup_jasper_fruit_plate_seed_0.png; final top and oblique views at approximately 23.65 s; visual review shows upright object resting in bin",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        },
+        {
+          "asset": "jasper_fruit_plate",
+          "instance_id": "jasper_fruit_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/000_pair_jasper_tan_cup_jasper_fruit_plate_seed_0.png; final top and oblique views at approximately 23.65 s; visual review shows upright object resting in bin",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/000_pair_jasper_tan_cup_jasper_fruit_plate_seed_0.png; final top and oblique views at approximately 23.65 s; visual review shows upright object resting in bin",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "jasper_tan_cup",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "jasper_tan_cup",
+          "check": "rim_bracket_at_close",
+          "severity": "failure"
+        },
+        {
+          "asset": "jasper_fruit_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/pair_jasper_tan_cup_jasper_fruit_plate_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/pair_jasper_tan_cup_jasper_fruit_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/pair_olive_blue_floral_bowl_olive_small_floral_dish_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "olive_blue_floral_bowl",
+          "instance_id": "olive_blue_floral_bowl",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "fail",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_failed_review_2026_10_15/001_pair_olive_blue_floral_bowl_olive_small_floral_dish_seed_0.png; final top and oblique views show the bowl resting on its side in the bin",
+              "note": "review=side"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_failed_review_2026_10_15/001_pair_olive_blue_floral_bowl_olive_small_floral_dish_seed_0.png; final top and oblique views show the bowl resting on its side in the bin",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        },
+        {
+          "asset": "olive_small_floral_dish",
+          "instance_id": "olive_small_floral_dish",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_failed_review_2026_10_15/001_pair_olive_blue_floral_bowl_olive_small_floral_dish_seed_0.png; final top and oblique views show the dish upright within the bin; legacy radius proxy reports false near the wall",
+              "note": "visual_containment=yes"
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_failed_review_2026_10_15/001_pair_olive_blue_floral_bowl_olive_small_floral_dish_seed_0.png; final top and oblique views show the dish upright within the bin; legacy radius proxy reports false near the wall",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_failed_review_2026_10_15/001_pair_olive_blue_floral_bowl_olive_small_floral_dish_seed_0.png; final top and oblique views show the dish upright within the bin; legacy radius proxy reports false near the wall",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "olive_blue_floral_bowl",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "olive_blue_floral_bowl",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "olive_blue_floral_bowl",
+          "check": "rim_bracket_at_close",
+          "severity": "failure"
+        },
+        {
+          "asset": "olive_small_floral_dish",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "olive_small_floral_dish",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/pair_olive_blue_floral_bowl_olive_small_floral_dish_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/pair_olive_blue_floral_bowl_olive_small_floral_dish_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/pair_red_teal_cup_red_gray_handled_mug_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "red_teal_cup",
+          "instance_id": "red_teal_cup",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "unknown"
+        },
+        {
+          "asset": "red_gray_handled_mug",
+          "instance_id": "red_gray_handled_mug",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "red_teal_cup",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "red_gray_handled_mug",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "red_gray_handled_mug",
+          "check": "rim_bracket_at_close",
+          "severity": "failure"
+        },
+        {
+          "asset": "red_gray_handled_mug",
+          "check": "lifted_by_contact",
+          "severity": "failure"
+        },
+        {
+          "asset": "red_gray_handled_mug",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "red_gray_handled_mug",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        },
+        {
+          "asset": "red_gray_handled_mug",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/pair_red_teal_cup_red_gray_handled_mug_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/pair_red_teal_cup_red_gray_handled_mug_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/pair_stone_orange_bowl_stone_green_cup_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "stone_orange_bowl",
+          "instance_id": "stone_orange_bowl",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/001_pair_stone_orange_bowl_stone_green_cup_seed_0.png; final top and oblique views at approximately 23.65 s; visual review shows upright object resting in bin",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/001_pair_stone_orange_bowl_stone_green_cup_seed_0.png; final top and oblique views at approximately 23.65 s; visual review shows upright object resting in bin",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        },
+        {
+          "asset": "stone_green_cup",
+          "instance_id": "stone_green_cup",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/001_pair_stone_orange_bowl_stone_green_cup_seed_0.png; final top and oblique views at approximately 23.65 s; visual review shows upright object resting in bin",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/001_pair_stone_orange_bowl_stone_green_cup_seed_0.png; final top and oblique views at approximately 23.65 s; visual review shows upright object resting in bin",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "stone_orange_bowl",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "stone_orange_bowl",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "stone_green_cup",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/pair_stone_orange_bowl_stone_green_cup_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/pair_stone_orange_bowl_stone_green_cup_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_blue_green_floral_bowl_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "blue_green_floral_bowl",
+          "instance_id": "blue_green_floral_bowl",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video hybrid_batch_02/output/interactions/fail/single_blue_green_floral_bowl_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video hybrid_batch_02/output/interactions/fail/single_blue_green_floral_bowl_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "blue_green_floral_bowl",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "blue_green_floral_bowl",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_blue_green_floral_bowl_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/single_blue_green_floral_bowl_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_blue_square_floral_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "blue_square_floral_plate",
+          "instance_id": "blue_square_floral_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "blue_square_floral_plate",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "blue_square_floral_plate",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        },
+        {
+          "asset": "blue_square_floral_plate",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_blue_square_floral_plate_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/single_blue_square_floral_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_jasper_blue_dotted_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "jasper_blue_dotted_plate",
+          "instance_id": "jasper_blue_dotted_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "jasper_blue_dotted_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "jasper_blue_dotted_plate",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "jasper_blue_dotted_plate",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        },
+        {
+          "asset": "jasper_blue_dotted_plate",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_jasper_blue_dotted_plate_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/single_jasper_blue_dotted_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_jasper_white_floral_dish_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "jasper_white_floral_dish",
+          "instance_id": "jasper_white_floral_dish",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "fail",
+              "evidence": "agent review of final top and oblique frames; source video hybrid_batch_02/output/interactions/fail/single_jasper_white_floral_dish_seed_0.mp4",
+              "note": "review=down"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video hybrid_batch_02/output/interactions/fail/single_jasper_white_floral_dish_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "jasper_white_floral_dish",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_jasper_white_floral_dish_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/single_jasper_white_floral_dish_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_olive_copper_cup_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "olive_copper_cup",
+          "instance_id": "olive_copper_cup",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/002_single_olive_copper_cup_seed_0.png; final top and oblique views at approximately 11.65 s; visual review shows upright object resting in bin",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/002_single_olive_copper_cup_seed_0.png; final top and oblique views at approximately 11.65 s; visual review shows upright object resting in bin",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "olive_copper_cup",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "olive_copper_cup",
+          "check": "rim_bracket_at_close",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_olive_copper_cup_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/single_olive_copper_cup_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_olive_pale_rim_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "olive_pale_rim_plate",
+          "instance_id": "olive_pale_rim_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/003_single_olive_pale_rim_plate_seed_0.png; final top and oblique views at approximately 11.65 s; visual review shows upright object resting in bin",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/003_single_olive_pale_rim_plate_seed_0.png; final top and oblique views at approximately 11.65 s; visual review shows upright object resting in bin",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "olive_pale_rim_plate",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "olive_pale_rim_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_olive_pale_rim_plate_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/single_olive_pale_rim_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_olive_watermelon_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "olive_watermelon_plate",
+          "instance_id": "olive_watermelon_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "olive_watermelon_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "olive_watermelon_plate",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "olive_watermelon_plate",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        },
+        {
+          "asset": "olive_watermelon_plate",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_olive_watermelon_plate_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/single_olive_watermelon_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_red_cream_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "red_cream_plate",
+          "instance_id": "red_cream_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/004_single_red_cream_plate_seed_0.png; final top and oblique views at approximately 11.65 s; visual review shows upright object resting in bin",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/004_single_red_cream_plate_seed_0.png; final top and oblique views at approximately 11.65 s; visual review shows upright object resting in bin",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "red_cream_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_red_cream_plate_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/single_red_cream_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_stone_gray_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "stone_gray_plate",
+          "instance_id": "stone_gray_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "stone_gray_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "stone_gray_plate",
+          "check": "rim_bracket_at_close",
+          "severity": "failure"
+        },
+        {
+          "asset": "stone_gray_plate",
+          "check": "lifted_by_contact",
+          "severity": "failure"
+        },
+        {
+          "asset": "stone_gray_plate",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "stone_gray_plate",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        },
+        {
+          "asset": "stone_gray_plate",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_stone_gray_plate_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/single_stone_gray_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_stone_white_square_dish_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "stone_white_square_dish",
+          "instance_id": "stone_white_square_dish",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/005_single_stone_white_square_dish_seed_0.png; final top and oblique views at approximately 11.65 s; visual review shows upright object resting in bin",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/005_single_stone_white_square_dish_seed_0.png; final top and oblique views at approximately 11.65 s; visual review shows upright object resting in bin",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "stone_white_square_dish",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "stone_white_square_dish",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "stone_white_square_dish",
+          "check": "rim_bracket_at_close",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/hybrid_batch_02/output/interactions/fail/single_stone_white_square_dish_seed_0.json",
+      "key": "hybrid_batch_02/output/interactions/fail/single_stone_white_square_dish_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "leaf_blue_floral_plate",
+          "instance_id": "leaf_blue_floral_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "leaf_blue_floral_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_leaf_blue_split_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "leaf_blue_split_plate",
+          "instance_id": "leaf_blue_split_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/006_single_leaf_blue_split_plate_seed_0.png; final top and oblique views at approximately 12.55 s; visual review shows upright object resting in bin",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/006_single_leaf_blue_split_plate_seed_0.png; final top and oblique views at approximately 12.55 s; visual review shows upright object resting in bin",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "leaf_blue_split_plate",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "leaf_blue_split_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_leaf_blue_split_plate_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_leaf_blue_split_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "leaf_brown_rim_dish",
+          "instance_id": "leaf_brown_rim_dish",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "leaf_brown_rim_dish",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "leaf_brown_rim_dish",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_marble_blue_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "marble_blue_plate",
+          "instance_id": "marble_blue_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_marble_blue_plate_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_marble_blue_plate_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "marble_blue_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_marble_blue_plate_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_marble_blue_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_marble_smoky_tumbler_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "marble_smoky_tumbler",
+          "instance_id": "marble_smoky_tumbler",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_marble_smoky_tumbler_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_marble_smoky_tumbler_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "marble_smoky_tumbler",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "marble_smoky_tumbler",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "marble_smoky_tumbler",
+          "check": "rim_bracket_at_close",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_marble_smoky_tumbler_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_marble_smoky_tumbler_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_speckled_black_radial_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "speckled_black_radial_plate",
+          "instance_id": "speckled_black_radial_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_speckled_black_radial_plate_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_speckled_black_radial_plate_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "speckled_black_radial_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_speckled_black_radial_plate_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_speckled_black_radial_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_speckled_blue_split_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "speckled_blue_split_plate",
+          "instance_id": "speckled_blue_split_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/007_single_speckled_blue_split_plate_seed_0.png; final top and oblique views at approximately 12.55 s; visual review shows upright object resting in bin",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/007_single_speckled_blue_split_plate_seed_0.png; final top and oblique views at approximately 12.55 s; visual review shows upright object resting in bin",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "speckled_blue_split_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_speckled_blue_split_plate_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_speckled_blue_split_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_speckled_teal_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "speckled_teal_plate",
+          "instance_id": "speckled_teal_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/008_single_speckled_teal_plate_seed_0.png; final top and oblique views at approximately 12.55 s; visual review shows upright object resting in bin",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/008_single_speckled_teal_plate_seed_0.png; final top and oblique views at approximately 12.55 s; visual review shows upright object resting in bin",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "speckled_teal_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_speckled_teal_plate_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_speckled_teal_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_white_marble_black_bowl_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "white_marble_black_bowl",
+          "instance_id": "white_marble_black_bowl",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_white_marble_black_bowl_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_white_marble_black_bowl_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "white_marble_black_bowl",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_white_marble_black_bowl_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_white_marble_black_bowl_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_white_marble_blue_bowl_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "white_marble_blue_bowl",
+          "instance_id": "white_marble_blue_bowl",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "fail",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_white_marble_blue_bowl_seed_0.mp4",
+              "note": "review=down"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_white_marble_blue_bowl_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "white_marble_blue_bowl",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "white_marble_blue_bowl",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_white_marble_blue_bowl_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_white_marble_blue_bowl_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_white_marble_orange_bowl_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "white_marble_orange_bowl",
+          "instance_id": "white_marble_orange_bowl",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "fail",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_white_marble_orange_bowl_seed_0.mp4",
+              "note": "review=down"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_white_marble_orange_bowl_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "white_marble_orange_bowl",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_white_marble_orange_bowl_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_white_marble_orange_bowl_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "white_marble_yellow_saucer",
+          "instance_id": "white_marble_yellow_saucer",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "white_marble_yellow_saucer",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "white_marble_yellow_saucer",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "white_marble_yellow_saucer",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_wood_small_floral_bowl_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "wood_small_floral_bowl",
+          "instance_id": "wood_small_floral_bowl",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_wood_small_floral_bowl_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/fail/single_wood_small_floral_bowl_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "wood_small_floral_bowl",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "wood_small_floral_bowl",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/fail/single_wood_small_floral_bowl_seed_0.json",
+      "key": "team_a/output/interactions/fail/single_wood_small_floral_bowl_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_leaf_fruit_plate_seed_0.mp4",
+      "old_strict_validation_passed": true,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "leaf_fruit_plate",
+          "instance_id": "leaf_fruit_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_leaf_fruit_plate_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_leaf_fruit_plate_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_leaf_fruit_plate_seed_0.json",
+      "key": "team_a/output/interactions/success/single_leaf_fruit_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_marble_red_handled_cup_seed_0.mp4",
+      "old_strict_validation_passed": true,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "marble_red_handled_cup",
+          "instance_id": "marble_red_handled_cup",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_marble_red_handled_cup_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_marble_red_handled_cup_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_marble_red_handled_cup_seed_0.json",
+      "key": "team_a/output/interactions/success/single_marble_red_handled_cup_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_marble_white_deep_dish_seed_0.mp4",
+      "old_strict_validation_passed": true,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "marble_white_deep_dish",
+          "instance_id": "marble_white_deep_dish",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "fail",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_marble_white_deep_dish_seed_0.mp4",
+              "note": "review=down"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_marble_white_deep_dish_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_marble_white_deep_dish_seed_0.json",
+      "key": "team_a/output/interactions/success/single_marble_white_deep_dish_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_speckled_yellow_plate_seed_0.mp4",
+      "old_strict_validation_passed": true,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "speckled_yellow_plate",
+          "instance_id": "speckled_yellow_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "fail",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_speckled_yellow_plate_seed_0.mp4",
+              "note": "review=down"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_speckled_yellow_plate_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_speckled_yellow_plate_seed_0.json",
+      "key": "team_a/output/interactions/success/single_speckled_yellow_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_wood_brown_rim_dish_seed_0.mp4",
+      "old_strict_validation_passed": true,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "wood_brown_rim_dish",
+          "instance_id": "wood_brown_rim_dish",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_wood_brown_rim_dish_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_wood_brown_rim_dish_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "wood_brown_rim_dish",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_wood_brown_rim_dish_seed_0.json",
+      "key": "team_a/output/interactions/success/single_wood_brown_rim_dish_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_wood_fruit_plate_seed_0.mp4",
+      "old_strict_validation_passed": true,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "wood_fruit_plate",
+          "instance_id": "wood_fruit_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_wood_fruit_plate_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_wood_fruit_plate_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_wood_fruit_plate_seed_0.json",
+      "key": "team_a/output/interactions/success/single_wood_fruit_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_wood_pale_split_plate_seed_0.mp4",
+      "old_strict_validation_passed": true,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "wood_pale_split_plate",
+          "instance_id": "wood_pale_split_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "fail",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_wood_pale_split_plate_seed_0.mp4",
+              "note": "review=down"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_a/output/interactions/success/single_wood_pale_split_plate_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "wood_pale_split_plate",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_a/output/interactions/success/single_wood_pale_split_plate_seed_0.json",
+      "key": "team_a/output/interactions/success/single_wood_pale_split_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "leaf_blue_floral_plate",
+          "instance_id": "leaf_blue_floral_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "leaf_blue_floral_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_leaf_blue_floral_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_leaf_blue_split_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "leaf_blue_split_plate",
+          "instance_id": "leaf_blue_split_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "leaf_blue_split_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "leaf_blue_split_plate",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "leaf_blue_split_plate",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        },
+        {
+          "asset": "leaf_blue_split_plate",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_leaf_blue_split_plate_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_leaf_blue_split_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "leaf_brown_rim_dish",
+          "instance_id": "leaf_brown_rim_dish",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "leaf_brown_rim_dish",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_leaf_brown_rim_dish_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_leaf_fruit_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "leaf_fruit_plate",
+          "instance_id": "leaf_fruit_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "leaf_fruit_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "leaf_fruit_plate",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "leaf_fruit_plate",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        },
+        {
+          "asset": "leaf_fruit_plate",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_leaf_fruit_plate_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_leaf_fruit_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_marble_blue_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "marble_blue_plate",
+          "instance_id": "marble_blue_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_marble_blue_plate_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_marble_blue_plate_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "marble_blue_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_marble_blue_plate_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_marble_blue_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_marble_red_handled_cup_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "marble_red_handled_cup",
+          "instance_id": "marble_red_handled_cup",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "marble_red_handled_cup",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "marble_red_handled_cup",
+          "check": "rim_bracket_at_close",
+          "severity": "failure"
+        },
+        {
+          "asset": "marble_red_handled_cup",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_marble_red_handled_cup_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_marble_red_handled_cup_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_marble_white_deep_dish_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "marble_white_deep_dish",
+          "instance_id": "marble_white_deep_dish",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_marble_white_deep_dish_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_marble_white_deep_dish_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "marble_white_deep_dish",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_marble_white_deep_dish_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_marble_white_deep_dish_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_speckled_black_radial_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "speckled_black_radial_plate",
+          "instance_id": "speckled_black_radial_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_speckled_black_radial_plate_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_speckled_black_radial_plate_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "speckled_black_radial_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_speckled_black_radial_plate_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_speckled_black_radial_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_speckled_blue_split_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "unknown",
+      "confidence": "insufficient_evidence",
+      "objects": [
+        {
+          "asset": "speckled_blue_split_plate",
+          "instance_id": "speckled_blue_split_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "unknown"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "speckled_blue_split_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_speckled_blue_split_plate_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_speckled_blue_split_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_speckled_teal_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "speckled_teal_plate",
+          "instance_id": "speckled_teal_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_speckled_teal_plate_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_speckled_teal_plate_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "speckled_teal_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_speckled_teal_plate_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_speckled_teal_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_speckled_yellow_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "speckled_yellow_plate",
+          "instance_id": "speckled_yellow_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "fail",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_speckled_yellow_plate_seed_0.mp4",
+              "note": "review=down"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_speckled_yellow_plate_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "speckled_yellow_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_speckled_yellow_plate_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_speckled_yellow_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_white_marble_black_bowl_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "white_marble_black_bowl",
+          "instance_id": "white_marble_black_bowl",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_white_marble_black_bowl_seed_0.mp4",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_white_marble_black_bowl_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "white_marble_black_bowl",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_white_marble_black_bowl_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_white_marble_black_bowl_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_white_marble_blue_bowl_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "pass",
+      "confidence": "provisional",
+      "objects": [
+        {
+          "asset": "white_marble_blue_bowl",
+          "instance_id": "white_marble_blue_bowl",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/010_single_white_marble_blue_bowl_seed_0.png; final top and oblique views at approximately 12.55 s; visual review shows upright object resting in bin",
+              "note": "review=up"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "/nfs_us/david_chen/dataset/real2sim_verifier_evidence/interaction_unknown_review_2026_10_15/010_single_white_marble_blue_bowl_seed_0.png; final top and oblique views at approximately 12.55 s; visual review shows upright object resting in bin",
+              "note": ""
+            }
+          },
+          "status": "pass"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "white_marble_blue_bowl",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "white_marble_blue_bowl",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "white_marble_blue_bowl",
+          "check": "rim_bracket_at_close",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_white_marble_blue_bowl_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_white_marble_blue_bowl_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_white_marble_orange_bowl_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "white_marble_orange_bowl",
+          "instance_id": "white_marble_orange_bowl",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "fail",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_white_marble_orange_bowl_seed_0.mp4",
+              "note": "review=side"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_white_marble_orange_bowl_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "white_marble_orange_bowl",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "white_marble_orange_bowl",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_white_marble_orange_bowl_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_white_marble_orange_bowl_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "white_marble_yellow_saucer",
+          "instance_id": "white_marble_yellow_saucer",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "fail",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.mp4",
+              "note": "review=down"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "white_marble_yellow_saucer",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_white_marble_yellow_saucer_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_wood_brown_rim_dish_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "wood_brown_rim_dish",
+          "instance_id": "wood_brown_rim_dish",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "fail",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_wood_brown_rim_dish_seed_0.mp4",
+              "note": "review=down"
+            },
+            "supported": {
+              "status": "pass",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/fail/single_wood_brown_rim_dish_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "wood_brown_rim_dish",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_wood_brown_rim_dish_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_wood_brown_rim_dish_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_wood_fruit_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "wood_fruit_plate",
+          "instance_id": "wood_fruit_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "wood_fruit_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "wood_fruit_plate",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "wood_fruit_plate",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        },
+        {
+          "asset": "wood_fruit_plate",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_wood_fruit_plate_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_wood_fruit_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_wood_pale_split_plate_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "wood_pale_split_plate",
+          "instance_id": "wood_pale_split_plate",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "wood_pale_split_plate",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "wood_pale_split_plate",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "wood_pale_split_plate",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        },
+        {
+          "asset": "wood_pale_split_plate",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_wood_pale_split_plate_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_wood_pale_split_plate_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_wood_small_floral_bowl_seed_0.mp4",
+      "old_strict_validation_passed": false,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "wood_small_floral_bowl",
+          "instance_id": "wood_small_floral_bowl",
+          "checks": {
+            "inside_bin": {
+              "status": "fail",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "unknown",
+              "evidence": "missing_final_quaternion_or_visual_review",
+              "note": "review=missing"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "missing_contact_graph_or_visual_review",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "wood_small_floral_bowl",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        },
+        {
+          "asset": "wood_small_floral_bowl",
+          "check": "finger_closure_blocked_during_lift",
+          "severity": "failure"
+        },
+        {
+          "asset": "wood_small_floral_bowl",
+          "check": "rim_bracket_at_close",
+          "severity": "failure"
+        },
+        {
+          "asset": "wood_small_floral_bowl",
+          "check": "lifted_by_contact",
+          "severity": "failure"
+        },
+        {
+          "asset": "wood_small_floral_bowl",
+          "check": "held_through_alignment",
+          "severity": "failure"
+        },
+        {
+          "asset": "wood_small_floral_bowl",
+          "check": "release_geometry_ready",
+          "severity": "failure"
+        },
+        {
+          "asset": "wood_small_floral_bowl",
+          "check": "settled_inside_bin",
+          "severity": "failure"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/fail/single_wood_small_floral_bowl_seed_0.json",
+      "key": "team_b/output/interactions/fail/single_wood_small_floral_bowl_seed_0.mp4"
+    },
+    {
+      "video": "/home/david_chen/yamlab/src/mvp_dish/real2sim/ab_test/team_b/output/interactions/success/single_marble_smoky_tumbler_seed_0.mp4",
+      "old_strict_validation_passed": true,
+      "status": "fail",
+      "confidence": "failure_supported_by_available_evidence",
+      "objects": [
+        {
+          "asset": "marble_smoky_tumbler",
+          "instance_id": "marble_smoky_tumbler",
+          "checks": {
+            "inside_bin": {
+              "status": "pass",
+              "evidence": "sim_final_radius_proxy",
+              "note": "Positive results are provisional until full rotated geometry is checked."
+            },
+            "released": {
+              "status": "pass",
+              "evidence": "sim_gripper_distance_proxy",
+              "note": ""
+            },
+            "stable": {
+              "status": "pass",
+              "evidence": "sim_final_speed_snapshot",
+              "note": "Legacy reports have only a final speed sample."
+            },
+            "functional_orientation": {
+              "status": "fail",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/success/single_marble_smoky_tumbler_seed_0.mp4",
+              "note": "review=side"
+            },
+            "supported": {
+              "status": "unknown",
+              "evidence": "agent review of final top and oblique frames; source video team_b/output/interactions/success/single_marble_smoky_tumbler_seed_0.mp4",
+              "note": ""
+            }
+          },
+          "status": "fail"
+        }
+      ],
+      "execution_diagnostics": [
+        {
+          "asset": "marble_smoky_tumbler",
+          "check": "preclose_object_stable",
+          "severity": "warning"
+        }
+      ],
+      "limits": [
+        "no verified two-second dwell for at least one object",
+        "at least one object uses legacy radius-only containment unless visually reviewed",
+        "support based on visual review, not measured contact graph",
+        "at least one orientation based on visual review or unresolved"
+      ],
+      "report": "src/mvp_dish/real2sim/ab_test/team_b/output/interactions/success/single_marble_smoky_tumbler_seed_0.json",
+      "key": "team_b/output/interactions/success/single_marble_smoky_tumbler_seed_0.mp4"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "debug_plates_bins_reach",
+  "catalog": "/nfs_us/david_chen/yamlab_assets/mvp_dish/real2sim/objects/real2sim/catalog.json",
+  "mode": "fixed_pairs",
+  "require_flat_fit": true,
+  "plate_ids": [
+    "speckled_cream_plate",
+    "blue_ornate_saucer",
+    "cream_deep_dish"
+  ],
+  "bin_ids": [
+    "bin_01_0197f4c2",
+    "bin_02_0197f8c5"
+  ]
+}

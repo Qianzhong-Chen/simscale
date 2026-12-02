@@ -1,0 +1,218 @@
+{
+  "source_episodes": 5,
+  "assets": 20,
+  "gallery_covered": 20,
+  "accepted_demo_covered": 3,
+  "accepted_demo_reports": [
+    "output/reset_2026_10_13/ik_demos/simple_01_yellow_flower_bowl_seed_20261013.json",
+    "output/reset_2026_10_13/ik_demos/two_02_deep_saucer_seed_20261013.json"
+  ],
+  "rows": [
+    {
+      "asset": "blue_floral_small_bowl",
+      "source_episode": "episode_0197f5af-39da-7ece-814a-3a12e5d875e8",
+      "class_id": "bowl",
+      "material": "porcelain",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "cream_blue_round_plate",
+      "source_episode": "episode_0197f5af-39da-7ece-814a-3a12e5d875e8",
+      "class_id": "plate_shallow",
+      "material": "porcelain",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "yellow_flower_bowl",
+      "source_episode": "episode_0197f5af-39da-7ece-814a-3a12e5d875e8",
+      "class_id": "bowl",
+      "material": "porcelain",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo_videos": [
+        "output/reset_2026_10_13/ik_demos/simple_01_yellow_flower_bowl_seed_20261013.mp4"
+      ]
+    },
+    {
+      "asset": "fruit_graphic_plate",
+      "source_episode": "episode_0197f5af-39da-7ece-814a-3a12e5d875e8",
+      "class_id": "plate_shallow",
+      "material": "porcelain",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "pale_yellow_mug",
+      "source_episode": "episode_0197f7b4-abd7-7e21-aa80-64cc3e8ddd4e",
+      "class_id": "mug",
+      "material": "ceramic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "white_round_bowl",
+      "source_episode": "episode_0197f7b4-abd7-7e21-aa80-64cc3e8ddd4e",
+      "class_id": "bowl",
+      "material": "ceramic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "olive_translucent_cup",
+      "source_episode": "episode_0197f7b4-abd7-7e21-aa80-64cc3e8ddd4e",
+      "class_id": "cup",
+      "material": "plastic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "speckled_cream_plate",
+      "source_episode": "episode_0197f7b4-abd7-7e21-aa80-64cc3e8ddd4e",
+      "class_id": "plate_shallow",
+      "material": "ceramic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "sky_blue_plate",
+      "source_episode": "episode_0198111d-561e-7e36-bc24-83f9b7af2e78",
+      "class_id": "plate_shallow",
+      "material": "plastic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "orange_square_dish",
+      "source_episode": "episode_0198111d-561e-7e36-bc24-83f9b7af2e78",
+      "class_id": "plate_square",
+      "material": "plastic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "taupe_tumbler",
+      "source_episode": "episode_0198111d-561e-7e36-bc24-83f9b7af2e78",
+      "class_id": "cup",
+      "material": "ceramic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "ivory_small_bowl",
+      "source_episode": "episode_0198111d-561e-7e36-bc24-83f9b7af2e78",
+      "class_id": "bowl",
+      "material": "ceramic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "cream_deep_dish",
+      "source_episode": "episode_0199d3de-16c4-7671-9e54-37dfb4ba5e5e",
+      "class_id": "plate_deep",
+      "material": "ceramic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo_videos": [
+        "output/reset_2026_10_13/ik_demos/two_02_deep_saucer_seed_20261013.mp4"
+      ]
+    },
+    {
+      "asset": "black_glaze_bowl",
+      "source_episode": "episode_0199d3de-16c4-7671-9e54-37dfb4ba5e5e",
+      "class_id": "bowl",
+      "material": "ceramic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "rose_handle_mug",
+      "source_episode": "episode_0199d3de-16c4-7671-9e54-37dfb4ba5e5e",
+      "class_id": "mug",
+      "material": "ceramic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "blue_ornate_saucer",
+      "source_episode": "episode_0199d3de-16c4-7671-9e54-37dfb4ba5e5e",
+      "class_id": "plate_shallow",
+      "material": "porcelain",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_1.mp4"
+      ],
+      "accepted_demo_videos": [
+        "output/reset_2026_10_13/ik_demos/two_02_deep_saucer_seed_20261013.mp4"
+      ]
+    },
+    {
+      "asset": "white_square_platter",
+      "source_episode": "episode_0199d4ee-3acb-7f8e-8a29-7bb4d53f5a48",
+      "class_id": "plate_square",
+      "material": "ceramic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "turquoise_dot_plate",
+      "source_episode": "episode_0199d4ee-3acb-7f8e-8a29-7bb4d53f5a48",
+      "class_id": "plate_shallow",
+      "material": "ceramic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_4.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "red_lettered_plate",
+      "source_episode": "episode_0199d4ee-3acb-7f8e-8a29-7bb4d53f5a48",
+      "class_id": "plate_shallow",
+      "material": "porcelain",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_3.mp4"
+      ],
+      "accepted_demo_videos": []
+    },
+    {
+      "asset": "gold_glaze_bowl",
+      "source_episode": "episode_0199d4ee-3acb-7f8e-8a29-7bb4d53f5a48",
+      "class_id": "bowl",
+      "material": "ceramic",
+      "gallery_videos": [
+        "output/reset_2026_10_13/asset_showcase/isaac_real2sim_assets_2.mp4"
+      ],
+      "accepted_demo_videos": []
+    }
+  ]
+}

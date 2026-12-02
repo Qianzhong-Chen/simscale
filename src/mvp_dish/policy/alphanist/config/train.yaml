@@ -1,0 +1,166 @@
+task: delivery_single_dish
+model_name: alphanist_all_plates_bins_reach
+env:
+  device: cuda:0
+  num_envs: 4096  # selected training batch; measured capacity in PARALLELISM.md
+  physx:
+    gpu_max_rigid_patch_count: 2_097_152  # required for large batches; default overflows at 1024
+  seed: 42
+  arm: nearest  # choose from pickup position once per episode; keep it through transport/placement
+  robot_usd: /nfs_us/david_chen/yamlab_assets/mvp_dish/vla/yam_xdof_crankshaft_serrated.usd
+  assets_assignment: assets_assignment/alphanist_all_plates_bins_reach.json
+  geometry_cache: /nfs_us/david_chen/real2sim2real_data/alphanist_geometry_cache  # deterministic surfaces shared by train/eval
+  randomization:
+    plate_xy: [[0.44, -0.41], [0.54, 0.41]]  # lower/upper XY bounds, in workstation coordinates
+    bin_xy: [[0.54, -0.12], [0.65, 0.12]]
+    clearance: 0.025  # plate/bin bounding footprints must not overlap
+    max_arm_reach_xy: 0.48  # both plate and bin must be reachable from the selected arm base
+    max_attempts: 256
+    spawn_clearance: 3e-3
+  table_z: 0.7517
+  env_spacing: 2.5
+  physics_dt: 5e-3
+  decimation: 8  # 25 Hz policy; selected task adaptation, not a reported paper physics dt
+  episode_seconds: 30
+  joint_delta: 0.06
+  gripper_delta: 8e-3
+  arm_velocity_limit: 2.0
+  gripper_velocity_limit: 0.2
+  pad_static_friction: 1.6
+  pad_dynamic_friction: 1.3
+  settle_steps: 40
+  control_cost: 1e-5  # paper coefficient is unspecified; tune
+  points: {dish: 256, bin: 256, robot_per_link: 32}
+  outcome:
+    containment_geometry: mesh  # exact mesh footprint; avoids rotated-box false negatives
+    geometry_batch_size: 1024  # bound temporary GPU memory for 4096-environment mesh transforms
+    dwell_seconds: 2.0
+    speed_limit: 0.10
+    displacement_limit: 0.012
+    gripper_clearance: 0.10
+    support_force: 0.05
+    containment_margin: 0.01
+    orientation_cosine: -0.5
+model:
+  actor:
+    cloud_hidden: 256
+    cloud_embedding: 128
+    proprio_embedding: 150
+    width: 256
+    blocks: 2
+    expansion: 4
+    weight_init: xavier_uniform  # hidden layers: xavier_uniform or kaiming_uniform
+    output_gain: 0.01  # orthogonal actor head; small initial action means
+    init_std: 0.5  # Gaussian exploration std; independent of weight initialization
+    min_std: 0.1
+    max_std: 1.0
+    mean_limit: 2.0  # bound Gaussian means before noise and the final action tanh
+  critic:
+    cloud_hidden: 256
+    cloud_embedding: 128
+    proprio_embedding: 150
+    width: 256
+    blocks: 2
+    expansion: 4
+    weight_init: xavier_uniform
+    output_gain: 1.0  # orthogonal scalar value head
+curriculum:
+  bank: /nfs_us/david_chen/real2sim2real_data/alphanist_reset_bank/delivery_single_dish/reset_bank_all_plates_bins_reach_coverage.pt
+  families: [placement, transport_horizontal, transport_vertical, near_grasp, reach, ordinary]
+  history: 100  # adopted from SGS; not specified by AlphaNIST
+  floor: 1e-4
+  success_offset: 0.05  # weight = floor + sqrt((success_rate + offset) * (1 - success_rate)); 0 reproduces AlphaNIST
+  uniform: false
+  uniform_mix: 0.2  # 80% SGS + 20% balanced family/shape sampling
+  entries_per_pair_arm: 4  # 102 pairs x 2 arms x 4 layouts x 5 cached stages = 4080 snapshots
+  procedural_families: [ordinary]  # fresh plate/bin layout at every ordinary reset; no stored snapshot
+  success_estimator: hierarchical  # pooled plate/stage history, then shrinkage toward pair/stage history
+  pair_refine_min_episodes: 32
+  generation_envs_per_pair: 2  # two slots per pair for cross-slot physical validation
+  focus_incomplete_pairs: true  # on resume, reuse preparation slots for unfinished asset pairs
+  bank_layout_max_arm_reach_xy: 0.42  # preparation proposals stay within a comfortable transport reach
+  bank_layout_max_attempts: 4096  # rejection budget for the narrower proposal region; ordinary keeps env.randomization
+  max_generation_attempts: 500  # incomplete generation saves progress for the next invocation
+  grasp_offset_xy: [-0.055, 0.055]
+  grasp_offset_scales: [1.0, 0.85, 0.65, 1.15]  # scale to plate size and try different rim locations
+  grasp_offset_jitter: 0.018
+  grasp_height_fraction: 0.82
+  grasp_pad_z_offset: -8e-3
+  grasp_pad_z_offsets: [-8e-3, -2e-3]  # vary grasp height across deep and thin plates
+  lift_height: 0.24
+  placement_clearance: 0.13  # held dish root above bin rim; low paths blocked several plate geometries
+  placement_clearances: [0.13, 0.20]  # alternative higher path for geometries blocked on the lower route
+  transport_height_margin: 0.04  # lift above the transport target before moving horizontally
+  reach_height: 0.13  # open gripper above pickup area, between near_grasp and ordinary
+  reach_position_tolerance: 0.04  # reject preparation sequences that did not actually reach the aerial start
+  held_validation_seconds: 0.4
+  held_validation_permutations: 2  # restore each held candidate in two slots; reject fragile contact states
+  validate_release: true  # every accepted bundle must demonstrate terminal placement success
+  max_held_drift: 0.018
+  pre_lift_table_tolerance: 0.015  # mesh bottom must remain at table height before the lift probe
+  ik_joint_target_offset: 0.06
+  align_seconds: 2.0
+training:
+  total_updates: 100_000
+  init_checkpoint: null  # optional actor/critic initialization; optimizer, SGS and LR cycle start fresh
+  rollout_steps: 32
+  log_every_updates: 20
+  max_learning_rate: 1e-4
+  learning_rate_schedule:
+    kind: cosine
+    min_learning_rate: 1e-5
+    decay_updates: 25_000
+    restart_on_curriculum_progress: true
+    restart_success_rate: 0.05
+    restart_min_episodes: 8  # 48 balanced episodes across six families
+    restart_min_successes: 2
+    restart_confirmations: 2
+logging:
+  console: compact  # compact or verbose; full worker output is always saved
+  progress_bar: true  # tqdm counts actual optimizer updates
+algorithm:
+  optimizer: adam
+  num_learning_epochs: 5
+  num_mini_batches: 4
+  learning_rate: 1e-4
+  schedule: fixed  # runner applies cosine every optimizer step; no KL-adaptive increases
+  desired_kl: 0.01
+  gamma: 0.999
+  lam: 0.99  # retain more delayed sparse-success credit; gamma stays 0.999
+  clip_param: 0.2
+  value_loss_coef: 1.0
+  entropy_coef: 0.0  # isolate reward learning without the latent Gaussian entropy incentive
+  max_grad_norm: 1.0
+  use_clipped_value_loss: true
+  normalize_advantage_per_mini_batch: false
+checkpoint:
+  root: /nfs_us/david_chen/rl_ckpt
+  every_updates: 10_000
+wandb:
+  mode: online
+  project: mvp_dish_rl
+  entity: stanford-qianzhong
+  name: null  # derive from model name and run date/time
+  group: alphanist_single_dish
+  tags: [alphanist, ppo, sgs, pointcloud, env4096]
+evaluation:
+  output_root: /nfs_us/david_chen/yamlab_output/mvp_dish/rl  # all eval artifacts, including camera-free metrics
+  algorithm_name: alphanist  # output_root/<task>/<algorithm_name>/<run_date>/<run_time>/evaluations/
+  every_updates: 5_000  # actual optimizer steps; 0 disables periodic evaluation
+  periodic:
+    distributions: [balanced_bank, ordinary]  # current curriculum SR is already logged in training
+    num_envs: 48  # one parallel wave per distribution; camera-free
+    trajectories: 48  # per distribution; eight starts per family, types distributed across fixed slots
+    action_mode: stochastic  # same Gaussian policy as training, frozen during evaluation
+    video_distributions: [placement, transport_horizontal, transport_vertical, near_grasp, reach, ordinary]
+    video_trajectories: 1  # per stage, in a separate small camera worker (six MP4s total)
+    video_num_envs: 2
+    vary_video_seed: true  # metric seed stays fixed; video seed = evaluation.seed + optimizer updates
+    upload_videos: false  # keep MP4s in the local evaluation folder; W&B logs scalar metrics
+    retry_seconds: 60  # a failed eval worker (e.g. GPU memory taken by other jobs) retries once, then that eval is skipped
+  at_end: true
+  num_envs: 4  # render a small actor-only evaluation batch after training exits; top camera only
+  trajectories: 16
+  seed: 100_000
+  record_video: true
+  fps: 25

@@ -1,0 +1,28 @@
+base: train.yaml
+model_name: debug_siglip_ppo_chunk50
+env:
+  num_envs: 4
+  episode_seconds: 5
+warmup:
+  trajectories: 16
+  updates: 100
+training:
+  total_updates: 1000
+  batch_size: 16
+  rollout_steps: 3
+  log_every_updates: 1
+algorithm:
+  ppo:
+    num_learning_epochs: 10
+    num_mini_batches: 4
+    learning_rate: 0.0000001  # small debug minibatches with a 700-dimensional joint policy
+    schedule: fixed
+reward:
+  anneal_updates: 800  # subsequent on-policy rollouts use task reward only
+checkpoint:
+  every_updates: 500
+wandb:
+  mode: disabled
+evaluation:
+  trajectories: 4
+  record_video: true
