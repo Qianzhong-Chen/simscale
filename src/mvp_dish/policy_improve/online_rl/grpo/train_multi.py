@@ -19,6 +19,9 @@ on the training scenes beats the SDE rollouts by more than this; --eval-start-tr
 --grad-split (RL vs BC gradient norms), --start-label.
 
     torchrun --nproc_per_node 4 train_multi.py --run-name <name> [args]       (lambda/run_train.sh)
+
+Defaults off Lambda (PIM_* unset): start checkpoint = FT1 under YAMLAB_ASSETS, runs under YAMLAB_OUTPUT, station
+(camera_config.json + initial_joints.json) built into <run dir>/station on first use (src/mvp_dish/paths.py).
 """
 from __future__ import annotations
 
@@ -40,6 +43,7 @@ import torch.distributed as dist
 import env_runner
 from actor import Actor, ActorConfig
 from ddp_update import update_global
+from mvp_dish import paths  # src/ is on sys.path via env_runner
 
 TRAIN_SCENES = ["091648_322_1bb42618", "090758_581_59ac0a17", "091028_181_243b9f62", "090355_861_32712a7a",  # P
                 "090215_558_4658e785", "091218_850_64f29a65", "085155_456_66c122ed", "092040_719_7324bcab"]  # F7
@@ -163,9 +167,12 @@ def gather(obj, group):
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--run-name", required=True)
-    ap.add_argument("--out-root", default=os.environ.get("PIM_OUT_ROOT", "/home/ubuntu/pim/runs"))
-    ap.add_argument("--ckpt-dir", default=os.environ.get("PIM_CKPT", "/home/ubuntu/pim/ckpt_10000"))
-    ap.add_argument("--station", default=os.environ.get("PIM_STATION", "/home/ubuntu/pim/station"))
+    ap.add_argument("--out-root", default=os.environ.get("PIM_OUT_ROOT")
+                    or str(paths.output("mvp_dish/policy_improve/online_rl/runs")))
+    ap.add_argument("--ckpt-dir", default=os.environ.get("PIM_CKPT")
+                    or str(paths.assets("mvp_dish/policy_improve/online_rl/ft1_pytorch_1999")))
+    ap.add_argument("--station", default=os.environ.get("PIM_STATION"),
+                    help="dir with camera_config.json + initial_joints.json (default: built in <run dir>/station)")
     ap.add_argument("--scenes", nargs="+", default=TRAIN_SCENES)
     ap.add_argument("--heldout-scenes", nargs="*", default=HELDOUT_SCENES)
     ap.add_argument("--group-size", type=int, default=32)
@@ -219,7 +226,11 @@ def main() -> None:
     run_dir = Path(args.out_root) / args.run_name
     if rank == 0:
         run_dir.mkdir(parents=True, exist_ok=True)
+        if args.station is None:
+            (run_dir / "station").mkdir(exist_ok=True)
+            env_runner.prepare_station(run_dir / "station")
     dist.barrier(group=gloo)
+    args.station = args.station or str(run_dir / "station")
     logging.basicConfig(level=logging.INFO, format=f"%(asctime)s r{rank} %(message)s", force=True,
                         handlers=[logging.StreamHandler(), logging.FileHandler(run_dir / f"rank{rank}.log")])
 

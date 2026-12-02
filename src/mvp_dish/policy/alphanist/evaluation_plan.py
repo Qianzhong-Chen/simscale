@@ -2,14 +2,20 @@
 from __future__ import annotations
 from datetime import datetime
 from pathlib import Path
+import sys
 import torch
 from .curriculum import FAMILIES, LEGACY_FAMILIES, bank_families
+try:
+    from mvp_dish import paths
+except ModuleNotFoundError:  # src/mvp_dish/policy on sys.path without src/
+    sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
+    from mvp_dish import paths
 
 # Keep the original order: evaluation seeds use each distribution's index.
 # Append new names: an index change would reseed every existing distribution.
 DISTRIBUTIONS = ('curriculum','balanced_bank','ordinary',*LEGACY_FAMILIES[:-1],*FAMILIES[1:3],'reach','ordinary_perturbed')
 ORDINARY_DISTRIBUTIONS = ('ordinary','ordinary_perturbed')  # fresh layouts; arms at rest or with moved joints
-DEFAULT_OUTPUT_ROOT = '/nfs_us/david_chen/yamlab_output/mvp_dish/rl'
+DEFAULT_OUTPUT_ROOT = str(paths.output('mvp_dish/rl'))
 DEFAULT_ALGORITHM_NAME = 'alphanist'
 
 

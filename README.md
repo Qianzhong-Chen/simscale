@@ -9,7 +9,35 @@ This branch shares YAMLab's RL code for the `mvp_dish` task: a bimanual YAM robo
 
 Supporting code: `policy_improve/common/` (rollout recorder, scan gates, splits) and `policy_improve/train/` (fine-tune and Lambda launchers).
 
-**Paths and assets.** Assets, datasets and checkpoints are not in git. The code defaults to our NFS mounts (`/nfs_us*/david_chen/...`). AlphaNIST-J already reads `ANJ_ASSET_ROOT`, `ANJ_OUTPUT_ROOT`, `ANJ_CKPT_ROOT` and `ANJ_DATA_ROOT` (see `alphanist/anj/roots.py`). Download instructions for the assets will be added here.
+**Paths and assets.** Assets, datasets and checkpoints are not in git. Every path the two stacks use goes through `src/mvp_dish/paths.py`; unset variables fall back to our NFS mounts.
+
+| Variable | Holds |
+|---|---|
+| `YAMLAB_ASSETS` | the asset bundle (`mvp_dish/...`) and the FT1 checkpoint |
+| `YAMLAB_CKPT` | `rl_ckpt/` (AlphaNIST-J warm start, new PPO runs) and `pi05_ckpt/` |
+| `YAMLAB_OUTPUT` | run outputs |
+| `YAMLAB_DATA` | datasets (only needed to rebuild the AlphaNIST-J start pool) |
+
+`ANJ_ASSET_ROOT`, `ANJ_OUTPUT_ROOT`, `ANJ_CKPT_ROOT` and `ANJ_DATA_ROOT` still work and win over these for AlphaNIST-J.
+
+**Assets.** The bundle `dish_rl_assets_v1.tar.zst` (18 MB, 65 MB unpacked, 265 files) holds what both stacks read. That is the 27 matched real scenes with their objects, bins and the jam background, the robot USDs and wrist bracket, the station metadata, the AlphaNIST-J catalog, assignment, start pool, reset banks and geometry cache, and the openpi `30c9b45` workdir (`mvp_dish/policy_improve/train/openpi_30c9b45_pim_lambda_v1`, with the dish config, `uv.lock` and `transformers_replace`). Checkpoints are separate plain folders:
+
+| Checkpoint | Size | Placed at |
+|---|---|---|
+| `ft1_pytorch_1999` (pi0.5 FT1, PyTorch, start of online RL) | 14.5 GB | `$YAMLAB_ASSETS/mvp_dish/policy_improve/online_rl/ft1_pytorch_1999` |
+| `alphanist_j_warm_start/checkpoint_000040000.pt` (`anj_v1.yaml` warm start) | 45 MB | `$YAMLAB_CKPT/rl_ckpt/delivery_single_dish/alphanist_all_plates_bins_reach_arm_starts/20261023/023930/` |
+
+Fetch, verify (sha256) and lay out everything, then export the printed variables:
+
+```bash
+bash scripts/fetch_dish_rl_assets.sh ~/dish_rl_data                 # Google Drive via rclone (your own Google account)
+SOURCE=hf HF_REPO=<org>/dish-rl-ckpt bash scripts/fetch_dish_rl_assets.sh ~/dish_rl_data   # GitHub Release + Hugging Face
+```
+
+- Google Drive (default): set up an rclone remote for your account once (`rclone config`, type `drive`, name `gdrive` or set `RCLONE_REMOTE`). In a browser, the shared folder is at https://drive.google.com/drive/folders/1JGal0BqpBs26FN6gE_X39JZMu0QnwcLE. Download `assets/` and `checkpoints/`, then run the script with `LOCAL_DIR=<download dir>`.
+- Hugging Face: the checkpoint repo is private. Run `huggingface-cli login` (or set `HF_TOKEN`) with your own account, which needs read access, before fetching.
+
+`SKIP_FT1=1` skips the 14.5 GB checkpoint. Online RL needs two Python envs. The Isaac env (`install.sh`, plus `pip install -e <openpi>/packages/openpi-client`) runs the episodes; set `PIM_ISAAC_PY` to its python. The openpi env (`uv sync --frozen` in the openpi workdir, then copy `src/openpi/models_pytorch/transformers_replace/*` into its `transformers`) runs `torchrun ... grpo/train_multi.py` with `PYTHONPATH=<openpi>/src:<openpi>/packages/openpi-client/src`. `online_rl/lambda/*.sh` are our SkyPilot launchers and still assume our NFS.
 
 ---
 

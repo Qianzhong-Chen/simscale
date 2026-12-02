@@ -26,16 +26,20 @@ from scipy.spatial.transform import Rotation
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
+if str(ROOT / "src") not in sys.path:
+    sys.path.insert(0, str(ROOT / "src"))
+from mvp_dish import paths  # noqa: E402  (YAMLAB_ASSETS / YAMLAB_OUTPUT; unset = NFS)
+
 RUNNER = ROOT / "src/mvp_dish/policy/vla/scripts/run_reset_policy_verifier.py"
 ISAAC_PY = Path.home() / "miniforge3/envs/yam_lab/bin/python"
-ASSETS = Path("/nfs_us_2/david_chen/yamlab_assets/mvp_dish/us_mix_dish_real")
-OUTPUT = Path("/nfs_us_2/david_chen/yamlab_output/mvp_dish/us_mix_dish_real/eval")
+ASSETS = paths.assets("mvp_dish/us_mix_dish_real")
+OUTPUT = paths.output("mvp_dish/us_mix_dish_real/eval")
 SCENES = ASSETS / "reset_scenes"
 REAL_TO_SIM = np.array([0.2525, 0.305, 0.76])
 WRIST_IN_FLANGE = ((0.0017, -0.080, 0.066), (-0.906307, 0.422621, 0.0, 0.0))  # i2rt crank_4310, optical frame
 FLANGE_IN_LINK6 = np.diag([-1.0, -1.0, 1.0, 1.0])  # i2rt flange = YAMLab link_6 turned 180 deg about z
 WRIST_K = [[381.0, 0.0, 320.0], [0.0, 381.0, 240.0], [0.0, 0.0, 1.0]]
-BRACKET_STL = Path("/nfs_us_2/david_chen/yamlab_assets/mvp_dish/robots/crank_4310_d405/d405_wrist_crank_4310.stl")
+BRACKET_STL = paths.assets("mvp_dish/robots/crank_4310_d405/d405_wrist_crank_4310.stl")
 TIME_PER_OBJECT_S = {1: 45.0}
 DEFAULT_TIME_PER_OBJECT_S = 30.0
 MAX_ENVS = 30

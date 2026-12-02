@@ -25,6 +25,7 @@ CLIENT_SRC = Path.home() / "openpi/packages/openpi-client/src"
 if CLIENT_SRC.is_dir():
     sys.path.insert(0, str(CLIENT_SRC))
 
+from mvp_dish import paths as yamlab_paths  # noqa: E402  (YAMLAB_ASSETS etc.; unset = NFS; run() has a local `paths`)
 from mvp_dish.real2sim.reset_manager import (  # noqa: E402
     apply_scene_physics, generate_reset_batch, pack_reset_batch, verify_reset_batch,
 )
@@ -124,6 +125,10 @@ def run(args: argparse.Namespace) -> None:
     if args.scenes_file is not None:
         # Prepared scenes (e.g. matched to real first frames) replace reset generation.
         loaded = json.loads(args.scenes_file.read_text())["scenes"]
+        for scene in loaded:  # USD paths on this host (stored as NFS absolute or asset-root-relative)
+            for entry in (scene.get("background"), scene.get("bin"), *scene.get("objects", ())):
+                if entry and entry.get("usd"):
+                    entry["usd"] = yamlab_paths.resolve_str(entry["usd"])
         if len(loaded) != n:
             raise RuntimeError(f"{args.scenes_file} has {len(loaded)} scenes for {n} environments")
         scenes = {i: scene for i, scene in enumerate(loaded)}
@@ -701,7 +706,7 @@ def replace_wrist_camera_body(stage, env_path: str, wrist: dict) -> None:
     import numpy as np
     from pxr import Gf, UsdGeom, UsdShade, Vt, Sdf
 
-    data = Path(wrist["bracket_stl"]).read_bytes()
+    data = yamlab_paths.resolve(wrist["bracket_stl"]).read_bytes()
     count = int(np.frombuffer(data, np.uint32, 1, 80)[0])
     record = np.dtype([("normal", "<f4", 3), ("corners", "<f4", (3, 3)), ("attribute", "<u2")])
     corners = np.frombuffer(data, record, count, 84)["corners"].reshape(-1, 3)

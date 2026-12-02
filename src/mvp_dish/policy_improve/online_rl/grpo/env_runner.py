@@ -10,14 +10,22 @@ from __future__ import annotations
 import json
 import os
 import subprocess
+import sys
 import time
 from pathlib import Path
 
-ROOT = Path(os.environ.get("PIM_YAMLAB", "/home/david_chen/yamlab"))  # Lambda: /home/ubuntu/pim/yamlab
+_REPO = Path(__file__).resolve().parents[5]
+if str(_REPO / "src") not in sys.path:
+    sys.path.insert(0, str(_REPO / "src"))
+from mvp_dish import paths  # noqa: E402  (YAMLAB_ASSETS etc.; unset = NFS)
+
+# Repo whose runner the episodes use: this one unless PIM_YAMLAB says otherwise (Lambda: /home/ubuntu/pim/yamlab).
+ROOT = Path(os.environ.get("PIM_YAMLAB") or _REPO)
+
 RUNNER = ROOT / "src/mvp_dish/policy/vla/scripts/run_reset_policy_verifier.py"
 PREP = ROOT / "src/mvp_dish/policy_improve/online_rl/smoke/prep_isaac_scenes.py"
 ISAAC_PY = Path(os.environ.get("PIM_ISAAC_PY", str(Path.home() / "miniforge3/envs/yam_lab/bin/python")))
-SCENES = Path("/nfs_us_2/david_chen/yamlab_assets/mvp_dish/us_mix_dish_real/reset_scenes_sam3d_bins")
+SCENES = paths.assets("mvp_dish/us_mix_dish_real/reset_scenes_sam3d_bins")
 DWELL_S = 2.1            # verifier dwell included in elapsed_sim_s at a pass
 REAL_S_PER_DISH = 9.0    # median real seconds per dish over the 20 real successes (plan_v3 App. A)
 
@@ -44,13 +52,7 @@ def prepare_station(run_dir: Path) -> None:
 def scene_file(scene_id: str, run_dir: Path) -> tuple[Path, int]:
     """Write {'scenes': [scene]} with v2 bins; return (path, object count)."""
     out = run_dir / "scenes" / f"{scene_id}.json"
-    scene = json.loads((SCENES / f"{scene_id}.json").read_text())
-    usd = scene["bin"]["usd"]
-    if usd.endswith("_sam3d.usd"):
-        v2 = usd.replace("_sam3d.usd", "_sam3d_v2.usd")
-        if not Path(v2).exists():
-            raise FileNotFoundError(v2)
-        scene["bin"]["usd"] = v2
+    scene = scene_record(scene_id)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"scenes": [scene]}, indent=1))
     return out, len(scene["objects"]) if "objects" in scene else int(scene["requested_number_of_objects"])
@@ -106,9 +108,17 @@ def reward(result: dict | None, n_objects: int, *, speed_bonus: float = 0.5) -> 
 
 
 # ---- batched waves (train_multi.py): N envs in one runner process, one scene per env slot -----------------------
+def resolve_scene_paths(scene: dict) -> dict:
+    """Background, bin and object USD paths on this host (stored as NFS absolute or asset-root-relative)."""
+    for entry in (scene.get("background"), scene.get("bin"), *scene.get("objects", ())):
+        if entry and entry.get("usd"):
+            entry["usd"] = paths.resolve_str(entry["usd"])
+    return scene
+
+
 def scene_record(scene_id: str) -> dict:
-    """One scene dict with the v2 bin swapped in."""
-    scene = json.loads((SCENES / f"{scene_id}.json").read_text())
+    """One scene dict with this host's USD paths and the v2 bin swapped in."""
+    scene = resolve_scene_paths(json.loads((SCENES / f"{scene_id}.json").read_text()))
     usd = scene["bin"]["usd"]
     if usd.endswith("_sam3d.usd"):
         v2 = usd.replace("_sam3d.usd", "_sam3d_v2.usd")

@@ -21,16 +21,20 @@ from object_physics import ObjectPhysicsTuning, apply_physics_override, tuned_va
 
 HERE = Path(__file__).resolve().parent
 VLA_DIR = HERE.parent
-VLA_ASSETS = Path("/nfs_us_2/david_chen/yamlab_assets/mvp_dish/vla")
 ROOT = VLA_DIR.parents[1]
+if str(ROOT.parent) not in sys.path:
+    sys.path.insert(0, str(ROOT.parent))
+from mvp_dish import paths  # noqa: E402  (YAMLAB_ASSETS / YAMLAB_OUTPUT / YAMLAB_DATA; unset = NFS)
+
+VLA_ASSETS = paths.assets("mvp_dish/vla")
 REAL2SIM = ROOT / "real2sim"
-REAL2SIM_ASSETS = Path("/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim")
+REAL2SIM_ASSETS = paths.assets("mvp_dish/real2sim")
 DEFAULT_MANIFEST = VLA_ASSETS / "textured_variants/manifest.json"
-OUTPUT_ROOT = Path("/nfs_us_2/david_chen/yamlab_output/mvp_dish/vla")
+OUTPUT_ROOT = paths.output("mvp_dish/vla")
 DEFAULT_OUTPUT = OUTPUT_ROOT / "runs_by_episode"
 EVAL_VERSION = 14
 SERRATED_USD = VLA_ASSETS / "yam_xdof_crankshaft_serrated.usd"
-DATASET = Path("/nfs_us/david_chen/dataset/1013_delivery_variable_dish/place_the_mixed_dishes_into_the_plastic_bin")
+DATASET = paths.data("1013_delivery_variable_dish/place_the_mixed_dishes_into_the_plastic_bin")
 PROMPT = "place the mixed dishes into the plastic bin"
 CASE_NAMES = (
     "yellow_flower_bowl", "blue_floral_small_bowl", "pale_yellow_mug",

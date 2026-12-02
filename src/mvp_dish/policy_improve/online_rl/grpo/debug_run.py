@@ -23,8 +23,9 @@ import torch
 
 import env_runner
 from actor import Actor, ActorConfig
+from mvp_dish import paths  # src/ is on sys.path via env_runner
 
-OUT_ROOT = Path("/nfs_us_2/david_chen/yamlab_output/mvp_dish/policy_improve/online_rl")
+OUT_ROOT = paths.output("mvp_dish/policy_improve/online_rl")
 
 
 class ServerPolicy:

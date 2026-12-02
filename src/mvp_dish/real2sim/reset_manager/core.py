@@ -23,8 +23,15 @@ except ImportError:  # direct CLI execution
     from reset_manager.physics import ObjectPhysicsTuning, physics_for_asset
 
 
-ASSET_ROOT = Path("/nfs_us_2/david_chen/yamlab_assets/mvp_dish/real2sim")
-OUTPUT_ROOT = Path("/nfs_us_2/david_chen/yamlab_output/mvp_dish/real2sim")
+try:
+    from mvp_dish import paths
+except ModuleNotFoundError:  # script use with only src/mvp_dish/real2sim on sys.path
+    import sys
+    sys.path.append(str(Path(__file__).resolve().parents[3]))
+    from mvp_dish import paths
+
+ASSET_ROOT = paths.assets("mvp_dish/real2sim")
+OUTPUT_ROOT = paths.output("mvp_dish/real2sim")
 DEFAULT_CATALOG = ASSET_ROOT / "objects/real2sim/catalog.json"
 DEFAULT_BACKGROUND_REGISTRY = ASSET_ROOT / "backgrounds/video_derived/registry.json"
 TABLE_Z_M = 0.7517

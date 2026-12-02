@@ -9,12 +9,19 @@ from __future__ import annotations
 from datetime import datetime
 import json
 from pathlib import Path
+import sys
 import time
 
 import numpy as np
 
+try:
+    from mvp_dish import paths
+except ModuleNotFoundError:  # src/mvp_dish/policy on sys.path without src/
+    sys.path.insert(0, str(Path(__file__).resolve().parents[4]))
+    from mvp_dish import paths
+
 CAMERAS = ('top_camera-images-rgb', 'left_camera-images-rgb', 'right_camera-images-rgb')
-DEFAULT_ROOT = '/nfs_us/david_chen/real2sim2real_data/vla_warmup_cache'
+DEFAULT_ROOT = str(paths.root('R2S2R_DATA') / 'vla_warmup_cache')
 
 
 def checkpoint_name(config):

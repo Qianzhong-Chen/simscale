@@ -13,9 +13,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[5]
 sys.path.insert(0, str(ROOT / "src/mvp_dish/real2sim/us_mix_dish_real"))
-import eval_matched  # noqa: E402
+import eval_matched  # noqa: E402  (also puts src/ on sys.path)
+from mvp_dish import paths  # noqa: E402
 
-SCENES = Path("/nfs_us_2/david_chen/yamlab_assets/mvp_dish/us_mix_dish_real/reset_scenes_sam3d_bins")
+SCENES = paths.assets("mvp_dish/us_mix_dish_real/reset_scenes_sam3d_bins")
 
 
 def main() -> None:

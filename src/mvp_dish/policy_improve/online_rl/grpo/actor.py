@@ -10,7 +10,9 @@ from __future__ import annotations
 
 import contextlib
 import dataclasses
+import sys
 import time
+from pathlib import Path
 
 import jax
 import numpy as np
@@ -22,6 +24,10 @@ from openpi.training import config as train_config_lib
 
 from flow_sde import gaussian_logprob, get_timesteps, step_mean_std
 
+if str(Path(__file__).resolve().parents[5] / "src") not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[5] / "src"))
+from mvp_dish import paths  # noqa: E402  (YAMLAB_CKPT etc.; unset = NFS)
+
 TRAINABLE_PREFIXES = ("paligemma_with_expert.gemma_expert.", "action_in_proj.", "action_out_proj.",
                       "time_mlp_in.", "time_mlp_out.", "action_time_mlp_in.", "action_time_mlp_out.")
 
@@ -29,7 +35,7 @@ TRAINABLE_PREFIXES = ("paligemma_with_expert.gemma_expert.", "action_in_proj.", 
 @dataclasses.dataclass
 class ActorConfig:
     config_name: str = "pi05_yam_delivery_variable_dish_full"
-    ckpt_dir: str = "/nfs_us/david_chen/pi05_ckpt/delivery_variable_dish_full_30k/pytorch_ckpt/10000"
+    ckpt_dir: str = str(paths.root("PI05_CKPT") / "delivery_variable_dish_full_30k/pytorch_ckpt/10000")
     num_steps: int = 10
     noise_level: float = 0.5
     exec_chunk: int = 50          # actions the runner executes per call (--chunk-steps)
