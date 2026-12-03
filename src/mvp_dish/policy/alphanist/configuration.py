@@ -5,7 +5,13 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import sys
 from rsl_rl.utils.dish_utils import load_config as load_yaml_config
+try:
+    from mvp_dish import paths as yamlab_paths
+except ModuleNotFoundError:  # src/mvp_dish/policy on sys.path without src/
+    sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
+    from mvp_dish import paths as yamlab_paths
 
 _POWER = re.compile(r'([+-]?(?:\d+(?:\.\d*)?|\.\d+))\s*\*\s*10\s*\^\s*([+-]?\d+)')
 _SCIENTIFIC = re.compile(r'[+-]?(?:\d+(?:\.\d*)?|\.\d+)[eE][+-]?\d+')
@@ -34,7 +40,7 @@ def read_assignment(path, margin):
     path = Path(path).resolve()
     raw = path.read_bytes()
     assignment = json.loads(raw)
-    catalog_path = Path(assignment['catalog']).expanduser()
+    catalog_path = Path(yamlab_paths.remap(assignment['catalog'])).expanduser()  # NFS paths -> this host
     if not catalog_path.is_absolute():
         catalog_path = path.parent/catalog_path
     catalog = {row['id']:row for row in json.loads(catalog_path.read_text())['assets']}
@@ -47,6 +53,7 @@ def read_assignment(path, margin):
             row = catalog[name]
             if row['kind']!=kind or row['class']!=category:
                 raise ValueError(f'{name} is not in the requested {category} category')
+            row = dict(row,usd=yamlab_paths.resolve_str(row['usd']))  # NFS absolute or asset-root-relative
             if not Path(row['usd']).is_file():
                 raise FileNotFoundError(row['usd'])
             rows.append({k:row[k] for k in ('id','usd','bounds_m','kind','class')})
@@ -107,7 +114,8 @@ def read_assignment(path, margin):
 
 def load_config(path):
     path = Path(path).resolve()
-    config = resolve_numbers(load_yaml_config(path))
+    # NFS (live or stale) paths and ${ROOT} tokens -> this host (src/mvp_dish/paths.py; unset variables = NFS)
+    config = yamlab_paths.remap(resolve_numbers(load_yaml_config(path)))
     env = config.get('env',{})
     assignment_path = env.get('assets_assignment')
     if assignment_path and '_assets' not in env:

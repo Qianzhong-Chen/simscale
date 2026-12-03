@@ -1,6 +1,7 @@
 """One plate and one bin per slot, with mixed geometries and per-episode arms."""
 from __future__ import annotations
 import argparse
+import os
 from pathlib import Path
 import hashlib
 import torch
@@ -9,6 +10,7 @@ from .active_arm import ActiveArm
 from .arm_starts import ArmStartPool, arm_start_mask, arm_start_settings, place_ordinary_starts
 from .curriculum import ResetBank, configured_families, REACH_FAMILIES
 from .env import AlphaDishEnv
+from .configuration import yamlab_paths
 from .geometry import MeshFootprints, usd_geometry, geometry_random_seed, mesh_vertices
 from .layout import slot_pairs, sample_layouts
 from .outcome import DishOutcome, quaternion_apply, quaternion_inverse_apply
@@ -23,7 +25,7 @@ class MultiAssetDishEnv(AlphaDishEnv):
             raise ValueError('fixed-pair multi-asset scenes require arm: nearest')
         self.num_envs,self.dt = config['num_envs'],config['physics_dt']*config['decimation']
         self.max_episode_length = round(config['episode_seconds']/self.dt)
-        self.app = AppLauncher(argparse.Namespace(headless=True,enable_cameras=render,device=self.device,
+        self.app = AppLauncher(argparse.Namespace(headless=os.environ.get('ALPHANIST_GUI')!='1',enable_cameras=render,device=self.device,
             experience='',kit_args='',livestream=0,xr=False,verbose=False,info=False)).app
         import isaaclab.sim as sim_utils
         from isaaclab.assets import RigidObjectCfg
@@ -161,7 +163,10 @@ class MultiAssetDishEnv(AlphaDishEnv):
             if self.bank.format!='alphanist_dish_reset_v2' or metadata['assignment_sha256']!=assignment['sha256'] or self.bank.families!=self.families:
                 raise ValueError('reset bank and asset assignment/curriculum differ')
             for key in ('robot_usd','physics_dt','decimation','pad_static_friction','pad_dynamic_friction','arm_velocity_limit','gripper_velocity_limit','table_z','randomization'):
-                if metadata['env_config'][key]!=config[key]:
+                saved,current = metadata['env_config'][key],config[key]
+                if key=='robot_usd':  # host-portable: both sides through src/mvp_dish/paths.py
+                    saved,current = yamlab_paths.resolve_str(saved),yamlab_paths.resolve_str(current)
+                if saved!=current:
                     raise ValueError(f'reset bank environment mismatch: {key}')
             self.sampler = PairedSuccessGuidedSampler(self.bank,self.pair_index,device=self.device,
                 history=curriculum['history'],floor=curriculum['floor'],seed=config['seed'],

@@ -20,12 +20,14 @@ Supporting code: `policy_improve/common/` (rollout recorder, scan gates, splits)
 
 `ANJ_ASSET_ROOT`, `ANJ_OUTPUT_ROOT`, `ANJ_CKPT_ROOT` and `ANJ_DATA_ROOT` still work and win over these for AlphaNIST-J.
 
-**Assets.** The bundle `dish_rl_assets_v1.tar.zst` (18 MB, 65 MB unpacked, 265 files) holds what both stacks read. That is the 27 matched real scenes with their objects, bins and the jam background, the robot USDs and wrist bracket, the station metadata, the AlphaNIST-J catalog, assignment, start pool, reset banks and geometry cache, and the openpi `30c9b45` workdir (`mvp_dish/policy_improve/train/openpi_30c9b45_pim_lambda_v1`, with the dish config, `uv.lock` and `transformers_replace`). Checkpoints are separate plain folders:
+**Assets.** The bundle `dish_rl_assets_v2.tar.zst` (188 MB, 331 MB unpacked, 408 files) holds what both stacks read. That is the 27 matched real scenes with their objects, bins and the jam background, the robot USDs and wrist bracket, the station metadata, the AlphaNIST-J catalog, assignment, start pool, reset banks and geometry cache, and the openpi `30c9b45` workdir (`mvp_dish/policy_improve/train/openpi_30c9b45_pim_lambda_v1`, with the dish config, `uv.lock` and `transformers_replace`). v2 adds the first-batch AlphaNIST run: its 51 plates and 9 bins, reset bank and geometry cache (`mvp_dish/real2sim2real_data/`). v1 (`dish_rl_assets_v1.tar.zst`) is the same without that run. Checkpoints are separate plain folders:
 
 | Checkpoint | Size | Placed at |
 |---|---|---|
 | `ft1_pytorch_1999` (pi0.5 FT1, PyTorch, start of online RL) | 14.5 GB | `$YAMLAB_ASSETS/mvp_dish/policy_improve/online_rl/ft1_pytorch_1999` |
 | `alphanist_j_warm_start/checkpoint_000040000.pt` (`anj_v1.yaml` warm start) | 45 MB | `$YAMLAB_CKPT/rl_ckpt/delivery_single_dish/alphanist_all_plates_bins_reach_arm_starts/20261023/023930/` |
+| `alphanist_mixed_j_v2_40k/` (trained policy + portable config, for play) | 44 MB | `$YAMLAB_CKPT/rl_ckpt/delivery_single_dish/alphanist_j_v2/20261118_124646/` |
+| `alphanist_plates_013704_60k/` (trained policy + portable config, for play) | 45 MB | `$YAMLAB_CKPT/rl_ckpt/delivery_single_dish/alphanist_all_plates_bins_reach/20261022/013704/` |
 
 Fetch, verify (sha256) and lay out everything, then export the printed variables:
 
@@ -37,7 +39,25 @@ SOURCE=hf HF_REPO=<org>/dish-rl-ckpt bash scripts/fetch_dish_rl_assets.sh ~/dish
 - Google Drive (default): set up an rclone remote for your account once (`rclone config`, type `drive`, name `gdrive` or set `RCLONE_REMOTE`). In a browser, the shared folder is at https://drive.google.com/drive/folders/1JGal0BqpBs26FN6gE_X39JZMu0QnwcLE. Download `assets/` and `checkpoints/`, then run the script with `LOCAL_DIR=<download dir>`.
 - Hugging Face: the checkpoint repo is private. Run `huggingface-cli login` (or set `HF_TOKEN`) with your own account, which needs read access, before fetching.
 
-`SKIP_FT1=1` skips the 14.5 GB checkpoint. Online RL needs two Python envs. The Isaac env (`install.sh`, plus `pip install -e <openpi>/packages/openpi-client`) runs the episodes; set `PIM_ISAAC_PY` to its python. The openpi env (`uv sync --frozen` in the openpi workdir, then copy `src/openpi/models_pytorch/transformers_replace/*` into its `transformers`) runs `torchrun ... grpo/train_multi.py` with `PYTHONPATH=<openpi>/src:<openpi>/packages/openpi-client/src`. `online_rl/lambda/*.sh` are our SkyPilot launchers and still assume our NFS.
+`SKIP_FT1=1` skips the 14.5 GB checkpoint and `SKIP_PLAY=1` the two play policies. Online RL needs two Python envs. The Isaac env (`install.sh`, plus `pip install -e <openpi>/packages/openpi-client`) runs the episodes; set `PIM_ISAAC_PY` to its python. The openpi env (`uv sync --frozen` in the openpi workdir, then copy `src/openpi/models_pytorch/transformers_replace/*` into its `transformers`) runs `torchrun ... grpo/train_multi.py` with `PYTHONPATH=<openpi>/src:<openpi>/packages/openpi-client/src`. `online_rl/lambda/*.sh` are our SkyPilot launchers and still assume our NFS.
+
+**Play the trained AlphaNIST policies.** Two trained state-based experts run in Isaac through the code's own `--mode eval`. Each run reports success counts, and `--video` adds one top-camera MP4 per episode.
+
+| Name | Policy | Env | Training-time success |
+|---|---|---|---|
+| `mixed` | AlphaNIST-J v2, 40k updates: 30 mixed dishes (plates, bowls, cups, tumblers) into 2 bins; the expert behind the 1-hour collection | `train_anj.py` | ~93% |
+| `plates` | AlphaNIST `013704`, 60k updates: 51 plates into 9 bins (first batch) | `train_alphanist.py` (old env) | ~96% |
+
+The success rates are from the training rollouts at that update (stochastic actions over the curriculum mix of start states), not from a separate evaluation. In our own play runs (8 `ordinary` episodes each, 2026-12-02), `plates` placed 8/8. `mixed` scored 4/8: a dark tumbler dropped on its side twice, and twice a flat platter that lay inside the crate was not counted by the env's bin-opening check, so by eye 6/8 were in the bin.
+
+```bash
+export ISAAC_PY=$(which python)    # the Isaac Sim env; plus the YAMLAB_* variables from the fetch script
+bash scripts/play_alphanist.sh mixed --video                  # 4 episodes in 4 envs
+bash scripts/play_alphanist.sh plates --video --num-envs 8 --episodes 16
+bash scripts/play_alphanist.sh plates --gui                   # Isaac window instead of headless (needs a desktop)
+```
+
+Each episode starts from a fresh layout with the arms at rest and runs the full pick and place (`--dist ordinary`). `--dist balanced_bank` uses the curriculum reset bank instead. The script prints the success count, one line per episode, and the `results.json` path. Videos are under `$YAMLAB_OUTPUT/mvp_dish/policy_improve/alphanist/play/<name>/.../evaluations/<date>/<time>/<dist>/trajectory_NNNN.mp4`. `--gui` sets `ALPHANIST_GUI=1`, which opens the normal Isaac window and renders every step. It was not tested on our headless machines.
 
 ---
 

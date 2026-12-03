@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -96,7 +97,8 @@ class AnJDishEnv(MultiAssetDishEnv):
             raise ValueError("start_mode must be pool (real first frames) or rest (the old default pose)")
         self.num_envs, self.dt = config["num_envs"], config["physics_dt"] * config["decimation"]
         self.max_episode_length = round(config["episode_seconds"] / self.dt)
-        self.app = AppLauncher(argparse.Namespace(headless=True, enable_cameras=render, device=self.device,
+        self.app = AppLauncher(argparse.Namespace(headless=os.environ.get("ALPHANIST_GUI") != "1", enable_cameras=render,
+                                                  device=self.device,
                                                   experience="", kit_args="", livestream=0, xr=False, verbose=False,
                                                   info=False)).app
         import isaaclab.sim as sim_utils

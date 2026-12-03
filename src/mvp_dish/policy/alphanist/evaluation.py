@@ -1,6 +1,7 @@
 """Actor-only evaluation of frozen reset distributions, with validated MP4s."""
 import copy
 import json
+import os
 from pathlib import Path
 import random
 import numpy as np
@@ -9,7 +10,7 @@ import yaml
 from .env import AlphaDishEnv
 from .model import make_actor
 from .curriculum import bank_families
-from .configuration import use_multi_assets
+from .configuration import use_multi_assets, yamlab_paths
 from .evaluation_plan import DISTRIBUTIONS, ORDINARY_DISTRIBUTIONS, reset_plan, evaluation_metrics, evaluation_output_directory
 from rsl_rl.storage.vla_warmup_cache import RGBVideo
 from rsl_rl.utils.video import probe_video
@@ -22,6 +23,9 @@ def evaluate(request_config,checkpoint):
     data = torch.load(checkpoint,map_location='cpu',weights_only=False)
     if data.get('format') not in ('alphanist_dish_ppo_v1','alphanist_dish_actor_v1'):
         raise ValueError('incompatible AlphaNIST checkpoint')
+    # The checkpoint's own config (assets, robot, bank, geometry cache) holds the training host's absolute paths.
+    data['config'] = yamlab_paths.remap(data['config'])
+    gui = os.environ.get('ALPHANIST_GUI') == '1'  # with a desktop: watch in the Isaac window (env constructors)
     config, evaluation = data['config'],request_config['evaluation']
     distributions = evaluation.get('distributions',['ordinary'])
     if not distributions or len(set(distributions)) != len(distributions) or any(d not in DISTRIBUTIONS for d in distributions):
@@ -102,8 +106,9 @@ def evaluate(request_config,checkpoint):
                         action[active_ids] = actor(env.get_observations()[active_ids],
                                                   stochastic_output=action_mode == 'stochastic')
                         _,reward,done,extras = env.step(action)
-                    if evaluation['record_video']:
+                    if evaluation['record_video'] or gui:
                         env.sim.render()
+                    if evaluation['record_video']:
                         frames = env.scene['top_camera'].data.output['rgb'][...,:3].cpu().numpy()
                         for slot in np.flatnonzero(active):
                             frame = frames[slot]

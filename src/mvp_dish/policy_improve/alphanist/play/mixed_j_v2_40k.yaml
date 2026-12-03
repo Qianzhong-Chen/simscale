@@ -1,0 +1,6694 @@
+# Portable copy of config.yaml from rl_ckpt/delivery_single_dish/alphanist_j_v2/20261118_124646
+# (AlphaNIST-J v2, train_anj.py, anj_v2.yaml; checkpoint_000040000.pt). Paths are ${ROOT} tokens (src/mvp_dish/paths.py).
+# Evaluation builds the env from the checkpoint's own config; this file supplies the evaluation settings.
+task: delivery_single_dish
+model_name: alphanist_j_v2
+env:
+  device: cuda:0
+  num_envs: 4096
+  physx:
+    gpu_max_rigid_patch_count: 2097152
+  seed: 42
+  arm: nearest
+  start_mode: rest
+  robot_usd: ${ASSETS}/mvp_dish/robots/serrated/yam_xdof_crankshaft_serrated_collision_v2.usd
+  robot_links_with_mesh: 11
+  assets_assignment: ${ASSETS}/mvp_dish/policy_improve/alphanist/an_j_v1/assets_assignment_anj_v1.json
+  geometry_cache: ${ASSETS}/mvp_dish/policy_improve/alphanist/an_j_v1/geometry_cache
+  randomization:
+    plate_xy:
+    - - 0.44
+      - -0.41
+    - - 0.54
+      - 0.41
+    bin_xy:
+    - - 0.7
+      - -0.29
+    - - 0.81
+      - 0.31
+    clearance: 0.025
+    max_arm_reach_xy: 0.62
+    max_attempts: 4096
+    spawn_clearance: 0.003
+  table_z: 0.7517
+  env_spacing: 2.5
+  physics_dt: 0.005
+  decimation: 8
+  episode_seconds: 30
+  joint_delta: 0.06
+  gripper_delta: 0.008
+  arm_velocity_limit: 2.0
+  gripper_velocity_limit: 0.2
+  override_actuator_velocity_limits: true
+  pad_static_friction: 1.6
+  pad_dynamic_friction: 1.3
+  pad_material:
+    name: serratedPadMaterial
+    friction_combine_mode: max
+    restitution: 0.0
+    restitution_combine_mode: average
+  object_physics: instrument
+  settle_steps: 40
+  control_cost: 1.0e-05
+  points:
+    dish: 256
+    bin: 256
+    robot_per_link: 32
+  outcome:
+    containment_geometry: opening
+    geometry_batch_size: 1024
+    dwell_seconds: 2.0
+    speed_limit: 0.1
+    displacement_limit: 0.012
+    gripper_clearance: 0.1
+    support_force: 0.05
+    containment_margin: 0.01
+    orientation_cosine: -0.5
+    upright_rule: false
+    require_hold: false
+    early_stop_wide_hold: false
+    require_open: false
+    require_return: false
+    penetration_tolerance: 0.01
+    rim_band: 0.005
+  _assets:
+    name: anj_v1_30_objects_2_bins
+    mode: fixed_pairs
+    assignment_path: ${ASSETS}/mvp_dish/policy_improve/alphanist/an_j_v1/assets_assignment_anj_v1.json
+    sha256: 62fa43eb71c966066208305a05fc3711f1c733afb02aa56dde0b570de6689d04
+    catalog: ${ASSETS}/mvp_dish/policy_improve/alphanist/an_j_v1/catalog_anj_v1.json
+    plates:
+    - id: navy_plate
+      kind: object
+      class: dishes
+      type: plate
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/dishes/navy_plate.usd
+      bounds_m:
+      - - -0.11725544951361855
+        - -0.11725544951361855
+        - 0.0
+      - - 0.11725544951361855
+        - 0.11725544951361855
+        - 0.019823926202146465
+      footprint: round
+      physics:
+        mass_kg: 0.17684785132166558
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.27207361741794706
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.11725544951361855
+        height_m: 0.019823926202146465
+        wall_m: 0.004
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.08496747968633195
+          - 0.0
+        - - 0.09949706610861092
+          - 0.00892076679096591
+        - - 0.11725544951361855
+          - 0.019823926202146465
+        inner_profile_m:
+        - - 0.11325544951361854
+          - 0.019823926202146465
+        - - 0.0930394721431536
+          - 0.008871206975460542
+        - - 0.07222235773338215
+          - 0.006938374170751262
+        - - 0.0
+          - 0.006938374170751262
+    - id: jade_plate
+      kind: object
+      class: dishes
+      type: plate
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/dishes/jade_plate.usd
+      bounds_m:
+      - - -0.13147619263218888
+        - -0.13147619263218888
+        - 0.0
+      - - 0.13147619263218888
+        - 0.13147619263218888
+        - 0.025092518445951333
+      footprint: round
+      physics:
+        mass_kg: 0.23930001476282542
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.36815386886588525
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.13147619263218888
+        height_m: 0.025092518445951333
+        wall_m: 0.004
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.1144303222196588
+          - 0.0
+        - - 0.12210096390529734
+          - 0.0112916333006781
+        - - 0.13147619263218888
+          - 0.025092518445951333
+        inner_profile_m:
+        - - 0.12747619263218887
+          - 0.025092518445951333
+        - - 0.11869178982279133
+          - 0.01122890200456322
+        - - 0.09726577388670998
+          - 0.008782381456082965
+        - - 0.0
+          - 0.008782381456082965
+    - id: charcoal_plate
+      kind: object
+      class: dishes
+      type: plate
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/dishes/charcoal_plate.usd
+      bounds_m:
+      - - -0.1280764972979982
+        - -0.1280764972979982
+        - 0.0
+      - - 0.1280764972979982
+        - 0.1280764972979982
+        - 0.022903461968983935
+      footprint: round
+      physics:
+        mass_kg: 0.2321244131738129
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.357114481805866
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.1280764972979982
+        height_m: 0.022903461968983935
+        wall_m: 0.004
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.1163605543018906
+          - 0.0
+        - - 0.12163272865013902
+          - 0.010306557886042771
+        - - 0.1280764972979982
+          - 0.022903461968983935
+        inner_profile_m:
+        - - 0.12407649729799819
+          - 0.022903461968983935
+        - - 0.11928954005091749
+          - 0.01024929923112031
+        - - 0.09890647115660701
+          - 0.008016211689144377
+        - - 0.0
+          - 0.008016211689144377
+    - id: orange_plate_large
+      kind: object
+      class: dishes
+      type: plate
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/dishes/orange_plate_large.usd
+      bounds_m:
+      - - -0.11723033217151298
+        - -0.11723033217151298
+        - 0.0
+      - - 0.11723033217151298
+        - 0.11723033217151298
+        - 0.025
+      footprint: round
+      physics:
+        mass_kg: 0.17922934982485203
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.2757374612690031
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.11723033217151298
+        height_m: 0.025
+        wall_m: 0.004
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.08206123252005908
+          - 0.0
+        - - 0.09788732736321333
+          - 0.011250000000000001
+        - - 0.11723033217151298
+          - 0.025
+        inner_profile_m:
+        - - 0.11323033217151297
+          - 0.025
+        - - 0.09085350743292256
+          - 0.0111875
+        - - 0.06975204764205022
+          - 0.008749999999999999
+        - - 0.0
+          - 0.008749999999999999
+    - id: white_ring_plate
+      kind: object
+      class: dishes
+      type: plate
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/dishes/white_ring_plate.usd
+      bounds_m:
+      - - -0.09434725656475487
+        - -0.09434725656475487
+        - 0.0
+      - - 0.09434725656475487
+        - 0.09434725656475487
+        - 0.02193907366132774
+      footprint: round
+      physics:
+        mass_kg: 0.11783957517149661
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.1812916541099948
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.09434725656475487
+        height_m: 0.02193907366132774
+        wall_m: 0.004
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.06652111522327493
+          - 0.0
+        - - 0.0790428788269409
+          - 0.009872583147597484
+        - - 0.09434725656475487
+          - 0.02193907366132774
+        inner_profile_m:
+        - - 0.09034725656475487
+          - 0.02193907366132774
+        - - 0.07347765055864491
+          - 0.009817735463444163
+        - - 0.05654294793978369
+          - 0.007678675781464708
+        - - 0.0
+          - 0.007678675781464708
+    - id: sunflower_plate
+      kind: object
+      class: dishes
+      type: plate
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/dishes/sunflower_plate.usd
+      bounds_m:
+      - - -0.07865706270337239
+        - -0.07865706270337239
+        - 0.0
+      - - 0.07865706270337239
+        - 0.07865706270337239
+        - 0.02142938917644684
+      footprint: round
+      physics:
+        mass_kg: 0.09441149092755712
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.1452484475808571
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.07865706270337239
+        height_m: 0.02142938917644684
+        wall_m: 0.004
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.06861862032248355
+          - 0.0
+        - - 0.07313591939388353
+          - 0.009643225129401078
+        - - 0.07865706270337239
+          - 0.02142938917644684
+        inner_profile_m:
+        - - 0.07465706270337238
+          - 0.02142938917644684
+        - - 0.07112823091770576
+          - 0.00958965165645996
+        - - 0.05832582727411101
+          - 0.007500286211756394
+        - - 0.0
+          - 0.007500286211756394
+    - id: mustard_plate_small
+      kind: object
+      class: dishes
+      type: plate
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/dishes/mustard_plate_small.usd
+      bounds_m:
+      - - -0.07843645230708768
+        - -0.07843645230708768
+        - 0.0
+      - - 0.07843645230708768
+        - 0.07843645230708768
+        - 0.02232084340749968
+      footprint: round
+      physics:
+        mass_kg: 0.0965647333471854
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.14856112822643908
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.07843645230708768
+        height_m: 0.02232084340749968
+        wall_m: 0.004
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.06979819431382338
+          - 0.0
+        - - 0.07368541041079231
+          - 0.010044379533374856
+        - - 0.07843645230708768
+          - 0.02232084340749968
+        inner_profile_m:
+        - - 0.07443645230708767
+          - 0.02232084340749968
+        - - 0.07195775881213945
+          - 0.009988577424856107
+        - - 0.05932846516674987
+          - 0.007812295192624888
+        - - 0.0
+          - 0.007812295192624888
+    - id: teal_saucer
+      kind: object
+      class: dishes
+      type: plate
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/dishes/teal_saucer.usd
+      bounds_m:
+      - - -0.0775333052278842
+        - -0.0775333052278842
+        - 0.0
+      - - 0.0775333052278842
+        - 0.0775333052278842
+        - 0.024525816402297385
+      footprint: round
+      physics:
+        mass_kg: 0.0856555656916455
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.1317777933717623
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.0775333052278842
+        height_m: 0.024525816402297385
+        wall_m: 0.004
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.05739130673733329
+          - 0.0
+        - - 0.0664552060580812
+          - 0.011036617381033823
+        - - 0.0775333052278842
+          - 0.024525816402297385
+        inner_profile_m:
+        - - 0.07353330522788419
+          - 0.024525816402297385
+        - - 0.06242680635997101
+          - 0.01097530284002808
+        - - 0.048782610726733296
+          - 0.008584035740804085
+        - - 0.0
+          - 0.008584035740804085
+    - id: green_bowl
+      kind: object
+      class: bowls
+      type: bowl
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/bowls/green_bowl.usd
+      bounds_m:
+      - - -0.07765780190952641
+        - -0.07765780190952641
+        - 0.0
+      - - 0.07765780190952641
+        - 0.07765780190952641
+        - 0.06981037812836419
+      footprint: round
+      physics:
+        mass_kg: 0.14003652204554093
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.21544080314698602
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.07765780190952641
+        height_m: 0.06981037812836419
+        wall_m: 0.004
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.04793290922205996
+          - 0.0
+        - - 0.05740445368974371
+          - 0.008726297266045523
+        - - 0.06180006199570866
+          - 0.017452594532091047
+        - - 0.06526446274437174
+          - 0.02617889179813657
+        - - 0.06823560924145172
+          - 0.03490518906418209
+        - - 0.0708866939845347
+          - 0.04363148633022762
+        - - 0.07330778882259266
+          - 0.05235778359627314
+        - - 0.07555297602022545
+          - 0.06108408086231866
+        - - 0.07765780190952641
+          - 0.06981037812836419
+        inner_profile_m:
+        - - 0.07365780190952641
+          - 0.06981037812836419
+        - - 0.07155297602022545
+          - 0.061834080862318654
+        - - 0.06930778882259266
+          - 0.053857783596273134
+        - - 0.0668866939845347
+          - 0.045881486330227615
+        - - 0.06423560924145172
+          - 0.03790518906418209
+        - - 0.06126446274437174
+          - 0.02992889179813657
+        - - 0.057800061995708654
+          - 0.021952594532091044
+        - - 0.05340445368974371
+          - 0.013976297266045523
+        - - 0.04393290922205996
+          - 0.006
+        - - 0.0
+          - 0.006
+    - id: red_bowl
+      kind: object
+      class: bowls
+      type: bowl
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/bowls/red_bowl.usd
+      bounds_m:
+      - - -0.07795146885769058
+        - -0.07795146885769058
+        - 0.0
+      - - 0.07795146885769058
+        - 0.07795146885769058
+        - 0.06779658319790961
+      footprint: round
+      physics:
+        mass_kg: 0.13891734427719446
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.21371899119568377
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.07795146885769058
+        height_m: 0.06779658319790961
+        wall_m: 0.004
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.04890486300476685
+          - 0.0
+        - - 0.058160278049116304
+          - 0.008474572899738702
+        - - 0.06245558378123883
+          - 0.016949145799477403
+        - - 0.06584093100926838
+          - 0.025423718699216107
+        - - 0.06874427946335268
+          - 0.033898291598954806
+        - - 0.07133486959347282
+          - 0.042372864498693506
+        - - 0.07370071791571992
+          - 0.05084743739843221
+        - - 0.07589467260148967
+          - 0.05932201029817091
+        - - 0.07795146885769058
+          - 0.06779658319790961
+        inner_profile_m:
+        - - 0.07395146885769058
+          - 0.06779658319790961
+        - - 0.07189467260148967
+          - 0.060072010298170914
+        - - 0.06970071791571991
+          - 0.05234743739843221
+        - - 0.06733486959347282
+          - 0.04462286449869351
+        - - 0.06474427946335268
+          - 0.03689829159895481
+        - - 0.06184093100926838
+          - 0.029173718699216103
+        - - 0.05845558378123883
+          - 0.021449145799477404
+        - - 0.0541602780491163
+          - 0.013724572899738701
+        - - 0.04490486300476686
+          - 0.006
+        - - 0.0
+          - 0.006
+    - id: orange_cup
+      kind: object
+      class: cups
+      type: cup
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/cups/orange_cup.usd
+      bounds_m:
+      - - -0.04028032379446475
+        - -0.04028032379446475
+        - 0.0
+      - - 0.04028032379446475
+        - 0.04028032379446475
+        - 0.10234414220686643
+      footprint: round
+      physics:
+        mass_kg: 0.06712427807261893
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.10326812011172143
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.04028032379446475
+        height_m: 0.10234414220686643
+        wall_m: 0.003
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.02951204312609079
+          - 0.0
+        - - 0.04028032379446475
+          - 0.10234414220686643
+        inner_profile_m:
+        - - 0.03728032379446475
+          - 0.10234414220686643
+        - - 0.02651204312609079
+          - 0.005
+        - - 0.0
+          - 0.005
+    - id: green_cup
+      kind: object
+      class: cups
+      type: cup
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/cups/green_cup.usd
+      bounds_m:
+      - - -0.04202276188616118
+        - -0.04202276188616118
+        - 0.0
+      - - 0.04202276188616118
+        - 0.04202276188616118
+        - 0.1006711657751139
+      footprint: round
+      physics:
+        mass_kg: 0.06627430868959192
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.10196047490706449
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.04202276188616118
+        height_m: 0.1006711657751139
+        wall_m: 0.003
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.028404645775350987
+          - 0.0
+        - - 0.04202276188616118
+          - 0.1006711657751139
+        inner_profile_m:
+        - - 0.039022761886161175
+          - 0.1006711657751139
+        - - 0.02540464577535099
+          - 0.005
+        - - 0.0
+          - 0.005
+    - id: dark_tumbler
+      kind: object
+      class: tumblers
+      type: cup
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/tumblers/dark_tumbler.usd
+      bounds_m:
+      - - -0.048953905916436766
+        - -0.048953905916436766
+        - 0.0
+      - - 0.048953905916436766
+        - 0.048953905916436766
+        - 0.13388119714274072
+      footprint: round
+      physics:
+        mass_kg: 0.11354114035164903
+        static_friction: 0.8800000000000001
+        dynamic_friction: 0.58
+        source_mass_kg: 0.17467867746407542
+        source_static_friction: 0.55
+        source_dynamic_friction: 0.4
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: us_mix_dish_real catalog prior
+      geometry:
+        rim_radius_m: 0.048953905916436766
+        height_m: 0.13388119714274072
+        wall_m: 0.003
+        outer_profile_m:
+        - - 0.0
+          - 0.0
+        - - 0.0389913806377734
+          - 0.0
+        - - 0.048953905916436766
+          - 0.13388119714274072
+        inner_profile_m:
+        - - 0.04595390591643676
+          - 0.13388119714274072
+        - - 0.0359913806377734
+          - 0.005
+        - - 0.0
+          - 0.005
+    - id: white_square_platter
+      kind: object
+      class: dishes
+      type: plate
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/white_square_platter.usd
+      bounds_m:
+      - - -0.11200000000000002
+        - -0.11200000000000002
+        - 0
+      - - 0.11200000000000002
+        - 0.11200000000000002
+        - 0.025
+      footprint: box
+      physics:
+        mass_kg: 0.34365499615669254
+        static_friction: 0.8319999694824219
+        dynamic_friction: 0.5654999792575836
+        source_mass_kg: 0.5286999940872192
+        source_static_friction: 0.5199999809265137
+        source_dynamic_friction: 0.38999998569488525
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.11200000000000002
+        height_m: 0.025
+        wall_m: 0.004
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: stone_gray_plate
+      kind: object
+      class: dishes
+      type: plate
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/stone_gray_plate.usd
+      bounds_m:
+      - - -0.09677
+        - -0.09677
+        - 0
+      - - 0.09677
+        - 0.09677
+        - 0.028
+      footprint: round
+      physics:
+        mass_kg: 0.14262945130467417
+        static_friction: 0.8800000190734864
+        dynamic_friction: 0.5800000086426734
+        source_mass_kg: 0.21942992508411407
+        source_static_friction: 0.550000011920929
+        source_dynamic_friction: 0.4000000059604645
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.09677
+        height_m: 0.028
+        wall_m: 0.004
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: white_red_blue_landscape_plate
+      kind: object
+      class: dishes
+      type: plate
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/white_red_blue_landscape_plate.usd
+      bounds_m:
+      - - -0.09596
+        - -0.09596
+        - 0
+      - - 0.09596
+        - 0.09596
+        - 0.015
+      footprint: round
+      physics:
+        mass_kg: 0.0876445159316063
+        static_friction: 0.8800000190734864
+        dynamic_friction: 0.5800000086426734
+        source_mass_kg: 0.13483771681785583
+        source_static_friction: 0.550000011920929
+        source_dynamic_friction: 0.4000000059604645
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.09596
+        height_m: 0.015
+        wall_m: 0.004
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: black_marble_pink_plate
+      kind: object
+      class: dishes
+      type: plate
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/black_marble_pink_plate.usd
+      bounds_m:
+      - - -0.095
+        - -0.095
+        - 0
+      - - 0.095
+        - 0.095
+        - 0.031
+      footprint: round
+      physics:
+        mass_kg: 0.3305899977684021
+        static_friction: 0.8319999694824219
+        dynamic_friction: 0.5654999792575836
+        source_mass_kg: 0.5085999965667725
+        source_static_friction: 0.5199999809265137
+        source_dynamic_friction: 0.38999998569488525
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.095
+        height_m: 0.031
+        wall_m: 0.004
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: cream_blue_round_plate
+      kind: object
+      class: dishes
+      type: plate
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/cream_blue_round_plate.usd
+      bounds_m:
+      - - -0.095
+        - -0.095
+        - 0
+      - - 0.095
+        - 0.095
+        - 0.029
+      footprint: round
+      physics:
+        mass_kg: 0.35451001524925235
+        static_friction: 0.6719999790191651
+        dynamic_friction: 0.4639999896287918
+        source_mass_kg: 0.5454000234603882
+        source_static_friction: 0.41999998688697815
+        source_dynamic_friction: 0.3199999928474426
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.095
+        height_m: 0.029
+        wall_m: 0.004
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: fruit_graphic_plate
+      kind: object
+      class: dishes
+      type: plate
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/fruit_graphic_plate.usd
+      bounds_m:
+      - - -0.095
+        - -0.095
+        - 0
+      - - 0.095
+        - 0.095
+        - 0.03
+      footprint: round
+      physics:
+        mass_kg: 0.35756501853466033
+        static_friction: 0.6719999790191651
+        dynamic_friction: 0.4639999896287918
+        source_mass_kg: 0.5501000285148621
+        source_static_friction: 0.41999998688697815
+        source_dynamic_friction: 0.3199999928474426
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.095
+        height_m: 0.03
+        wall_m: 0.004
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: blue_green_floral_bowl
+      kind: object
+      class: bowls
+      type: bowl
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bowls/blue_green_floral_bowl.usd
+      bounds_m:
+      - - -0.0782
+        - -0.0782
+        - 0
+      - - 0.0782
+        - 0.0782
+        - 0.054
+      footprint: round
+      physics:
+        mass_kg: 0.1438830301165581
+        static_friction: 0.8800000190734864
+        dynamic_friction: 0.5800000086426734
+        source_mass_kg: 0.2213585078716278
+        source_static_friction: 0.550000011920929
+        source_dynamic_friction: 0.4000000059604645
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.0782
+        height_m: 0.054
+        wall_m: 0.004
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: blue_dark_bowl
+      kind: object
+      class: bowls
+      type: bowl
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bowls/blue_dark_bowl.usd
+      bounds_m:
+      - - -0.06533
+        - -0.06533
+        - 0
+      - - 0.06533
+        - 0.06533
+        - 0.054
+      footprint: round
+      physics:
+        mass_kg: 0.11678166836500169
+        static_friction: 0.8800000190734864
+        dynamic_friction: 0.5800000086426734
+        source_mass_kg: 0.17966410517692566
+        source_static_friction: 0.550000011920929
+        source_dynamic_friction: 0.4000000059604645
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.06533
+        height_m: 0.054
+        wall_m: 0.004
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: blue_table_cream_bowl
+      kind: object
+      class: bowls
+      type: bowl
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bowls/blue_table_cream_bowl.usd
+      bounds_m:
+      - - -0.065
+        - -0.065
+        - 0
+      - - 0.065
+        - 0.065
+        - 0.056
+      footprint: round
+      physics:
+        mass_kg: 0.2217799961566925
+        static_friction: 0.8319999694824219
+        dynamic_friction: 0.5654999792575836
+        source_mass_kg: 0.34119999408721924
+        source_static_friction: 0.5199999809265137
+        source_dynamic_friction: 0.38999998569488525
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.065
+        height_m: 0.056
+        wall_m: 0.004
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: gold_glaze_bowl
+      kind: object
+      class: bowls
+      type: bowl
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bowls/gold_glaze_bowl.usd
+      bounds_m:
+      - - -0.056
+        - -0.056
+        - 0
+      - - 0.056
+        - 0.056
+        - 0.057
+      footprint: round
+      physics:
+        mass_kg: 0.17920500189065933
+        static_friction: 0.8319999694824219
+        dynamic_friction: 0.5654999792575836
+        source_mass_kg: 0.27570000290870667
+        source_static_friction: 0.5199999809265137
+        source_dynamic_friction: 0.38999998569488525
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.056
+        height_m: 0.057
+        wall_m: 0.004
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: black_glaze_bowl
+      kind: object
+      class: bowls
+      type: bowl
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bowls/black_glaze_bowl.usd
+      bounds_m:
+      - - -0.0525
+        - -0.0525
+        - 0
+      - - 0.0525
+        - 0.0525
+        - 0.062
+      footprint: round
+      physics:
+        mass_kg: 0.17082000523805618
+        static_friction: 0.8319999694824219
+        dynamic_friction: 0.5654999792575836
+        source_mass_kg: 0.262800008058548
+        source_static_friction: 0.5199999809265137
+        source_dynamic_friction: 0.38999998569488525
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.0525
+        height_m: 0.062
+        wall_m: 0.004
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: stone_green_cup
+      kind: object
+      class: cups
+      type: cup
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/cups/stone_green_cup.usd
+      bounds_m:
+      - - -0.04255
+        - -0.04255
+        - 0
+      - - 0.04255
+        - 0.04255
+        - 0.09
+      footprint: round
+      physics:
+        mass_kg: 0.12752777114510536
+        static_friction: 0.8800000190734864
+        dynamic_friction: 0.5800000086426734
+        source_mass_kg: 0.1961965709924698
+        source_static_friction: 0.550000011920929
+        source_dynamic_friction: 0.4000000059604645
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.04255
+        height_m: 0.09
+        wall_m: 0.003
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: red_teal_cup
+      kind: object
+      class: cups
+      type: cup
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/cups/red_teal_cup.usd
+      bounds_m:
+      - - -0.05175
+        - -0.05175
+        - 0
+      - - 0.05175
+        - 0.05175
+        - 0.09
+      footprint: round
+      physics:
+        mass_kg: 0.16025865823030472
+        static_friction: 0.8800000190734864
+        dynamic_friction: 0.5800000086426734
+        source_mass_kg: 0.2465517818927765
+        source_static_friction: 0.550000011920929
+        source_dynamic_friction: 0.4000000059604645
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.05175
+        height_m: 0.09
+        wall_m: 0.003
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: black_marble_coral_cup
+      kind: object
+      class: cups
+      type: cup
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/cups/black_marble_coral_cup.usd
+      bounds_m:
+      - - -0.0506
+        - -0.0506
+        - 0
+      - - 0.0506
+        - 0.0506
+        - 0.09
+      footprint: round
+      physics:
+        mass_kg: 0.15606702193617822
+        static_friction: 0.8800000190734864
+        dynamic_friction: 0.5800000086426734
+        source_mass_kg: 0.2401031106710434
+        source_static_friction: 0.550000011920929
+        source_dynamic_friction: 0.4000000059604645
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.0506
+        height_m: 0.09
+        wall_m: 0.003
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: olive_translucent_cup
+      kind: object
+      class: cups
+      type: cup
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/cups/olive_translucent_cup.usd
+      bounds_m:
+      - - -0.034
+        - -0.034
+        - 0
+      - - 0.034
+        - 0.034
+        - 0.084
+      footprint: round
+      physics:
+        mass_kg: 0.036854999139904976
+        static_friction: 0.9279999732971191
+        dynamic_friction: 0.6235000103712082
+        source_mass_kg: 0.056699998676776886
+        source_static_friction: 0.5799999833106995
+        source_dynamic_friction: 0.4300000071525574
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.034
+        height_m: 0.084
+        wall_m: 0.003
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: marble_green_tumbler
+      kind: object
+      class: tumblers
+      type: cup
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/tumblers/marble_green_tumbler.usd
+      bounds_m:
+      - - -0.04667
+        - -0.04667
+        - 0
+      - - 0.04667
+        - 0.04667
+        - 0.09
+      footprint: round
+      physics:
+        mass_kg: 0.14195879995822908
+        static_friction: 0.8800000190734864
+        dynamic_friction: 0.5800000086426734
+        source_mass_kg: 0.21839815378189087
+        source_static_friction: 0.550000011920929
+        source_dynamic_friction: 0.4000000059604645
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.04667
+        height_m: 0.09
+        wall_m: 0.003
+        outer_profile_m: null
+        inner_profile_m: null
+    - id: taupe_tumbler
+      kind: object
+      class: tumblers
+      type: cup
+      set: generic
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/tumblers/taupe_tumbler.usd
+      bounds_m:
+      - - -0.039
+        - -0.039
+        - 0
+      - - 0.039
+        - 0.039
+        - 0.091
+      footprint: round
+      physics:
+        mass_kg: 0.14624999612569808
+        static_friction: 0.8319999694824219
+        dynamic_friction: 0.5654999792575836
+        source_mass_kg: 0.22499999403953552
+        source_static_friction: 0.5199999809265137
+        source_dynamic_friction: 0.38999998569488525
+        tuning:
+          mass_scale: 0.65
+          static_scale: 1.6
+          dynamic_scale: 1.45
+        source: reset_manager/physics_priors.json (authored USD prior)
+      geometry:
+        rim_radius_m: 0.039
+        height_m: 0.091
+        wall_m: 0.003
+        outer_profile_m: null
+        inner_profile_m: null
+    bins:
+    - id: gray_bin_sam3d_v2
+      kind: bin
+      class: bins
+      type: bin
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/bins/gray_bin_sam3d_v2.usd
+      bounds_m:
+      - - -0.19719412491092522
+        - -0.2642080255999911
+        - 0.0
+      - - 0.19719412491092522
+        - 0.2642080255999911
+        - 0.11418446890380365
+      opening:
+        rim_z_m: 0.11418446890380365
+        floor_z_m: 0.0072782253821831455
+        outer_half_xy_m:
+        - 0.19719412491092522
+        - 0.2642080255999911
+        inner_half_m:
+          +x:
+          - 0.17012921988095364
+          - 0.1703606602746984
+          -x:
+          - 0.17067682710752238
+          - 0.17072568632868082
+          +y:
+          - 0.23541776830865788
+          - 0.23526136237980114
+          -y:
+          - 0.2354862897672917
+          - 0.23543103663539883
+        source: sam3d_mesh_inner_profile
+      physics:
+        kinematic: true
+        source: 'record_runner: kinematic, gravity off'
+      geometry_source: gray_bin_sam3d (v2 differs only in the displayColor fallback)
+    - id: blue_crate_sam3d_v2
+      kind: bin
+      class: bins
+      type: bin
+      set: jam
+      usd: ${ASSETS}/mvp_dish/us_mix_dish_real/bins/blue_crate_sam3d_v2.usd
+      bounds_m:
+      - - -0.159634376905831
+        - -0.2092120901737915
+        - 0.0
+      - - 0.159634376905831
+        - 0.2092120901737915
+        - 0.14122934245761526
+      opening:
+        rim_z_m: 0.14122934245761526
+        floor_z_m: 0.007011753566757761
+        outer_half_xy_m:
+        - 0.159634376905831
+        - 0.2092120901737915
+        inner_half_m:
+          +x:
+          - 0.1321575642775846
+          - 0.13563210422277625
+          -x:
+          - 0.13191117473123054
+          - 0.13610996269021314
+          +y:
+          - 0.1869837453706807
+          - 0.1899501945429332
+          -y:
+          - 0.18674936930423874
+          - 0.18987429035322054
+        source: sam3d_mesh_inner_profile
+      physics:
+        kinematic: true
+        source: 'record_runner: kinematic, gravity off'
+      geometry_source: blue_crate_sam3d (v2 differs only in the displayColor fallback)
+    pairs:
+    - - 0
+      - 0
+    - - 1
+      - 0
+    - - 2
+      - 0
+    - - 3
+      - 0
+    - - 4
+      - 0
+    - - 5
+      - 0
+    - - 6
+      - 0
+    - - 7
+      - 0
+    - - 8
+      - 0
+    - - 9
+      - 0
+    - - 10
+      - 0
+    - - 11
+      - 0
+    - - 12
+      - 0
+    - - 13
+      - 0
+    - - 14
+      - 0
+    - - 15
+      - 0
+    - - 16
+      - 0
+    - - 17
+      - 0
+    - - 18
+      - 0
+    - - 19
+      - 0
+    - - 20
+      - 0
+    - - 21
+      - 0
+    - - 22
+      - 0
+    - - 23
+      - 0
+    - - 24
+      - 0
+    - - 25
+      - 0
+    - - 26
+      - 0
+    - - 27
+      - 0
+    - - 28
+      - 0
+    - - 29
+      - 0
+    - - 0
+      - 1
+    - - 1
+      - 1
+    - - 2
+      - 1
+    - - 3
+      - 1
+    - - 4
+      - 1
+    - - 5
+      - 1
+    - - 6
+      - 1
+    - - 7
+      - 1
+    - - 8
+      - 1
+    - - 9
+      - 1
+    - - 10
+      - 1
+    - - 11
+      - 1
+    - - 12
+      - 1
+    - - 13
+      - 1
+    - - 14
+      - 1
+    - - 15
+      - 1
+    - - 16
+      - 1
+    - - 17
+      - 1
+    - - 18
+      - 1
+    - - 19
+      - 1
+    - - 20
+      - 1
+    - - 21
+      - 1
+    - - 22
+      - 1
+    - - 23
+      - 1
+    - - 24
+      - 1
+    - - 25
+      - 1
+    - - 26
+      - 1
+    - - 27
+      - 1
+    - - 28
+      - 1
+    - - 29
+      - 1
+    excluded_flat_pairs: []
+    held_out_pairs: []
+    pairing: {}
+    pair_checks:
+      navy_plate|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.2345
+        - 0.2345
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      jade_plate|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.263
+        - 0.263
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      charcoal_plate|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.2562
+        - 0.2562
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      orange_plate_large|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.2345
+        - 0.2345
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      white_ring_plate|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.1887
+        - 0.1887
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      sunflower_plate|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.1573
+        - 0.1573
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      mustard_plate_small|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.1569
+        - 0.1569
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      teal_saucer|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.1551
+        - 0.1551
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      green_bowl|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.1553
+        - 0.1553
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      red_bowl|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.1559
+        - 0.1559
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      orange_cup|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.0806
+        - 0.0806
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      green_cup|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.084
+        - 0.084
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      dark_tumbler|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.0979
+        - 0.0979
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      white_square_platter|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.224
+        - 0.224
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      stone_gray_plate|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.1935
+        - 0.1935
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      white_red_blue_landscape_plate|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.1919
+        - 0.1919
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      black_marble_pink_plate|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.19
+        - 0.19
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      cream_blue_round_plate|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.19
+        - 0.19
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      fruit_graphic_plate|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.19
+        - 0.19
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      blue_green_floral_bowl|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.1564
+        - 0.1564
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      blue_dark_bowl|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.1307
+        - 0.1307
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      blue_table_cream_bowl|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.13
+        - 0.13
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      gold_glaze_bowl|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.112
+        - 0.112
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      black_glaze_bowl|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.105
+        - 0.105
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      stone_green_cup|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.0851
+        - 0.0851
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      red_teal_cup|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.1035
+        - 0.1035
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      black_marble_coral_cup|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.1012
+        - 0.1012
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      olive_translucent_cup|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.068
+        - 0.068
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      marble_green_tumbler|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.0933
+        - 0.0933
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      taupe_tumbler|gray_bin_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.078
+        - 0.078
+        inner_floor_minus_margin_m:
+        - 0.3208
+        - 0.4509
+        outer_minus_margin_m:
+        - 0.3744
+        - 0.5084
+      navy_plate|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.2345
+        - 0.2345
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      jade_plate|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: false
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.263
+        - 0.263
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      charcoal_plate|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: false
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.2562
+        - 0.2562
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      orange_plate_large|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.2345
+        - 0.2345
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      white_ring_plate|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.1887
+        - 0.1887
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      sunflower_plate|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.1573
+        - 0.1573
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      mustard_plate_small|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.1569
+        - 0.1569
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      teal_saucer|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.1551
+        - 0.1551
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      green_bowl|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.1553
+        - 0.1553
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      red_bowl|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.1559
+        - 0.1559
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      orange_cup|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.0806
+        - 0.0806
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      green_cup|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.084
+        - 0.084
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      dark_tumbler|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.0979
+        - 0.0979
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      white_square_platter|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.224
+        - 0.224
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      stone_gray_plate|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.1935
+        - 0.1935
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      white_red_blue_landscape_plate|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.1919
+        - 0.1919
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      black_marble_pink_plate|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.19
+        - 0.19
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      cream_blue_round_plate|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.19
+        - 0.19
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      fruit_graphic_plate|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: true
+        compatible: true
+        object_xy_m:
+        - 0.19
+        - 0.19
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      blue_green_floral_bowl|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.1564
+        - 0.1564
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      blue_dark_bowl|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.1307
+        - 0.1307
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      blue_table_cream_bowl|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.13
+        - 0.13
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      gold_glaze_bowl|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.112
+        - 0.112
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      black_glaze_bowl|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.105
+        - 0.105
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      stone_green_cup|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.0851
+        - 0.0851
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      red_teal_cup|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.1035
+        - 0.1035
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      black_marble_coral_cup|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.1012
+        - 0.1012
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      olive_translucent_cup|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.068
+        - 0.068
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      marble_green_tumbler|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.0933
+        - 0.0933
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+      taupe_tumbler|blue_crate_sam3d_v2:
+        flat_fit_outer: true
+        fit_opening: true
+        lean_fit_opening: false
+        compatible: true
+        object_xy_m:
+        - 0.078
+        - 0.078
+        inner_floor_minus_margin_m:
+        - 0.2441
+        - 0.3537
+        outer_minus_margin_m:
+        - 0.2993
+        - 0.3984
+    margin: 0.01
+    object_types:
+    - plate
+    - plate
+    - plate
+    - plate
+    - plate
+    - plate
+    - plate
+    - plate
+    - bowl
+    - bowl
+    - cup
+    - cup
+    - cup
+    - plate
+    - plate
+    - plate
+    - plate
+    - plate
+    - plate
+    - bowl
+    - bowl
+    - bowl
+    - bowl
+    - bowl
+    - cup
+    - cup
+    - cup
+    - cup
+    - cup
+    - cup
+    jam_objects:
+    - true
+    - true
+    - true
+    - true
+    - true
+    - true
+    - true
+    - true
+    - true
+    - true
+    - true
+    - true
+    - true
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    rim_radius:
+    - 0.11725544951361855
+    - 0.13147619263218888
+    - 0.1280764972979982
+    - 0.11723033217151298
+    - 0.09434725656475487
+    - 0.07865706270337239
+    - 0.07843645230708768
+    - 0.0775333052278842
+    - 0.07765780190952641
+    - 0.07795146885769058
+    - 0.04028032379446475
+    - 0.04202276188616118
+    - 0.048953905916436766
+    - 0.11200000000000002
+    - 0.09677
+    - 0.09596
+    - 0.095
+    - 0.095
+    - 0.095
+    - 0.0782
+    - 0.06533
+    - 0.065
+    - 0.056
+    - 0.0525
+    - 0.04255
+    - 0.05175
+    - 0.0506
+    - 0.034
+    - 0.04667
+    - 0.039
+    jam_fraction: 0.6666666666666666
+  dish_ids:
+  - navy_plate
+  - jade_plate
+  - charcoal_plate
+  - orange_plate_large
+  - white_ring_plate
+  - sunflower_plate
+  - mustard_plate_small
+  - teal_saucer
+  - green_bowl
+  - red_bowl
+  - orange_cup
+  - green_cup
+  - dark_tumbler
+  - white_square_platter
+  - stone_gray_plate
+  - white_red_blue_landscape_plate
+  - black_marble_pink_plate
+  - cream_blue_round_plate
+  - fruit_graphic_plate
+  - blue_green_floral_bowl
+  - blue_dark_bowl
+  - blue_table_cream_bowl
+  - gold_glaze_bowl
+  - black_glaze_bowl
+  - stone_green_cup
+  - red_teal_cup
+  - black_marble_coral_cup
+  - olive_translucent_cup
+  - marble_green_tumbler
+  - taupe_tumbler
+  bin_ids:
+  - gray_bin_sam3d_v2
+  - blue_crate_sam3d_v2
+  slot_pair_indices:
+  - 0
+  - 13
+  - 1
+  - 2
+  - 14
+  - 3
+  - 4
+  - 15
+  - 5
+  - 6
+  - 16
+  - 7
+  - 8
+  - 17
+  - 9
+  - 10
+  - 18
+  - 11
+  - 12
+  - 19
+  - 30
+  - 31
+  - 20
+  - 32
+  - 33
+  - 21
+  - 34
+  - 35
+  - 22
+  - 36
+  - 37
+  - 23
+  - 38
+  - 39
+  - 24
+  - 40
+  - 41
+  - 25
+  - 42
+  - 0
+  - 26
+  - 1
+  - 2
+  - 27
+  - 3
+  - 4
+  - 28
+  - 5
+  - 6
+  - 29
+  - 7
+  - 8
+  - 43
+  - 9
+  - 10
+  - 44
+  - 11
+  - 12
+  - 45
+  - 30
+  - 31
+  - 46
+  - 32
+  - 33
+  - 47
+  - 34
+  - 35
+  - 48
+  - 36
+  - 37
+  - 49
+  - 38
+  - 39
+  - 50
+  - 40
+  - 41
+  - 51
+  - 42
+  - 0
+  - 52
+  - 1
+  - 2
+  - 53
+  - 3
+  - 4
+  - 54
+  - 5
+  - 6
+  - 55
+  - 7
+  - 8
+  - 56
+  - 9
+  - 10
+  - 57
+  - 11
+  - 12
+  - 58
+  - 30
+  - 31
+  - 59
+  - 32
+  - 33
+  - 13
+  - 34
+  - 35
+  - 14
+  - 36
+  - 37
+  - 15
+  - 38
+  - 39
+  - 16
+  - 40
+  - 41
+  - 17
+  - 42
+  - 0
+  - 18
+  - 1
+  - 2
+  - 19
+  - 3
+  - 4
+  - 20
+  - 5
+  - 6
+  - 21
+  - 7
+  - 8
+  - 22
+  - 9
+  - 10
+  - 23
+  - 11
+  - 12
+  - 24
+  - 30
+  - 31
+  - 25
+  - 32
+  - 33
+  - 26
+  - 34
+  - 35
+  - 27
+  - 36
+  - 37
+  - 28
+  - 38
+  - 39
+  - 29
+  - 40
+  - 41
+  - 43
+  - 42
+  - 0
+  - 44
+  - 1
+  - 2
+  - 45
+  - 3
+  - 4
+  - 46
+  - 5
+  - 6
+  - 47
+  - 7
+  - 8
+  - 48
+  - 9
+  - 10
+  - 49
+  - 11
+  - 12
+  - 50
+  - 30
+  - 31
+  - 51
+  - 32
+  - 33
+  - 52
+  - 34
+  - 35
+  - 53
+  - 36
+  - 37
+  - 54
+  - 38
+  - 39
+  - 55
+  - 40
+  - 41
+  - 56
+  - 42
+  - 0
+  - 57
+  - 1
+  - 2
+  - 58
+  - 3
+  - 4
+  - 59
+  - 5
+  - 6
+  - 13
+  - 7
+  - 8
+  - 14
+  - 9
+  - 10
+  - 15
+  - 11
+  - 12
+  - 16
+  - 30
+  - 31
+  - 17
+  - 32
+  - 33
+  - 18
+  - 34
+  - 35
+  - 19
+  - 36
+  - 37
+  - 20
+  - 38
+  - 39
+  - 21
+  - 40
+  - 41
+  - 22
+  - 42
+  - 0
+  - 23
+  - 1
+  - 2
+  - 24
+  - 3
+  - 4
+  - 25
+  - 5
+  - 6
+  - 26
+  - 7
+  - 8
+  - 27
+  - 9
+  - 10
+  - 28
+  - 11
+  - 12
+  - 29
+  - 30
+  - 31
+  - 43
+  - 32
+  - 33
+  - 44
+  - 34
+  - 35
+  - 45
+  - 36
+  - 37
+  - 46
+  - 38
+  - 39
+  - 47
+  - 40
+  - 41
+  - 48
+  - 42
+  - 0
+  - 49
+  - 1
+  - 2
+  - 50
+  - 3
+  - 4
+  - 51
+  - 5
+  - 6
+  - 52
+  - 7
+  - 8
+  - 53
+  - 9
+  - 10
+  - 54
+  - 11
+  - 12
+  - 55
+  - 30
+  - 31
+  - 56
+  - 32
+  - 33
+  - 57
+  - 34
+  - 35
+  - 58
+  - 36
+  - 37
+  - 59
+  - 38
+  - 39
+  - 13
+  - 40
+  - 41
+  - 14
+  - 42
+  - 0
+  - 15
+  - 1
+  - 2
+  - 16
+  - 3
+  - 4
+  - 17
+  - 5
+  - 6
+  - 18
+  - 7
+  - 8
+  - 19
+  - 9
+  - 10
+  - 20
+  - 11
+  - 12
+  - 21
+  - 30
+  - 31
+  - 22
+  - 32
+  - 33
+  - 23
+  - 34
+  - 35
+  - 24
+  - 36
+  - 37
+  - 25
+  - 38
+  - 39
+  - 26
+  - 40
+  - 41
+  - 27
+  - 42
+  - 0
+  - 28
+  - 1
+  - 2
+  - 29
+  - 3
+  - 4
+  - 43
+  - 5
+  - 6
+  - 44
+  - 7
+  - 8
+  - 45
+  - 9
+  - 10
+  - 46
+  - 11
+  - 12
+  - 47
+  - 30
+  - 31
+  - 48
+  - 32
+  - 33
+  - 49
+  - 34
+  - 35
+  - 50
+  - 36
+  - 37
+  - 51
+  - 38
+  - 39
+  - 52
+  - 40
+  - 41
+  - 53
+  - 42
+  - 0
+  - 54
+  - 1
+  - 2
+  - 55
+  - 3
+  - 4
+  - 56
+  - 5
+  - 6
+  - 57
+  - 7
+  - 8
+  - 58
+  - 9
+  - 10
+  - 59
+  - 11
+  - 12
+  - 13
+  - 30
+  - 31
+  - 14
+  - 32
+  - 33
+  - 15
+  - 34
+  - 35
+  - 16
+  - 36
+  - 37
+  - 17
+  - 38
+  - 39
+  - 18
+  - 40
+  - 41
+  - 19
+  - 42
+  - 0
+  - 20
+  - 1
+  - 2
+  - 21
+  - 3
+  - 4
+  - 22
+  - 5
+  - 6
+  - 23
+  - 7
+  - 8
+  - 24
+  - 9
+  - 10
+  - 25
+  - 11
+  - 12
+  - 26
+  - 30
+  - 31
+  - 27
+  - 32
+  - 33
+  - 28
+  - 34
+  - 35
+  - 29
+  - 36
+  - 37
+  - 43
+  - 38
+  - 39
+  - 44
+  - 40
+  - 41
+  - 45
+  - 42
+  - 0
+  - 46
+  - 1
+  - 2
+  - 47
+  - 3
+  - 4
+  - 48
+  - 5
+  - 6
+  - 49
+  - 7
+  - 8
+  - 50
+  - 9
+  - 10
+  - 51
+  - 11
+  - 12
+  - 52
+  - 30
+  - 31
+  - 53
+  - 32
+  - 33
+  - 54
+  - 34
+  - 35
+  - 55
+  - 36
+  - 37
+  - 56
+  - 38
+  - 39
+  - 57
+  - 40
+  - 41
+  - 58
+  - 42
+  - 0
+  - 59
+  - 1
+  - 2
+  - 13
+  - 3
+  - 4
+  - 14
+  - 5
+  - 6
+  - 15
+  - 7
+  - 8
+  - 16
+  - 9
+  - 10
+  - 17
+  - 11
+  - 12
+  - 18
+  - 30
+  - 31
+  - 19
+  - 32
+  - 33
+  - 20
+  - 34
+  - 35
+  - 21
+  - 36
+  - 37
+  - 22
+  - 38
+  - 39
+  - 23
+  - 40
+  - 41
+  - 24
+  - 42
+  - 0
+  - 25
+  - 1
+  - 2
+  - 26
+  - 3
+  - 4
+  - 27
+  - 5
+  - 6
+  - 28
+  - 7
+  - 8
+  - 29
+  - 9
+  - 10
+  - 43
+  - 11
+  - 12
+  - 44
+  - 30
+  - 31
+  - 45
+  - 32
+  - 33
+  - 46
+  - 34
+  - 35
+  - 47
+  - 36
+  - 37
+  - 48
+  - 38
+  - 39
+  - 49
+  - 40
+  - 41
+  - 50
+  - 42
+  - 0
+  - 51
+  - 1
+  - 2
+  - 52
+  - 3
+  - 4
+  - 53
+  - 5
+  - 6
+  - 54
+  - 7
+  - 8
+  - 55
+  - 9
+  - 10
+  - 56
+  - 11
+  - 12
+  - 57
+  - 30
+  - 31
+  - 58
+  - 32
+  - 33
+  - 59
+  - 34
+  - 35
+  - 13
+  - 36
+  - 37
+  - 14
+  - 38
+  - 39
+  - 15
+  - 40
+  - 41
+  - 16
+  - 42
+  - 0
+  - 17
+  - 1
+  - 2
+  - 18
+  - 3
+  - 4
+  - 19
+  - 5
+  - 6
+  - 20
+  - 7
+  - 8
+  - 21
+  - 9
+  - 10
+  - 22
+  - 11
+  - 12
+  - 23
+  - 30
+  - 31
+  - 24
+  - 32
+  - 33
+  - 25
+  - 34
+  - 35
+  - 26
+  - 36
+  - 37
+  - 27
+  - 38
+  - 39
+  - 28
+  - 40
+  - 41
+  - 29
+  - 42
+  - 0
+  - 43
+  - 1
+  - 2
+  - 44
+  - 3
+  - 4
+  - 45
+  - 5
+  - 6
+  - 46
+  - 7
+  - 8
+  - 47
+  - 9
+  - 10
+  - 48
+  - 11
+  - 12
+  - 49
+  - 30
+  - 31
+  - 50
+  - 32
+  - 33
+  - 51
+  - 34
+  - 35
+  - 52
+  - 36
+  - 37
+  - 53
+  - 38
+  - 39
+  - 54
+  - 40
+  - 41
+  - 55
+  - 42
+  - 0
+  - 56
+  - 1
+  - 2
+  - 57
+  - 3
+  - 4
+  - 58
+  - 5
+  - 6
+  - 59
+  - 7
+  - 8
+  - 13
+  - 9
+  - 10
+  - 14
+  - 11
+  - 12
+  - 15
+  - 30
+  - 31
+  - 16
+  - 32
+  - 33
+  - 17
+  - 34
+  - 35
+  - 18
+  - 36
+  - 37
+  - 19
+  - 38
+  - 39
+  - 20
+  - 40
+  - 41
+  - 21
+  - 42
+  - 0
+  - 22
+  - 1
+  - 2
+  - 23
+  - 3
+  - 4
+  - 24
+  - 5
+  - 6
+  - 25
+  - 7
+  - 8
+  - 26
+  - 9
+  - 10
+  - 27
+  - 11
+  - 12
+  - 28
+  - 30
+  - 31
+  - 29
+  - 32
+  - 33
+  - 43
+  - 34
+  - 35
+  - 44
+  - 36
+  - 37
+  - 45
+  - 38
+  - 39
+  - 46
+  - 40
+  - 41
+  - 47
+  - 42
+  - 0
+  - 48
+  - 1
+  - 2
+  - 49
+  - 3
+  - 4
+  - 50
+  - 5
+  - 6
+  - 51
+  - 7
+  - 8
+  - 52
+  - 9
+  - 10
+  - 53
+  - 11
+  - 12
+  - 54
+  - 30
+  - 31
+  - 55
+  - 32
+  - 33
+  - 56
+  - 34
+  - 35
+  - 57
+  - 36
+  - 37
+  - 58
+  - 38
+  - 39
+  - 59
+  - 40
+  - 41
+  - 13
+  - 42
+  - 0
+  - 14
+  - 1
+  - 2
+  - 15
+  - 3
+  - 4
+  - 16
+  - 5
+  - 6
+  - 17
+  - 7
+  - 8
+  - 18
+  - 9
+  - 10
+  - 19
+  - 11
+  - 12
+  - 20
+  - 30
+  - 31
+  - 21
+  - 32
+  - 33
+  - 22
+  - 34
+  - 35
+  - 23
+  - 36
+  - 37
+  - 24
+  - 38
+  - 39
+  - 25
+  - 40
+  - 41
+  - 26
+  - 42
+  - 0
+  - 27
+  - 1
+  - 2
+  - 28
+  - 3
+  - 4
+  - 29
+  - 5
+  - 6
+  - 43
+  - 7
+  - 8
+  - 44
+  - 9
+  - 10
+  - 45
+  - 11
+  - 12
+  - 46
+  - 30
+  - 31
+  - 47
+  - 32
+  - 33
+  - 48
+  - 34
+  - 35
+  - 49
+  - 36
+  - 37
+  - 50
+  - 38
+  - 39
+  - 51
+  - 40
+  - 41
+  - 52
+  - 42
+  - 0
+  - 53
+  - 1
+  - 2
+  - 54
+  - 3
+  - 4
+  - 55
+  - 5
+  - 6
+  - 56
+  - 7
+  - 8
+  - 57
+  - 9
+  - 10
+  - 58
+  - 11
+  - 12
+  - 59
+  - 30
+  - 31
+  - 13
+  - 32
+  - 33
+  - 14
+  - 34
+  - 35
+  - 15
+  - 36
+  - 37
+  - 16
+  - 38
+  - 39
+  - 17
+  - 40
+  - 41
+  - 18
+  - 42
+  - 0
+  - 19
+  - 1
+  - 2
+  - 20
+  - 3
+  - 4
+  - 21
+  - 5
+  - 6
+  - 22
+  - 7
+  - 8
+  - 23
+  - 9
+  - 10
+  - 24
+  - 11
+  - 12
+  - 25
+  - 30
+  - 31
+  - 26
+  - 32
+  - 33
+  - 27
+  - 34
+  - 35
+  - 28
+  - 36
+  - 37
+  - 29
+  - 38
+  - 39
+  - 43
+  - 40
+  - 41
+  - 44
+  - 42
+  - 0
+  - 45
+  - 1
+  - 2
+  - 46
+  - 3
+  - 4
+  - 47
+  - 5
+  - 6
+  - 48
+  - 7
+  - 8
+  - 49
+  - 9
+  - 10
+  - 50
+  - 11
+  - 12
+  - 51
+  - 30
+  - 31
+  - 52
+  - 32
+  - 33
+  - 53
+  - 34
+  - 35
+  - 54
+  - 36
+  - 37
+  - 55
+  - 38
+  - 39
+  - 56
+  - 40
+  - 41
+  - 57
+  - 42
+  - 0
+  - 58
+  - 1
+  - 2
+  - 59
+  - 3
+  - 4
+  - 13
+  - 5
+  - 6
+  - 14
+  - 7
+  - 8
+  - 15
+  - 9
+  - 10
+  - 16
+  - 11
+  - 12
+  - 17
+  - 30
+  - 31
+  - 18
+  - 32
+  - 33
+  - 19
+  - 34
+  - 35
+  - 20
+  - 36
+  - 37
+  - 21
+  - 38
+  - 39
+  - 22
+  - 40
+  - 41
+  - 23
+  - 42
+  - 0
+  - 24
+  - 1
+  - 2
+  - 25
+  - 3
+  - 4
+  - 26
+  - 5
+  - 6
+  - 27
+  - 7
+  - 8
+  - 28
+  - 9
+  - 10
+  - 29
+  - 11
+  - 12
+  - 43
+  - 30
+  - 31
+  - 44
+  - 32
+  - 33
+  - 45
+  - 34
+  - 35
+  - 46
+  - 36
+  - 37
+  - 47
+  - 38
+  - 39
+  - 48
+  - 40
+  - 41
+  - 49
+  - 42
+  - 0
+  - 50
+  - 1
+  - 2
+  - 51
+  - 3
+  - 4
+  - 52
+  - 5
+  - 6
+  - 53
+  - 7
+  - 8
+  - 54
+  - 9
+  - 10
+  - 55
+  - 11
+  - 12
+  - 56
+  - 30
+  - 31
+  - 57
+  - 32
+  - 33
+  - 58
+  - 34
+  - 35
+  - 59
+  - 36
+  - 37
+  - 13
+  - 38
+  - 39
+  - 14
+  - 40
+  - 41
+  - 15
+  - 42
+  - 0
+  - 16
+  - 1
+  - 2
+  - 17
+  - 3
+  - 4
+  - 18
+  - 5
+  - 6
+  - 19
+  - 7
+  - 8
+  - 20
+  - 9
+  - 10
+  - 21
+  - 11
+  - 12
+  - 22
+  - 30
+  - 31
+  - 23
+  - 32
+  - 33
+  - 24
+  - 34
+  - 35
+  - 25
+  - 36
+  - 37
+  - 26
+  - 38
+  - 39
+  - 27
+  - 40
+  - 41
+  - 28
+  - 42
+  - 0
+  - 29
+  - 1
+  - 2
+  - 43
+  - 3
+  - 4
+  - 44
+  - 5
+  - 6
+  - 45
+  - 7
+  - 8
+  - 46
+  - 9
+  - 10
+  - 47
+  - 11
+  - 12
+  - 48
+  - 30
+  - 31
+  - 49
+  - 32
+  - 33
+  - 50
+  - 34
+  - 35
+  - 51
+  - 36
+  - 37
+  - 52
+  - 38
+  - 39
+  - 53
+  - 40
+  - 41
+  - 54
+  - 42
+  - 0
+  - 55
+  - 1
+  - 2
+  - 56
+  - 3
+  - 4
+  - 57
+  - 5
+  - 6
+  - 58
+  - 7
+  - 8
+  - 59
+  - 9
+  - 10
+  - 13
+  - 11
+  - 12
+  - 14
+  - 30
+  - 31
+  - 15
+  - 32
+  - 33
+  - 16
+  - 34
+  - 35
+  - 17
+  - 36
+  - 37
+  - 18
+  - 38
+  - 39
+  - 19
+  - 40
+  - 41
+  - 20
+  - 42
+  - 0
+  - 21
+  - 1
+  - 2
+  - 22
+  - 3
+  - 4
+  - 23
+  - 5
+  - 6
+  - 24
+  - 7
+  - 8
+  - 25
+  - 9
+  - 10
+  - 26
+  - 11
+  - 12
+  - 27
+  - 30
+  - 31
+  - 28
+  - 32
+  - 33
+  - 29
+  - 34
+  - 35
+  - 43
+  - 36
+  - 37
+  - 44
+  - 38
+  - 39
+  - 45
+  - 40
+  - 41
+  - 46
+  - 42
+  - 0
+  - 47
+  - 1
+  - 2
+  - 48
+  - 3
+  - 4
+  - 49
+  - 5
+  - 6
+  - 50
+  - 7
+  - 8
+  - 51
+  - 9
+  - 10
+  - 52
+  - 11
+  - 12
+  - 53
+  - 30
+  - 31
+  - 54
+  - 32
+  - 33
+  - 55
+  - 34
+  - 35
+  - 56
+  - 36
+  - 37
+  - 57
+  - 38
+  - 39
+  - 58
+  - 40
+  - 41
+  - 59
+  - 42
+  - 0
+  - 13
+  - 1
+  - 2
+  - 14
+  - 3
+  - 4
+  - 15
+  - 5
+  - 6
+  - 16
+  - 7
+  - 8
+  - 17
+  - 9
+  - 10
+  - 18
+  - 11
+  - 12
+  - 19
+  - 30
+  - 31
+  - 20
+  - 32
+  - 33
+  - 21
+  - 34
+  - 35
+  - 22
+  - 36
+  - 37
+  - 23
+  - 38
+  - 39
+  - 24
+  - 40
+  - 41
+  - 25
+  - 42
+  - 0
+  - 26
+  - 1
+  - 2
+  - 27
+  - 3
+  - 4
+  - 28
+  - 5
+  - 6
+  - 29
+  - 7
+  - 8
+  - 43
+  - 9
+  - 10
+  - 44
+  - 11
+  - 12
+  - 45
+  - 30
+  - 31
+  - 46
+  - 32
+  - 33
+  - 47
+  - 34
+  - 35
+  - 48
+  - 36
+  - 37
+  - 49
+  - 38
+  - 39
+  - 50
+  - 40
+  - 41
+  - 51
+  - 42
+  - 0
+  - 52
+  - 1
+  - 2
+  - 53
+  - 3
+  - 4
+  - 54
+  - 5
+  - 6
+  - 55
+  - 7
+  - 8
+  - 56
+  - 9
+  - 10
+  - 57
+  - 11
+  - 12
+  - 58
+  - 30
+  - 31
+  - 59
+  - 32
+  - 33
+  - 13
+  - 34
+  - 35
+  - 14
+  - 36
+  - 37
+  - 15
+  - 38
+  - 39
+  - 16
+  - 40
+  - 41
+  - 17
+  - 42
+  - 0
+  - 18
+  - 1
+  - 2
+  - 19
+  - 3
+  - 4
+  - 20
+  - 5
+  - 6
+  - 21
+  - 7
+  - 8
+  - 22
+  - 9
+  - 10
+  - 23
+  - 11
+  - 12
+  - 24
+  - 30
+  - 31
+  - 25
+  - 32
+  - 33
+  - 26
+  - 34
+  - 35
+  - 27
+  - 36
+  - 37
+  - 28
+  - 38
+  - 39
+  - 29
+  - 40
+  - 41
+  - 43
+  - 42
+  - 0
+  - 44
+  - 1
+  - 2
+  - 45
+  - 3
+  - 4
+  - 46
+  - 5
+  - 6
+  - 47
+  - 7
+  - 8
+  - 48
+  - 9
+  - 10
+  - 49
+  - 11
+  - 12
+  - 50
+  - 30
+  - 31
+  - 51
+  - 32
+  - 33
+  - 52
+  - 34
+  - 35
+  - 53
+  - 36
+  - 37
+  - 54
+  - 38
+  - 39
+  - 55
+  - 40
+  - 41
+  - 56
+  - 42
+  - 0
+  - 57
+  - 1
+  - 2
+  - 58
+  - 3
+  - 4
+  - 59
+  - 5
+  - 6
+  - 13
+  - 7
+  - 8
+  - 14
+  - 9
+  - 10
+  - 15
+  - 11
+  - 12
+  - 16
+  - 30
+  - 31
+  - 17
+  - 32
+  - 33
+  - 18
+  - 34
+  - 35
+  - 19
+  - 36
+  - 37
+  - 20
+  - 38
+  - 39
+  - 21
+  - 40
+  - 41
+  - 22
+  - 42
+  - 0
+  - 23
+  - 1
+  - 2
+  - 24
+  - 3
+  - 4
+  - 25
+  - 5
+  - 6
+  - 26
+  - 7
+  - 8
+  - 27
+  - 9
+  - 10
+  - 28
+  - 11
+  - 12
+  - 29
+  - 30
+  - 31
+  - 43
+  - 32
+  - 33
+  - 44
+  - 34
+  - 35
+  - 45
+  - 36
+  - 37
+  - 46
+  - 38
+  - 39
+  - 47
+  - 40
+  - 41
+  - 48
+  - 42
+  - 0
+  - 49
+  - 1
+  - 2
+  - 50
+  - 3
+  - 4
+  - 51
+  - 5
+  - 6
+  - 52
+  - 7
+  - 8
+  - 53
+  - 9
+  - 10
+  - 54
+  - 11
+  - 12
+  - 55
+  - 30
+  - 31
+  - 56
+  - 32
+  - 33
+  - 57
+  - 34
+  - 35
+  - 58
+  - 36
+  - 37
+  - 59
+  - 38
+  - 39
+  - 13
+  - 40
+  - 41
+  - 14
+  - 42
+  - 0
+  - 15
+  - 1
+  - 2
+  - 16
+  - 3
+  - 4
+  - 17
+  - 5
+  - 6
+  - 18
+  - 7
+  - 8
+  - 19
+  - 9
+  - 10
+  - 20
+  - 11
+  - 12
+  - 21
+  - 30
+  - 31
+  - 22
+  - 32
+  - 33
+  - 23
+  - 34
+  - 35
+  - 24
+  - 36
+  - 37
+  - 25
+  - 38
+  - 39
+  - 26
+  - 40
+  - 41
+  - 27
+  - 42
+  - 0
+  - 28
+  - 1
+  - 2
+  - 29
+  - 3
+  - 4
+  - 43
+  - 5
+  - 6
+  - 44
+  - 7
+  - 8
+  - 45
+  - 9
+  - 10
+  - 46
+  - 11
+  - 12
+  - 47
+  - 30
+  - 31
+  - 48
+  - 32
+  - 33
+  - 49
+  - 34
+  - 35
+  - 50
+  - 36
+  - 37
+  - 51
+  - 38
+  - 39
+  - 52
+  - 40
+  - 41
+  - 53
+  - 42
+  - 0
+  - 54
+  - 1
+  - 2
+  - 55
+  - 3
+  - 4
+  - 56
+  - 5
+  - 6
+  - 57
+  - 7
+  - 8
+  - 58
+  - 9
+  - 10
+  - 59
+  - 11
+  - 12
+  - 13
+  - 30
+  - 31
+  - 14
+  - 32
+  - 33
+  - 15
+  - 34
+  - 35
+  - 16
+  - 36
+  - 37
+  - 17
+  - 38
+  - 39
+  - 18
+  - 40
+  - 41
+  - 19
+  - 42
+  - 0
+  - 20
+  - 1
+  - 2
+  - 21
+  - 3
+  - 4
+  - 22
+  - 5
+  - 6
+  - 23
+  - 7
+  - 8
+  - 24
+  - 9
+  - 10
+  - 25
+  - 11
+  - 12
+  - 26
+  - 30
+  - 31
+  - 27
+  - 32
+  - 33
+  - 28
+  - 34
+  - 35
+  - 29
+  - 36
+  - 37
+  - 43
+  - 38
+  - 39
+  - 44
+  - 40
+  - 41
+  - 45
+  - 42
+  - 0
+  - 46
+  - 1
+  - 2
+  - 47
+  - 3
+  - 4
+  - 48
+  - 5
+  - 6
+  - 49
+  - 7
+  - 8
+  - 50
+  - 9
+  - 10
+  - 51
+  - 11
+  - 12
+  - 52
+  - 30
+  - 31
+  - 53
+  - 32
+  - 33
+  - 54
+  - 34
+  - 35
+  - 55
+  - 36
+  - 37
+  - 56
+  - 38
+  - 39
+  - 57
+  - 40
+  - 41
+  - 58
+  - 42
+  - 0
+  - 59
+  - 1
+  - 2
+  - 13
+  - 3
+  - 4
+  - 14
+  - 5
+  - 6
+  - 15
+  - 7
+  - 8
+  - 16
+  - 9
+  - 10
+  - 17
+  - 11
+  - 12
+  - 18
+  - 30
+  - 31
+  - 19
+  - 32
+  - 33
+  - 20
+  - 34
+  - 35
+  - 21
+  - 36
+  - 37
+  - 22
+  - 38
+  - 39
+  - 23
+  - 40
+  - 41
+  - 24
+  - 42
+  - 0
+  - 25
+  - 1
+  - 2
+  - 26
+  - 3
+  - 4
+  - 27
+  - 5
+  - 6
+  - 28
+  - 7
+  - 8
+  - 29
+  - 9
+  - 10
+  - 43
+  - 11
+  - 12
+  - 44
+  - 30
+  - 31
+  - 45
+  - 32
+  - 33
+  - 46
+  - 34
+  - 35
+  - 47
+  - 36
+  - 37
+  - 48
+  - 38
+  - 39
+  - 49
+  - 40
+  - 41
+  - 50
+  - 42
+  - 0
+  - 51
+  - 1
+  - 2
+  - 52
+  - 3
+  - 4
+  - 53
+  - 5
+  - 6
+  - 54
+  - 7
+  - 8
+  - 55
+  - 9
+  - 10
+  - 56
+  - 11
+  - 12
+  - 57
+  - 30
+  - 31
+  - 58
+  - 32
+  - 33
+  - 59
+  - 34
+  - 35
+  - 13
+  - 36
+  - 37
+  - 14
+  - 38
+  - 39
+  - 15
+  - 40
+  - 41
+  - 16
+  - 42
+  - 0
+  - 17
+  - 1
+  - 2
+  - 18
+  - 3
+  - 4
+  - 19
+  - 5
+  - 6
+  - 20
+  - 7
+  - 8
+  - 21
+  - 9
+  - 10
+  - 22
+  - 11
+  - 12
+  - 23
+  - 30
+  - 31
+  - 24
+  - 32
+  - 33
+  - 25
+  - 34
+  - 35
+  - 26
+  - 36
+  - 37
+  - 27
+  - 38
+  - 39
+  - 28
+  - 40
+  - 41
+  - 29
+  - 42
+  - 0
+  - 43
+  - 1
+  - 2
+  - 44
+  - 3
+  - 4
+  - 45
+  - 5
+  - 6
+  - 46
+  - 7
+  - 8
+  - 47
+  - 9
+  - 10
+  - 48
+  - 11
+  - 12
+  - 49
+  - 30
+  - 31
+  - 50
+  - 32
+  - 33
+  - 51
+  - 34
+  - 35
+  - 52
+  - 36
+  - 37
+  - 53
+  - 38
+  - 39
+  - 54
+  - 40
+  - 41
+  - 55
+  - 42
+  - 0
+  - 56
+  - 1
+  - 2
+  - 57
+  - 3
+  - 4
+  - 58
+  - 5
+  - 6
+  - 59
+  - 7
+  - 8
+  - 13
+  - 9
+  - 10
+  - 14
+  - 11
+  - 12
+  - 30
+  - 15
+  - 31
+  - 32
+  - 16
+  - 33
+  - 34
+  - 17
+  - 35
+  - 36
+  - 18
+  - 37
+  - 38
+  - 19
+  - 39
+  - 40
+  - 20
+  - 41
+  - 42
+  - 21
+  - 0
+  - 1
+  - 22
+  - 2
+  - 3
+  - 23
+  - 4
+  - 5
+  - 24
+  - 6
+  - 7
+  - 25
+  - 8
+  - 9
+  - 26
+  - 10
+  - 11
+  - 27
+  - 12
+  - 30
+  - 28
+  - 31
+  - 32
+  - 29
+  - 33
+  - 34
+  - 43
+  - 35
+  - 36
+  - 44
+  - 37
+  - 38
+  - 45
+  - 39
+  - 40
+  - 46
+  - 41
+  - 42
+  - 47
+  - 0
+  - 1
+  - 48
+  - 2
+  - 3
+  - 49
+  - 4
+  - 5
+  - 50
+  - 6
+  - 7
+  - 51
+  - 8
+  - 9
+  - 52
+  - 10
+  - 11
+  - 53
+  - 12
+  - 30
+  - 54
+  - 31
+  - 32
+  - 55
+  - 33
+  - 34
+  - 56
+  - 35
+  - 36
+  - 57
+  - 37
+  - 38
+  - 58
+  - 39
+  - 40
+  - 59
+  - 41
+  - 42
+  - 13
+  - 0
+  - 1
+  - 14
+  - 2
+  - 3
+  - 15
+  - 4
+  - 5
+  - 16
+  - 6
+  - 7
+  - 17
+  - 8
+  - 9
+  - 18
+  - 10
+  - 11
+  - 19
+  - 12
+  - 30
+  - 20
+  - 31
+  - 32
+  - 21
+  - 33
+  - 34
+  - 22
+  - 35
+  - 36
+  - 23
+  - 37
+  - 38
+  - 24
+  - 39
+  - 40
+  - 25
+  - 41
+  - 42
+  - 26
+  - 0
+  - 1
+  - 27
+  - 2
+  - 3
+  - 28
+  - 4
+  - 5
+  - 29
+  - 6
+  - 7
+  - 43
+  - 8
+  - 9
+  - 44
+  - 10
+  - 11
+  - 45
+  - 12
+  - 30
+  - 46
+  - 31
+  - 32
+  - 47
+  - 33
+  - 34
+  - 48
+  - 35
+  - 36
+  - 49
+  - 37
+  - 38
+  - 50
+  - 39
+  - 40
+  - 51
+  - 41
+  - 42
+  - 52
+  - 0
+  - 1
+  - 53
+  - 2
+  - 3
+  - 54
+  - 4
+  - 5
+  - 55
+  - 6
+  - 7
+  - 56
+  - 8
+  - 9
+  - 57
+  - 10
+  - 11
+  - 58
+  - 12
+  - 30
+  - 59
+  - 31
+  - 32
+  - 13
+  - 33
+  - 34
+  - 14
+  - 35
+  - 36
+  - 15
+  - 37
+  - 38
+  - 16
+  - 39
+  - 40
+  - 17
+  - 41
+  - 42
+  - 18
+  - 0
+  - 1
+  - 19
+  - 2
+  - 3
+  - 20
+  - 4
+  - 5
+  - 21
+  - 6
+  - 7
+  - 22
+  - 8
+  - 9
+  - 23
+  - 10
+  - 11
+  - 24
+  - 12
+  - 30
+  - 25
+  - 31
+  - 32
+  - 26
+  - 33
+  - 34
+  - 27
+  - 35
+  - 36
+  - 28
+  - 37
+  - 38
+  - 29
+  - 39
+  - 40
+  - 43
+  - 41
+  - 42
+  - 44
+  - 0
+  - 1
+  - 45
+  - 2
+  - 3
+  - 46
+  - 4
+  - 5
+  - 47
+  - 6
+  - 7
+  - 48
+  - 8
+  - 9
+  - 49
+  - 10
+  - 11
+  - 50
+  - 12
+  - 30
+  - 51
+  - 31
+  - 32
+  - 52
+  - 33
+  - 34
+  - 53
+  - 35
+  - 36
+  - 54
+  - 37
+  - 38
+  - 55
+  - 39
+  - 40
+  - 56
+  - 41
+  - 42
+  - 57
+  - 0
+  - 1
+  - 58
+  - 2
+  - 3
+  - 59
+  - 4
+  - 5
+  - 13
+  - 6
+  - 7
+  - 14
+  - 8
+  - 9
+  - 15
+  - 10
+  - 11
+  - 16
+  - 12
+  - 30
+  - 17
+  - 31
+  - 32
+  - 18
+  - 33
+  - 34
+  - 19
+  - 35
+  - 36
+  - 20
+  - 37
+  - 38
+  - 21
+  - 39
+  - 40
+  - 22
+  - 41
+  - 42
+  - 23
+  - 0
+  - 1
+  - 24
+  - 2
+  - 3
+  - 25
+  - 4
+  - 5
+  - 26
+  - 6
+  - 7
+  - 27
+  - 8
+  - 9
+  - 28
+  - 10
+  - 11
+  - 29
+  - 12
+  - 30
+  - 43
+  - 31
+  - 32
+  - 44
+  - 33
+  - 34
+  - 45
+  - 35
+  - 36
+  - 46
+  - 37
+  - 38
+  - 47
+  - 39
+  - 40
+  - 48
+  - 41
+  - 42
+  - 49
+  - 0
+  - 1
+  - 50
+  - 2
+  - 3
+  - 51
+  - 4
+  - 5
+  - 52
+  - 6
+  - 7
+  - 53
+  - 8
+  - 9
+  - 54
+  - 10
+  - 11
+  - 55
+  - 12
+  - 30
+  - 56
+  - 31
+  - 32
+  - 57
+  - 33
+  - 34
+  - 58
+  - 35
+  - 36
+  - 59
+  - 37
+  - 38
+  - 13
+  - 39
+  - 40
+  - 14
+  - 41
+  - 42
+  - 15
+  - 0
+  - 1
+  - 16
+  - 2
+  - 3
+  - 17
+  - 4
+  - 5
+  - 18
+  - 6
+  - 7
+  - 19
+  - 8
+  - 9
+  - 20
+  - 10
+  - 11
+  - 21
+  - 12
+  - 30
+  - 22
+  - 31
+  - 32
+  - 23
+  - 33
+  - 34
+  - 24
+  - 35
+  - 36
+  - 25
+  - 37
+  - 38
+  - 26
+  - 39
+  - 40
+  - 27
+  - 41
+  - 42
+  - 28
+  - 0
+  - 1
+  - 29
+  - 2
+  - 3
+  - 43
+  - 4
+  - 5
+  - 44
+  - 6
+  - 7
+  - 45
+  - 8
+  - 9
+  - 46
+  - 10
+  - 11
+  - 47
+  - 12
+  - 30
+  - 48
+  - 31
+  - 32
+  - 49
+  - 33
+  - 34
+  - 50
+  - 35
+  - 36
+  - 51
+  - 37
+  - 38
+  - 52
+  - 39
+  - 40
+  - 53
+  - 41
+  - 42
+  - 54
+  - 0
+  - 1
+  - 55
+  - 2
+  - 3
+  - 56
+  - 4
+  - 5
+  - 57
+  - 6
+  - 7
+  - 58
+  - 8
+  - 9
+  - 59
+  - 10
+  - 11
+  - 13
+  - 12
+  - 30
+  - 14
+  - 31
+  - 32
+  - 15
+  - 33
+  - 34
+  - 16
+  - 35
+  - 36
+  - 17
+  - 37
+  - 38
+  - 18
+  - 39
+  - 40
+  - 19
+  - 41
+  - 42
+  - 20
+  - 0
+  - 1
+  - 21
+  - 2
+  - 3
+  - 22
+  - 4
+  - 5
+  - 23
+  - 6
+  - 7
+  - 24
+  - 8
+  - 9
+  - 25
+  - 10
+  - 11
+  - 26
+  - 12
+  - 30
+  - 27
+  - 31
+  - 32
+  - 28
+  - 33
+  - 34
+  - 29
+  - 35
+  - 36
+  - 43
+  - 37
+  - 38
+  - 44
+  - 39
+  - 40
+  - 45
+  - 41
+  - 42
+  - 46
+  - 0
+  - 1
+  - 47
+  - 2
+  - 3
+  - 48
+  - 4
+  - 5
+  - 49
+  - 6
+  - 7
+  - 50
+  - 8
+  - 9
+  - 51
+  - 10
+  - 11
+  - 52
+  - 12
+  - 30
+  - 53
+  - 31
+  - 32
+  - 54
+  - 33
+  - 34
+  - 55
+  - 35
+  - 36
+  - 56
+  - 37
+  - 38
+  - 57
+  - 39
+  - 40
+  - 58
+  - 41
+  - 42
+  - 59
+  - 0
+  - 1
+  - 13
+  - 2
+  - 3
+  - 14
+  - 4
+  - 5
+  - 15
+  - 6
+  - 7
+  - 16
+  - 8
+  - 9
+  - 17
+  - 10
+  - 11
+  - 18
+  - 12
+  - 30
+  - 19
+  - 31
+  - 32
+  - 20
+  - 33
+  - 34
+  - 21
+  - 35
+  - 36
+  - 22
+  - 37
+  - 38
+  - 23
+  - 39
+  - 40
+  - 24
+  - 41
+  - 42
+  - 25
+  - 0
+  - 1
+  - 26
+  - 2
+  - 3
+  - 27
+  - 4
+  - 5
+  - 28
+  - 6
+  - 7
+  - 29
+  - 8
+  - 9
+  - 43
+  - 10
+  - 11
+  - 44
+  - 12
+  - 30
+  - 45
+  - 31
+  - 32
+  - 46
+  - 33
+  - 34
+  - 47
+  - 35
+  - 36
+  - 48
+  - 37
+  - 38
+  - 49
+  - 39
+  - 40
+  - 50
+  - 41
+  - 42
+  - 51
+  - 0
+  - 1
+  - 52
+  - 2
+  - 3
+  - 53
+  - 4
+  - 5
+  - 54
+  - 6
+  - 7
+  - 55
+  - 8
+  - 9
+  - 56
+  - 10
+  - 11
+  - 57
+  - 12
+  - 30
+  - 58
+  - 31
+  - 32
+  - 59
+  - 33
+  - 34
+  - 13
+  - 35
+  - 36
+  - 14
+  - 37
+  - 38
+  - 15
+  - 39
+  - 40
+  - 16
+  - 41
+  - 42
+  - 17
+  - 0
+  - 1
+  - 18
+  - 2
+  - 3
+  - 19
+  - 4
+  - 5
+  - 20
+  - 6
+  - 7
+  - 21
+  - 8
+  - 9
+  - 22
+  - 10
+  - 11
+  - 23
+  - 12
+  - 30
+  - 24
+  - 31
+  - 32
+  - 25
+  - 33
+  - 34
+  - 26
+  - 35
+  - 36
+  - 27
+  - 37
+  - 38
+  - 28
+  - 39
+  - 40
+  - 29
+  - 41
+  - 42
+  - 43
+  - 0
+  - 1
+  - 44
+  - 2
+  - 3
+  - 45
+  - 4
+  - 5
+  - 46
+  - 6
+  - 7
+  - 47
+  - 8
+  - 9
+  - 48
+  - 10
+  - 11
+  - 49
+  - 12
+  - 30
+  - 50
+  - 31
+  - 32
+  - 51
+  - 33
+  - 34
+  - 52
+  - 35
+  - 36
+  - 53
+  - 37
+  - 38
+  - 54
+  - 39
+  - 40
+  - 55
+  - 41
+  - 42
+  - 56
+  - 0
+  - 1
+  - 57
+  - 2
+  - 3
+  - 58
+  - 4
+  - 5
+  - 59
+  - 6
+  - 7
+  - 13
+  - 8
+  - 9
+  - 14
+  - 10
+  - 11
+  - 15
+  - 12
+  - 30
+  - 16
+  - 31
+  - 32
+  - 17
+  - 33
+  - 34
+  - 18
+  - 35
+  - 36
+  - 19
+  - 37
+  - 38
+  - 20
+  - 39
+  - 40
+  - 21
+  - 41
+  - 42
+  - 22
+  - 0
+  - 1
+  - 23
+  - 2
+  - 3
+  - 24
+  - 4
+  - 5
+  - 25
+  - 6
+  - 7
+  - 26
+  - 8
+  - 9
+  - 27
+  - 10
+  - 11
+  - 28
+  - 12
+  - 30
+  - 29
+  - 31
+  - 32
+  - 43
+  - 33
+  - 34
+  - 44
+  - 35
+  - 36
+  - 45
+  - 37
+  - 38
+  - 46
+  - 39
+  - 40
+  - 47
+  - 41
+  - 42
+  - 48
+  - 0
+  - 1
+  - 49
+  - 2
+  - 3
+  - 50
+  - 4
+  - 5
+  - 51
+  - 6
+  - 7
+  - 52
+  - 8
+  - 9
+  - 53
+  - 10
+  - 11
+  - 54
+  - 12
+  - 30
+  - 55
+  - 31
+  - 32
+  - 56
+  - 33
+  - 34
+  - 57
+  - 35
+  - 36
+  - 58
+  - 37
+  - 38
+  - 59
+  - 39
+  - 40
+  - 13
+  - 41
+  - 42
+  - 14
+  - 0
+  - 1
+  - 15
+  - 2
+  - 3
+  - 16
+  - 4
+  - 5
+  - 17
+  - 6
+  - 7
+  - 18
+  - 8
+  - 9
+  - 19
+  - 10
+  - 11
+  - 20
+  - 12
+  - 30
+  - 21
+  - 31
+  - 32
+  - 22
+  - 33
+  - 34
+  - 23
+  - 35
+  - 36
+  - 24
+  - 37
+  - 38
+  - 25
+  - 39
+  - 40
+  - 26
+  - 41
+  - 42
+  - 27
+  - 0
+  - 1
+  - 28
+  - 2
+  - 3
+  - 29
+  - 4
+  - 5
+  - 43
+  - 6
+  - 7
+  - 44
+  - 8
+  - 9
+  - 45
+  - 10
+  - 11
+  - 46
+  - 12
+  - 30
+  - 47
+  - 31
+  - 32
+  - 48
+  - 33
+  - 34
+  - 49
+  - 35
+  - 36
+  - 50
+  - 37
+  - 38
+  - 51
+  - 39
+  - 40
+  - 52
+  - 41
+  - 42
+  - 53
+  - 0
+  - 1
+  - 54
+  - 2
+  - 3
+  - 55
+  - 4
+  - 5
+  - 56
+  - 6
+  - 7
+  - 57
+  - 8
+  - 9
+  - 58
+  - 10
+  - 11
+  - 59
+  - 12
+  - 30
+  - 13
+  - 31
+  - 32
+  - 14
+  - 33
+  - 34
+  - 15
+  - 35
+  - 36
+  - 16
+  - 37
+  - 38
+  - 17
+  - 39
+  - 40
+  - 18
+  - 41
+  - 42
+  - 19
+  - 0
+  - 1
+  - 20
+  - 2
+  - 3
+  - 21
+  - 4
+  - 5
+  - 22
+  - 6
+  - 7
+  - 23
+  - 8
+  - 9
+  - 24
+  - 10
+  - 11
+  - 25
+  - 12
+  - 30
+  - 26
+  - 31
+  - 32
+  - 27
+  - 33
+  - 34
+  - 28
+  - 35
+  - 36
+  - 29
+  - 37
+  - 38
+  - 43
+  - 39
+  - 40
+  - 44
+  - 41
+  - 42
+  - 45
+  - 0
+  - 1
+  - 46
+  - 2
+  - 3
+  - 47
+  - 4
+  - 5
+  - 48
+  - 6
+  - 7
+  - 49
+  - 8
+  - 9
+  - 50
+  - 10
+  - 11
+  - 51
+  - 12
+  - 30
+  - 52
+  - 31
+  - 32
+  - 53
+  - 33
+  - 34
+  - 54
+  - 35
+  - 36
+  - 55
+  - 37
+  - 38
+  - 56
+  - 39
+  - 40
+  - 57
+  - 41
+  - 42
+  - 58
+  - 0
+  - 1
+  - 59
+  - 2
+  - 3
+  - 13
+  - 4
+  - 5
+  - 14
+  - 6
+  - 7
+  - 15
+  - 8
+  - 9
+  - 16
+  - 10
+  - 11
+  - 17
+  - 12
+  - 30
+  - 18
+  - 31
+  - 32
+  - 19
+  - 33
+  - 34
+  - 20
+  - 35
+  - 36
+  - 21
+  - 37
+  - 38
+  - 22
+  - 39
+  - 40
+  - 23
+  - 41
+  - 42
+  - 24
+  - 0
+  - 1
+  - 25
+  - 2
+  - 3
+  - 26
+  - 4
+  - 5
+  - 27
+  - 6
+  - 7
+  - 28
+  - 8
+  - 9
+  - 29
+  - 10
+  - 11
+  - 43
+  - 12
+  - 30
+  - 44
+  - 31
+  - 32
+  - 45
+  - 33
+  - 34
+  - 46
+  - 35
+  - 36
+  - 47
+  - 37
+  - 38
+  - 48
+  - 39
+  - 40
+  - 49
+  - 41
+  - 42
+  - 50
+  - 0
+  - 1
+  - 51
+  - 2
+  - 3
+  - 52
+  - 4
+  - 5
+  - 53
+  - 6
+  - 7
+  - 54
+  - 8
+  - 9
+  - 55
+  - 10
+  - 11
+  - 56
+  - 12
+  - 30
+  - 57
+  - 31
+  - 32
+  - 58
+  - 33
+  - 34
+  - 59
+  - 35
+  - 36
+  - 13
+  - 37
+  - 38
+  - 14
+  - 39
+  - 40
+  - 15
+  - 41
+  - 42
+  - 16
+  - 0
+  - 1
+  - 17
+  - 2
+  - 3
+  - 18
+  - 4
+  - 5
+  - 19
+  - 6
+  - 7
+  - 20
+  - 8
+  - 9
+  - 21
+  - 10
+  - 11
+  - 22
+  - 12
+  - 30
+  - 23
+  - 31
+  - 32
+  - 24
+  - 33
+  - 34
+  - 25
+  - 35
+  - 36
+  - 26
+  - 37
+  - 38
+  - 27
+  - 39
+  - 40
+  - 28
+  - 41
+  - 42
+  - 29
+  - 0
+  - 1
+  - 43
+  - 2
+  - 3
+  - 44
+  - 4
+  - 5
+  - 45
+  - 6
+  - 7
+  - 46
+  - 8
+  - 9
+  - 47
+  - 10
+  - 11
+  - 48
+  - 12
+  - 30
+  - 49
+  - 31
+  - 32
+  - 50
+  - 33
+  - 34
+  - 51
+  - 35
+  - 36
+  - 52
+  - 37
+  - 38
+  - 53
+  - 39
+  - 40
+  - 54
+  - 41
+  - 42
+  - 55
+  - 0
+  - 1
+  - 56
+  - 2
+  - 3
+  - 57
+  - 4
+  - 5
+  - 58
+  - 6
+  - 7
+  - 59
+  - 8
+  - 9
+  - 13
+  - 10
+  - 11
+  - 14
+  - 12
+  - 30
+  - 15
+  - 31
+  - 32
+  - 16
+  - 33
+  - 34
+  - 17
+  - 35
+  - 36
+  - 18
+  - 37
+  - 38
+  - 19
+  - 39
+  - 40
+  - 20
+  - 41
+  - 42
+  - 21
+  - 0
+  - 1
+  - 22
+  - 2
+  - 3
+  - 23
+  - 4
+  - 5
+  - 24
+  - 6
+  - 7
+  - 25
+  - 8
+  - 9
+  - 26
+  - 10
+  - 11
+  - 27
+  - 12
+  - 30
+  - 28
+  - 31
+  - 32
+  - 29
+  - 33
+  - 34
+  - 43
+  - 35
+  - 36
+  - 44
+  - 37
+  - 38
+  - 45
+  - 39
+  - 40
+  - 46
+  - 41
+  - 42
+  - 47
+  - 0
+  - 1
+  - 48
+  - 2
+  - 3
+  - 49
+  - 4
+  - 5
+  - 50
+  - 6
+  - 7
+  - 51
+  - 8
+  - 9
+  - 52
+  - 10
+  - 11
+  - 53
+  - 12
+  - 30
+  - 54
+  - 31
+  - 32
+  - 55
+  - 33
+  - 34
+  - 56
+  - 35
+  - 36
+  - 57
+  - 37
+  - 38
+  - 58
+  - 39
+  - 40
+  - 59
+  - 41
+  - 42
+  - 13
+  - 0
+  - 1
+  - 14
+  - 2
+  - 3
+  - 15
+  - 4
+  - 5
+  - 16
+  - 6
+  - 7
+  - 17
+  - 8
+  - 9
+  - 18
+  - 10
+  - 11
+  - 19
+  - 12
+  - 30
+  - 20
+  - 31
+  - 32
+  - 21
+  - 33
+  - 34
+  - 22
+  - 35
+  - 36
+  - 23
+  - 37
+  - 38
+  - 24
+  - 39
+  - 40
+  - 25
+  - 41
+  - 42
+  - 26
+  - 0
+  - 1
+  - 27
+  - 2
+  - 3
+  - 28
+  - 4
+  - 5
+  - 29
+  - 6
+  - 7
+  - 43
+  - 8
+  - 9
+  - 44
+  - 10
+  - 11
+  - 45
+  - 12
+  - 30
+  - 46
+  - 31
+  - 32
+  - 47
+  - 33
+  - 34
+  - 48
+  - 35
+  - 36
+  - 49
+  - 37
+  - 38
+  - 50
+  - 39
+  - 40
+  - 51
+  - 41
+  - 42
+  - 52
+  - 0
+  - 1
+  - 53
+  - 2
+  - 3
+  - 54
+  - 4
+  - 5
+  - 55
+  - 6
+  - 7
+  - 56
+  - 8
+  - 9
+  - 57
+  - 10
+  - 11
+  - 58
+  - 12
+  - 30
+  - 59
+  - 31
+  - 32
+  - 13
+  - 33
+  - 34
+  - 14
+  - 35
+  - 36
+  - 15
+  - 37
+  - 38
+  - 16
+  - 39
+  - 40
+  - 17
+  - 41
+  - 42
+  - 18
+  - 0
+  - 1
+  - 19
+  - 2
+  - 3
+  - 20
+  - 4
+  - 5
+  - 21
+  - 6
+  - 7
+  - 22
+  - 8
+  - 9
+  - 23
+  - 10
+  - 11
+  - 24
+  - 12
+  - 30
+  - 25
+  - 31
+  - 32
+  - 26
+  - 33
+  - 34
+  - 27
+  - 35
+  - 36
+  - 28
+  - 37
+  - 38
+  - 29
+  - 39
+  - 40
+  - 43
+  - 41
+  - 42
+  - 44
+  - 0
+  - 1
+  - 45
+  - 2
+  - 3
+  - 46
+  - 4
+  - 5
+  - 47
+  - 6
+  - 7
+  - 48
+  - 8
+  - 9
+  - 49
+  - 10
+  - 11
+  - 50
+  - 12
+  - 30
+  - 51
+  - 31
+  - 32
+  - 52
+  - 33
+  - 34
+  - 53
+  - 35
+  - 36
+  - 54
+  - 37
+  - 38
+  - 55
+  - 39
+  - 40
+  - 56
+  - 41
+  - 42
+  - 57
+  - 0
+  - 1
+  - 58
+  - 2
+  - 3
+  - 59
+  - 4
+  - 5
+  - 13
+  - 6
+  - 7
+  - 14
+  - 8
+  - 9
+  - 15
+  - 10
+  - 11
+  - 16
+  - 12
+  - 30
+  - 17
+  - 31
+  - 32
+  - 18
+  - 33
+  - 34
+  - 19
+  - 35
+  - 36
+  - 20
+  - 37
+  - 38
+  - 21
+  - 39
+  - 40
+  - 22
+  - 41
+  - 42
+  - 23
+  - 0
+  - 1
+  - 24
+  - 2
+  - 3
+  - 25
+  - 4
+  - 5
+  - 26
+  - 6
+  - 7
+  - 27
+  - 8
+  - 9
+  - 28
+  - 10
+  - 11
+  - 29
+  - 12
+  - 30
+  - 43
+  - 31
+  - 32
+  - 44
+  - 33
+  - 34
+  - 45
+  - 35
+  - 36
+  - 46
+  - 37
+  - 38
+  - 47
+  - 39
+  - 40
+  - 48
+  - 41
+  - 42
+  - 49
+  - 0
+  - 1
+  - 50
+  - 2
+  - 3
+  - 51
+  - 4
+  - 5
+  - 52
+  - 6
+  - 7
+  - 53
+  - 8
+  - 9
+  - 54
+  - 10
+  - 11
+  - 55
+  - 12
+  - 30
+  - 56
+  - 31
+  - 32
+  - 57
+  - 33
+  - 34
+  - 58
+  - 35
+  - 36
+  - 59
+  - 37
+  - 38
+  - 13
+  - 39
+  - 40
+  - 14
+  - 41
+  - 42
+  - 15
+  - 0
+  - 1
+  - 16
+  - 2
+  - 3
+  - 17
+  - 4
+  - 5
+  - 18
+  - 6
+  - 7
+  - 19
+  - 8
+  - 9
+  - 20
+  - 10
+  - 11
+  - 21
+  - 12
+  - 30
+  - 22
+  - 31
+  - 32
+  - 23
+  - 33
+  - 34
+  - 24
+  - 35
+  - 36
+  - 25
+  - 37
+  - 38
+  - 26
+  - 39
+  - 40
+  - 27
+  - 41
+  - 42
+  - 28
+  - 0
+  - 1
+  - 29
+  - 2
+  - 3
+  - 43
+  - 4
+  - 5
+  - 44
+  - 6
+  - 7
+  - 45
+  - 8
+  - 9
+  - 46
+  - 10
+  - 11
+  - 47
+  - 12
+  - 30
+  - 48
+  - 31
+  - 32
+  - 49
+  - 33
+  - 34
+  - 50
+  - 35
+  - 36
+  - 51
+  - 37
+  - 38
+  - 52
+  - 39
+  - 40
+  - 53
+  - 41
+  - 42
+  - 54
+  - 0
+  - 1
+  - 55
+  - 2
+  - 3
+  - 56
+  - 4
+  - 5
+  - 57
+  - 6
+  - 7
+  - 58
+  - 8
+  - 9
+  - 59
+  - 10
+  - 11
+  - 13
+  - 12
+  - 30
+  - 14
+  - 31
+  - 32
+  - 15
+  - 33
+  - 34
+  - 16
+  - 35
+  - 36
+  - 17
+  - 37
+  - 38
+  - 18
+  - 39
+  - 40
+  - 19
+  - 41
+  - 42
+  - 20
+  - 0
+  - 1
+  - 21
+  - 2
+  - 3
+  - 22
+  - 4
+  - 5
+  - 23
+  - 6
+  - 7
+  - 24
+  - 8
+  - 9
+  - 25
+  - 10
+  - 11
+  - 26
+  - 12
+  - 30
+  - 27
+  - 31
+  - 32
+  - 28
+  - 33
+  - 34
+  - 29
+  - 35
+  - 36
+  - 43
+  - 37
+  - 38
+  - 44
+  - 39
+  - 40
+  - 45
+  - 41
+  - 42
+  - 46
+  - 0
+  - 1
+  - 47
+  - 2
+  - 3
+  - 48
+  - 4
+  - 5
+  - 49
+  - 6
+  - 7
+  - 50
+  - 8
+  - 9
+  - 51
+  - 10
+  - 11
+  - 52
+  - 12
+  - 30
+  - 53
+  - 31
+  - 32
+  - 54
+  - 33
+  - 34
+  - 55
+  - 35
+  - 36
+  - 56
+  - 37
+  - 38
+  - 57
+  - 39
+  - 40
+  - 58
+  - 41
+  - 42
+  - 59
+  - 0
+  - 1
+  - 13
+  - 2
+  - 3
+  - 14
+  - 4
+  - 5
+  - 15
+  - 6
+  - 7
+  - 16
+  - 8
+  - 9
+  - 17
+  - 10
+  - 11
+  - 18
+  - 12
+  - 30
+  - 19
+  - 31
+  - 32
+  - 20
+  - 33
+  - 34
+  - 21
+  - 35
+  - 36
+  - 22
+  - 37
+  - 38
+  - 23
+  - 39
+  - 40
+  - 24
+  - 41
+  - 42
+  - 25
+  - 0
+  - 1
+  - 26
+  - 2
+  - 3
+  - 27
+  - 4
+  - 5
+  - 28
+  - 6
+  - 7
+  - 29
+  - 8
+  - 9
+  - 43
+  - 10
+  - 11
+  - 44
+  - 12
+  - 30
+  - 45
+  - 31
+  - 32
+  - 46
+  - 33
+  - 34
+  - 47
+  - 35
+  - 36
+  - 48
+  - 37
+  - 38
+  - 49
+  - 39
+  - 40
+  - 50
+  - 41
+  - 42
+  - 51
+  - 0
+  - 1
+  - 52
+  - 2
+  - 3
+  - 53
+  - 4
+  - 5
+  - 54
+  - 6
+  - 7
+  - 55
+  - 8
+  - 9
+  - 56
+  - 10
+  - 11
+  - 57
+  - 12
+  - 30
+  - 58
+  - 31
+  - 32
+  - 59
+  - 33
+  - 34
+  - 13
+  - 35
+  - 36
+  - 14
+  - 37
+  - 38
+  - 15
+  - 39
+  - 40
+  - 16
+  - 41
+  - 42
+  - 17
+  - 0
+model:
+  actor:
+    cloud_hidden: 256
+    cloud_embedding: 128
+    proprio_embedding: 150
+    width: 256
+    blocks: 2
+    expansion: 4
+    weight_init: xavier_uniform
+    output_gain: 0.01
+    init_std: 0.5
+    min_std: 0.1
+    max_std: 1.0
+    mean_limit: 2.0
+  critic:
+    cloud_hidden: 256
+    cloud_embedding: 128
+    proprio_embedding: 150
+    width: 256
+    blocks: 2
+    expansion: 4
+    weight_init: xavier_uniform
+    output_gain: 1.0
+curriculum:
+  bank: ${ASSETS}/mvp_dish/policy_improve/alphanist/an_j_v2/reset_bank_anj_v2.pt
+  families:
+  - placement
+  - transport_horizontal
+  - transport_vertical
+  - near_grasp
+  - reach
+  - ordinary
+  history: 100
+  floor: 0.0001
+  success_offset: 0.05
+  uniform: false
+  uniform_mix: 0.2
+  entries_per_pair_arm: 4
+  allow_missing_groups: true
+  procedural_families:
+  - ordinary
+  success_estimator: hierarchical
+  pair_refine_min_episodes: 32
+  generation_envs_per_pair: 2
+  max_generation_attempts: 15
+  grasp_candidates: 6
+  grasp_modes:
+    plate:
+    - radial
+    - radial
+    - side_up
+    bowl:
+    - radial
+    - side_up
+    cup:
+    - side_up
+  reach_seconds: 2.0
+  approach_seconds: 1.0
+  refine_seconds: 0.4
+  close_seconds: 0.9
+  reach_position_tolerance: 0.04
+  grasp_position_tolerance: 0.025
+  held_validation_seconds: 0.4
+  held_validation_permutations: 2
+  validate_release: true
+  max_held_drift: 0.018
+  pre_lift_table_tolerance: 0.015
+  probe_lift_height: 0.2
+  settle_after_lift: 0.6
+  carry_clearance: 0.03
+  ik_joint_target_offset: 0.06
+  align_seconds: 2.0
+training:
+  total_updates: 100000
+  init_checkpoint: null
+  rollout_steps: 32
+  log_every_updates: 20
+  max_learning_rate: 0.0001
+  learning_rate_schedule:
+    kind: cosine
+    min_learning_rate: 1.0e-05
+    decay_updates: 25000
+    restart_on_curriculum_progress: true
+    restart_success_rate: 0.05
+    restart_min_episodes: 8
+    restart_min_successes: 2
+    restart_confirmations: 2
+logging:
+  console: compact
+  progress_bar: true
+algorithm:
+  optimizer: adam
+  num_learning_epochs: 5
+  num_mini_batches: 4
+  learning_rate: 0.0001
+  schedule: fixed
+  desired_kl: 0.01
+  gamma: 0.999
+  lam: 0.99
+  clip_param: 0.2
+  value_loss_coef: 1.0
+  entropy_coef: 0.0
+  max_grad_norm: 1.0
+  use_clipped_value_loss: true
+  normalize_advantage_per_mini_batch: false
+checkpoint:
+  root: ${CKPT}
+  every_updates: 5000
+wandb:
+  mode: online
+  project: mvp_dish_rl
+  entity: stanford-qianzhong
+  name: null
+  group: alphanist_j
+  tags:
+  - alphanist_j_v2
+  - ppo
+  - sgs
+  - pointcloud
+  - env4096
+  - old_013704_setting
+  - periodic_eval
+evaluation:
+  output_root: ${OUTPUT}/mvp_dish/policy_improve/alphanist/an_j_train_v2/rl_eval
+  algorithm_name: alphanist_j
+  every_updates: 5000
+  periodic:
+    distributions:
+    - balanced_bank
+    - ordinary
+    num_envs: 48
+    trajectories: 48
+    action_mode: stochastic
+    retry_seconds: 60
+  at_end: true
+  distributions:
+  - balanced_bank
+  - ordinary
+  num_envs: 48
+  trajectories: 96
+  action_mode: deterministic
+  seed: 100000
+  record_video: false
+  fps: 25

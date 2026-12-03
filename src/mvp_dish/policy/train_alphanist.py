@@ -24,6 +24,8 @@ def build_parser():
     parser.add_argument('--resume',type=Path)
     parser.add_argument('--checkpoint',type=Path)
     parser.add_argument('--run-dir',type=Path)
+    parser.add_argument('--set',action='append',default=[],metavar='KEY=JSON',
+                        help='nested config override, e.g. --set evaluation.record_video=true (repeatable)')
     parser.add_argument('--receipt',type=Path,help=argparse.SUPPRESS)
     parser.add_argument('--worker',action='store_true',help=argparse.SUPPRESS)
     return parser
@@ -68,6 +70,13 @@ def main():
     parser = build_parser()
     args = parser.parse_args()
     config = load_config(args.config)
+    for item in args.set:  # --set a.b.c=<json>, as train_anj.py
+        key,value = item.split('=',1)
+        *parents,last = key.split('.')
+        node = config
+        for part in parents:
+            node = node.setdefault(part,{})
+        node[last] = json.loads(value)
     if args.resume:
         import torch
         saved = torch.load(args.resume,map_location='cpu',weights_only=False)

@@ -8,9 +8,12 @@ the same layout below its own roots; an unset variable keeps today's NFS locatio
     YAMLAB_CKPT    checkpoints: rl_ckpt/ (NFS /nfs_us/david_chen/rl_ckpt) and pi05_ckpt/ (NFS /nfs_us_2/david_chen/pi05_ckpt)
     YAMLAB_DATA    datasets (NFS /nfs_us_2/david_chen/dataset); yam_station_eval/ and real2sim2real_data/ below it
 
+The first AlphaNIST runs read a reset bank and a geometry cache from NFS real2sim2real_data/; those two inputs ship in
+the asset bundle and resolve to $YAMLAB_ASSETS/mvp_dish/real2sim2real_data/{alphanist_reset_bank,alphanist_geometry_cache}.
 Stale prefixes (/nfs_us/david_chen/yamlab_*, /nfs_us/david_chen/dataset, /nfs_us/david_chen/pi05_ckpt) map to the
-same roots. Stored paths may also be relative to the asset root (mvp_dish/...) or start with a ${ROOT} token
-(${ASSETS}, ${OUTPUT}, ${DATA}, ${CKPT} = ${RL_CKPT}, ${PI05_CKPT}, ${STATION_EVAL}, ${R2S2R_DATA}).
+same roots, and /home/david_chen/yamlab (old configs) to the repo holding this file. Stored paths may also be relative
+to the asset root (mvp_dish/...) or start with a ${ROOT} token (${ASSETS}, ${OUTPUT}, ${DATA}, ${CKPT} = ${RL_CKPT},
+${PI05_CKPT}, ${STATION_EVAL}, ${R2S2R_DATA}, ${R2S2R_BANKS}, ${R2S2R_GEOMETRY}, ${REPO}).
 Standard library only: Isaac, openpi and plain-CPU processes all import it.
 """
 from __future__ import annotations
@@ -27,6 +30,11 @@ ROOTS = {
     "PI05_CKPT": ("YAMLAB_CKPT", "pi05_ckpt", "/nfs_us_2/david_chen/pi05_ckpt"),
     "STATION_EVAL": ("YAMLAB_DATA", "yam_station_eval", "/nfs_us_2/david_chen/yam_station_eval"),
     "R2S2R_DATA": ("YAMLAB_DATA", "real2sim2real_data", "/nfs_us/david_chen/real2sim2real_data"),
+    "R2S2R_BANKS": ("YAMLAB_ASSETS", "mvp_dish/real2sim2real_data/alphanist_reset_bank",
+                    "/nfs_us/david_chen/real2sim2real_data/alphanist_reset_bank"),
+    "R2S2R_GEOMETRY": ("YAMLAB_ASSETS", "mvp_dish/real2sim2real_data/alphanist_geometry_cache",
+                       "/nfs_us/david_chen/real2sim2real_data/alphanist_geometry_cache"),
+    "REPO": ("", "", str(Path(__file__).resolve().parents[2])),  # this checkout; no variable
 }
 ALIASES = {"CKPT": "RL_CKPT"}  # AlphaNIST-J configs: ${CKPT} is the rl_ckpt root
 # Known NFS prefixes, live and stale, and the root each one maps to.
@@ -41,14 +49,17 @@ PREFIXES = (
     ("/nfs_us_2/david_chen/pi05_ckpt", "PI05_CKPT"),
     ("/nfs_us/david_chen/pi05_ckpt", "PI05_CKPT"),  # moved to /nfs_us_2
     ("/nfs_us_2/david_chen/yam_station_eval", "STATION_EVAL"),
+    ("/nfs_us/david_chen/real2sim2real_data/alphanist_reset_bank", "R2S2R_BANKS"),  # before the general entry
+    ("/nfs_us/david_chen/real2sim2real_data/alphanist_geometry_cache", "R2S2R_GEOMETRY"),
     ("/nfs_us/david_chen/real2sim2real_data", "R2S2R_DATA"),
+    ("/home/david_chen/yamlab", "REPO"),  # old configs point at the shared checkout
 )
 
 
 def root(name: str) -> Path:
     """This host's directory for a root name (ASSETS, OUTPUT, DATA, RL_CKPT/CKPT, PI05_CKPT, ...)."""
     variable, folder, default = ROOTS[ALIASES.get(name, name)]
-    value = os.environ.get(variable)
+    value = os.environ.get(variable) if variable else None
     return Path(value) / folder if value else Path(default)
 
 
@@ -99,3 +110,15 @@ def resolve(path) -> Path:
 
 def resolve_str(path) -> str:
     return str(resolve(path))
+
+
+def remap(value):
+    """resolve() for every stored path in a config/JSON value (dicts, lists, tuples recursively): strings that start
+    with a known NFS prefix or a ${ROOT} token. Other strings, root-relative ones included, are returned unchanged."""
+    if isinstance(value, dict):
+        return {k: remap(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return type(value)(remap(v) for v in value)
+    if isinstance(value, str) and (value.startswith("${") or split_nfs(value) is not None):
+        return resolve_str(value)
+    return value

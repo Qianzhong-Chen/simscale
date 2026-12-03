@@ -1,0 +1,1863 @@
+# Portable copy of config.yaml from rl_ckpt/delivery_single_dish/alphanist_all_plates_bins_reach/20261022/013704
+# (AlphaNIST, old env, train_alphanist.py; checkpoint_000060000.pt). Paths are ${ROOT} tokens (src/mvp_dish/paths.py).
+# Evaluation builds the env from the checkpoint's own config; this file supplies the evaluation settings.
+task: delivery_single_dish
+model_name: alphanist_all_plates_bins_reach
+env:
+  device: cuda:0
+  num_envs: 4096
+  physx:
+    gpu_max_rigid_patch_count: 2097152
+  seed: 42
+  arm: nearest
+  robot_usd: ${ASSETS}/mvp_dish/vla/yam_xdof_crankshaft_serrated.usd
+  assets_assignment: ${REPO}/src/mvp_dish/policy/alphanist/config/assets_assignment/alphanist_all_plates_bins_reach.json
+  geometry_cache: ${R2S2R_GEOMETRY}
+  randomization:
+    plate_xy:
+    - - 0.44
+      - -0.41
+    - - 0.54
+      - 0.41
+    bin_xy:
+    - - 0.54
+      - -0.12
+    - - 0.65
+      - 0.12
+    clearance: 0.025
+    max_arm_reach_xy: 0.48
+    max_attempts: 256
+    spawn_clearance: 0.003
+  table_z: 0.7517
+  env_spacing: 2.5
+  physics_dt: 0.005
+  decimation: 8
+  episode_seconds: 30
+  joint_delta: 0.06
+  gripper_delta: 0.008
+  arm_velocity_limit: 2.0
+  gripper_velocity_limit: 0.2
+  pad_static_friction: 1.6
+  pad_dynamic_friction: 1.3
+  settle_steps: 40
+  control_cost: 1.0e-05
+  points:
+    dish: 256
+    bin: 256
+    robot_per_link: 32
+  outcome:
+    containment_geometry: mesh
+    geometry_batch_size: 1024
+    dwell_seconds: 2.0
+    speed_limit: 0.1
+    displacement_limit: 0.012
+    gripper_clearance: 0.1
+    support_force: 0.05
+    containment_margin: 0.01
+    orientation_cosine: -0.5
+  _assets:
+    name: alphanist_all_plates_bins_reach
+    mode: fixed_pairs
+    assignment_path: ${REPO}/src/mvp_dish/policy/alphanist/config/assets_assignment/alphanist_all_plates_bins_reach.json
+    sha256: 998d314856ed75697a2ecb03feae583d9a3872b93d3ea07ca8777dd74361a700
+    catalog: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/catalog.json
+    plates:
+    - id: black_marble_pink_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/black_marble_pink_plate.usd
+      bounds_m:
+      - - -0.095
+        - -0.095
+        - 0
+      - - 0.095
+        - 0.095
+        - 0.031
+      kind: object
+      class: dishes
+    - id: black_marble_teal_leaf_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/black_marble_teal_leaf_plate.usd
+      bounds_m:
+      - - -0.085
+        - -0.085
+        - 0
+      - - 0.085
+        - 0.085
+        - 0.031
+      kind: object
+      class: dishes
+    - id: black_marble_yellow_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/black_marble_yellow_plate.usd
+      bounds_m:
+      - - -0.07
+        - -0.07
+        - 0
+      - - 0.07
+        - 0.07
+        - 0.027
+      kind: object
+      class: dishes
+    - id: blue_ornate_saucer
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/blue_ornate_saucer.usd
+      bounds_m:
+      - - -0.0725
+        - -0.0725
+        - 0
+      - - 0.0725
+        - 0.0725
+        - 0.027
+      kind: object
+      class: dishes
+    - id: blue_square_floral_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/blue_square_floral_plate.usd
+      bounds_m:
+      - - -0.09728499999999998
+        - -0.08880498869422038
+        - 0.0
+      - - 0.09728499999999998
+        - 0.08880498869422038
+        - 0.03414799804831037
+      kind: object
+      class: dishes
+    - id: blue_table_floral_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/blue_table_floral_plate.usd
+      bounds_m:
+      - - -0.08
+        - -0.08
+        - 0
+      - - 0.08
+        - 0.08
+        - 0.028
+      kind: object
+      class: dishes
+    - id: cream_blue_round_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/cream_blue_round_plate.usd
+      bounds_m:
+      - - -0.095
+        - -0.095
+        - 0
+      - - 0.095
+        - 0.095
+        - 0.029
+      kind: object
+      class: dishes
+    - id: cream_deep_dish
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/cream_deep_dish.usd
+      bounds_m:
+      - - -0.095
+        - -0.095
+        - 0
+      - - 0.095
+        - 0.095
+        - 0.047
+      kind: object
+      class: dishes
+    - id: fruit_graphic_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/fruit_graphic_plate.usd
+      bounds_m:
+      - - -0.095
+        - -0.095
+        - 0
+      - - 0.095
+        - 0.095
+        - 0.03
+      kind: object
+      class: dishes
+    - id: gray_orange_woven_square
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/gray_orange_woven_square.usd
+      bounds_m:
+      - - -0.09468
+        - -0.09468
+        - 0
+      - - 0.09468
+        - 0.09468
+        - 0.035
+      kind: object
+      class: dishes
+    - id: gray_teal_scallop_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/gray_teal_scallop_plate.usd
+      bounds_m:
+      - - -0.0913073086467752
+        - -0.09548
+        - 0.0
+      - - 0.0913073086467752
+        - 0.09548
+        - 0.03148339033901745
+      kind: object
+      class: dishes
+    - id: gray_yellow_woven_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/gray_yellow_woven_plate.usd
+      bounds_m:
+      - - -0.07929
+        - -0.07929
+        - 0
+      - - 0.07929
+        - 0.07929
+        - 0.028
+      kind: object
+      class: dishes
+    - id: jasper_blue_dotted_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/jasper_blue_dotted_plate.usd
+      bounds_m:
+      - - -0.07871
+        - -0.07871
+        - 0
+      - - 0.07871
+        - 0.07871
+        - 0.015
+      kind: object
+      class: dishes
+    - id: jasper_blue_lettered_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/jasper_blue_lettered_plate.usd
+      bounds_m:
+      - - -0.078
+        - -0.078
+        - 0
+      - - 0.078
+        - 0.078
+        - 0.015
+      kind: object
+      class: dishes
+    - id: jasper_fruit_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/jasper_fruit_plate.usd
+      bounds_m:
+      - - -0.07106
+        - -0.07106
+        - 0
+      - - 0.07106
+        - 0.07106
+        - 0.028
+      kind: object
+      class: dishes
+    - id: jasper_white_floral_dish
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/jasper_white_floral_dish.usd
+      bounds_m:
+      - - -0.0759
+        - -0.0759
+        - 0
+      - - 0.0759
+        - 0.0759
+        - 0.035
+      kind: object
+      class: dishes
+    - id: leaf_blue_floral_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/leaf_blue_floral_plate.usd
+      bounds_m:
+      - - -0.07771803828233961
+        - -0.079805
+        - 0.0
+      - - 0.07771803828233961
+        - 0.079805
+        - 0.02735410902712096
+      kind: object
+      class: dishes
+    - id: leaf_blue_split_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/leaf_blue_split_plate.usd
+      bounds_m:
+      - - -0.08710683026002654
+        - -0.08861
+        - 0.0
+      - - 0.08710683026002654
+        - 0.08861
+        - 0.02355097178414088
+      kind: object
+      class: dishes
+    - id: leaf_brown_rim_dish
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/leaf_brown_rim_dish.usd
+      bounds_m:
+      - - -0.0939904203665455
+        - -0.09403999999999998
+        - 0.0
+      - - 0.0939904203665455
+        - 0.09403999999999998
+        - 0.03267280448289138
+      kind: object
+      class: dishes
+    - id: leaf_fruit_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/leaf_fruit_plate.usd
+      bounds_m:
+      - - -0.08825472089086286
+        - -0.09003
+        - 0.0
+      - - 0.08825472089086286
+        - 0.09003
+        - 0.030654443784180974
+      kind: object
+      class: dishes
+    - id: marble_blue_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/marble_blue_plate.usd
+      bounds_m:
+      - - -0.07287626314820844
+        - -0.0729
+        - 0.0
+      - - 0.07287626314820844
+        - 0.0729
+        - 0.0236638902642552
+      kind: object
+      class: dishes
+    - id: marble_gold_saucer
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/marble_gold_saucer.usd
+      bounds_m:
+      - - -0.06
+        - -0.06
+        - 0
+      - - 0.06
+        - 0.06
+        - 0.023
+      kind: object
+      class: dishes
+    - id: marble_white_deep_dish
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/marble_white_deep_dish.usd
+      bounds_m:
+      - - -0.088435
+        - -0.0881726896783378
+        - 0.0
+      - - 0.088435
+        - 0.0881726896783378
+        - 0.04266889719227543
+      kind: object
+      class: dishes
+    - id: marble_white_rim_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/marble_white_rim_plate.usd
+      bounds_m:
+      - - -0.09
+        - -0.09
+        - 0
+      - - 0.09
+        - 0.09
+        - 0.029
+      kind: object
+      class: dishes
+    - id: marble_yellow_sunflower_dish
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/marble_yellow_sunflower_dish.usd
+      bounds_m:
+      - - -0.05727
+        - -0.05722302756643301
+        - 0.0
+      - - 0.05727
+        - 0.05722302756643301
+        - 0.05164419166182811
+      kind: object
+      class: dishes
+    - id: olive_pale_rim_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/olive_pale_rim_plate.usd
+      bounds_m:
+      - - -0.082065
+        - -0.08201230294037251
+        - 0.0
+      - - 0.082065
+        - 0.08201230294037251
+        - 0.02347992559507667
+      kind: object
+      class: dishes
+    - id: olive_small_floral_dish
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/olive_small_floral_dish.usd
+      bounds_m:
+      - - -0.05933
+        - -0.05933
+        - 0
+      - - 0.05933
+        - 0.05933
+        - 0.035
+      kind: object
+      class: dishes
+    - id: olive_watermelon_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/olive_watermelon_plate.usd
+      bounds_m:
+      - - -0.08898
+        - -0.08898
+        - 0
+      - - 0.08898
+        - 0.08898
+        - 0.015
+      kind: object
+      class: dishes
+    - id: orange_square_dish
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/orange_square_dish.usd
+      bounds_m:
+      - - -0.08960000000000001
+        - -0.08960000000000001
+        - 0
+      - - 0.08960000000000001
+        - 0.08960000000000001
+        - 0.026
+      kind: object
+      class: dishes
+    - id: red_cream_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/red_cream_plate.usd
+      bounds_m:
+      - - -0.07053
+        - -0.07053
+        - 0
+      - - 0.07053
+        - 0.07053
+        - 0.028
+      kind: object
+      class: dishes
+    - id: red_lettered_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/red_lettered_plate.usd
+      bounds_m:
+      - - -0.09
+        - -0.09
+        - 0
+      - - 0.09
+        - 0.09
+        - 0.028
+      kind: object
+      class: dishes
+    - id: sky_blue_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/sky_blue_plate.usd
+      bounds_m:
+      - - -0.085
+        - -0.085
+        - 0
+      - - 0.085
+        - 0.085
+        - 0.025
+      kind: object
+      class: dishes
+    - id: speckle_orange_floral_dish
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/speckle_orange_floral_dish.usd
+      bounds_m:
+      - - -0.04945
+        - -0.04945
+        - 0
+      - - 0.04945
+        - 0.04945
+        - 0.035
+      kind: object
+      class: dishes
+    - id: speckled_black_radial_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/speckled_black_radial_plate.usd
+      bounds_m:
+      - - -0.08745296830686383
+        - -0.088775
+        - 0.0
+      - - 0.08745296830686383
+        - 0.088775
+        - 0.030044209566282336
+      kind: object
+      class: dishes
+    - id: speckled_blue_split_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/speckled_blue_split_plate.usd
+      bounds_m:
+      - - -0.0729390215216603
+        - -0.07350999999999999
+        - 0.0
+      - - 0.0729390215216603
+        - 0.07350999999999999
+        - 0.01989724818130758
+      kind: object
+      class: dishes
+    - id: speckled_cream_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/speckled_cream_plate.usd
+      bounds_m:
+      - - -0.07
+        - -0.07
+        - 0
+      - - 0.07
+        - 0.07
+        - 0.027
+      kind: object
+      class: dishes
+    - id: speckled_teal_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/speckled_teal_plate.usd
+      bounds_m:
+      - - -0.07372142260795274
+        - -0.07457
+        - 0.0
+      - - 0.07372142260795274
+        - 0.07457
+        - 0.020570875930137213
+      kind: object
+      class: dishes
+    - id: speckled_yellow_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/speckled_yellow_plate.usd
+      bounds_m:
+      - - -0.07447944301430068
+        - -0.07457
+        - 0.0
+      - - 0.07447944301430068
+        - 0.07457
+        - 0.021048969240740456
+      kind: object
+      class: dishes
+    - id: stone_blue_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/stone_blue_plate.usd
+      bounds_m:
+      - - -0.09
+        - -0.09
+        - 0
+      - - 0.09
+        - 0.09
+        - 0.032
+      kind: object
+      class: dishes
+    - id: stone_gray_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/stone_gray_plate.usd
+      bounds_m:
+      - - -0.09677
+        - -0.09677
+        - 0
+      - - 0.09677
+        - 0.09677
+        - 0.028
+      kind: object
+      class: dishes
+    - id: stone_white_square_dish
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/stone_white_square_dish.usd
+      bounds_m:
+      - - -0.06720000000000001
+        - -0.06720000000000001
+        - 0
+      - - 0.06720000000000001
+        - 0.06720000000000001
+        - 0.025
+      kind: object
+      class: dishes
+    - id: turquoise_dot_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/turquoise_dot_plate.usd
+      bounds_m:
+      - - -0.085
+        - -0.085
+        - 0
+      - - 0.085
+        - 0.085
+        - 0.03
+      kind: object
+      class: dishes
+    - id: white_beige_woven_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/white_beige_woven_plate.usd
+      bounds_m:
+      - - -0.08619
+        - -0.08619
+        - 0
+      - - 0.08619
+        - 0.08619
+        - 0.015
+      kind: object
+      class: dishes
+    - id: white_marble_yellow_saucer
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/white_marble_yellow_saucer.usd
+      bounds_m:
+      - - -0.06365751785402238
+        - -0.063695
+        - 0.0
+      - - 0.06365751785402238
+        - 0.063695
+        - 0.02232578627644949
+      kind: object
+      class: dishes
+    - id: white_red_blue_landscape_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/white_red_blue_landscape_plate.usd
+      bounds_m:
+      - - -0.09596
+        - -0.09596
+        - 0
+      - - 0.09596
+        - 0.09596
+        - 0.015
+      kind: object
+      class: dishes
+    - id: white_small_flower_dish
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/white_small_flower_dish.usd
+      bounds_m:
+      - - -0.04329543605843036
+        - -0.04484
+        - 0.0
+      - - 0.04329543605843036
+        - 0.04484
+        - 0.023231580813275244
+      kind: object
+      class: dishes
+    - id: white_square_platter
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/white_square_platter.usd
+      bounds_m:
+      - - -0.11200000000000002
+        - -0.11200000000000002
+        - 0
+      - - 0.11200000000000002
+        - 0.11200000000000002
+        - 0.025
+      kind: object
+      class: dishes
+    - id: wood_brown_rim_dish
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/wood_brown_rim_dish.usd
+      bounds_m:
+      - - -0.07586232848168731
+        - -0.07923
+        - 0.0
+      - - 0.07586232848168731
+        - 0.07923
+        - 0.03643150021909673
+      kind: object
+      class: dishes
+    - id: wood_fruit_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/wood_fruit_plate.usd
+      bounds_m:
+      - - -0.0855661856505748
+        - -0.085585
+        - 0.0
+      - - 0.0855661856505748
+        - 0.085585
+        - 0.02911687400918857
+      kind: object
+      class: dishes
+    - id: wood_lime_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/wood_lime_plate.usd
+      bounds_m:
+      - - -0.075
+        - -0.075
+        - 0
+      - - 0.075
+        - 0.075
+        - 0.026
+      kind: object
+      class: dishes
+    - id: wood_pale_split_plate
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/dishes/wood_pale_split_plate.usd
+      bounds_m:
+      - - -0.090735
+        - -0.09070865410654869
+        - 0.0
+      - - 0.090735
+        - 0.09070865410654869
+        - 0.0427587302798316
+      kind: object
+      class: dishes
+    bins:
+    - id: bin_01_0197f4c2
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bins/bin_01_0197f4c2.usd
+      bounds_m:
+      - - -0.165
+        - -0.1167779736948512
+        - 0.0
+      - - 0.165
+        - 0.1167779736948512
+        - 0.0840174927137276
+      kind: bin
+      class: bins
+    - id: bin_02_0197f53a
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bins/bin_02_0197f53a.usd
+      bounds_m:
+      - - -0.185
+        - -0.14763993782549464
+        - 0.0
+      - - 0.185
+        - 0.14763993782549464
+        - 0.15275881486053242
+      kind: bin
+      class: bins
+    - id: bin_02_0197f8c5
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bins/bin_02_0197f8c5.usd
+      bounds_m:
+      - - -0.185
+        - -0.1456288916587084
+        - 0.0
+      - - 0.185
+        - 0.1456288916587084
+        - 0.13486235322073717
+      kind: bin
+      class: bins
+    - id: bin_03_0197f5a7
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bins/bin_03_0197f5a7.usd
+      bounds_m:
+      - - -0.16999999999999998
+        - -0.1243356538290118
+        - 0.0
+      - - 0.16999999999999998
+        - 0.1243356538290118
+        - 0.07862906702696063
+      kind: bin
+      class: bins
+    - id: bin_03_01980fd8
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bins/bin_03_01980fd8.usd
+      bounds_m:
+      - - -0.19
+        - -0.15413983999153458
+        - 0.0
+      - - 0.19
+        - 0.15413983999153458
+        - 0.1329362084289024
+      kind: bin
+      class: bins
+    - id: bin_04_0197f615
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bins/bin_04_0197f615.usd
+      bounds_m:
+      - - -0.185
+        - -0.1418942427278419
+        - 0.0
+      - - 0.185
+        - 0.1418942427278419
+        - 0.13412795261581342
+      kind: bin
+      class: bins
+    - id: bin_04_01981217
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bins/bin_04_01981217.usd
+      bounds_m:
+      - - -0.17
+        - -0.13086641732917104
+        - 0.0
+      - - 0.17
+        - 0.13086641732917104
+        - 0.11155919991196481
+      kind: bin
+      class: bins
+    - id: bin_05_0197f75e
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bins/bin_05_0197f75e.usd
+      bounds_m:
+      - - -0.185
+        - -0.1487324699470855
+        - 0.0
+      - - 0.185
+        - 0.1487324699470855
+        - 0.13299648305235495
+      kind: bin
+      class: bins
+    - id: bin_05_0199d4ee
+      usd: ${ASSETS}/mvp_dish/real2sim/objects/real2sim/bins/bin_05_0199d4ee.usd
+      bounds_m:
+      - - -0.19
+        - -0.16227242985053636
+        - 0.0
+      - - 0.19
+        - 0.16227242985053636
+        - 0.13701036064977032
+      kind: bin
+      class: bins
+    pairs:
+    - - 0
+      - 5
+    - - 1
+      - 3
+    - - 2
+      - 4
+    - - 3
+      - 5
+    - - 4
+      - 7
+    - - 5
+      - 6
+    - - 6
+      - 7
+    - - 7
+      - 8
+    - - 8
+      - 7
+    - - 9
+      - 1
+    - - 10
+      - 6
+    - - 11
+      - 0
+    - - 12
+      - 6
+    - - 13
+      - 0
+    - - 14
+      - 7
+    - - 15
+      - 2
+    - - 16
+      - 5
+    - - 17
+      - 2
+    - - 18
+      - 4
+    - - 19
+      - 0
+    - - 20
+      - 1
+    - - 21
+      - 7
+    - - 22
+      - 7
+    - - 23
+      - 3
+    - - 24
+      - 1
+    - - 25
+      - 5
+    - - 26
+      - 3
+    - - 27
+      - 1
+    - - 28
+      - 2
+    - - 29
+      - 4
+    - - 30
+      - 0
+    - - 31
+      - 0
+    - - 32
+      - 2
+    - - 33
+      - 3
+    - - 34
+      - 2
+    - - 35
+      - 6
+    - - 36
+      - 4
+    - - 37
+      - 1
+    - - 38
+      - 3
+    - - 39
+      - 2
+    - - 40
+      - 4
+    - - 41
+      - 3
+    - - 42
+      - 5
+    - - 43
+      - 0
+    - - 44
+      - 4
+    - - 45
+      - 8
+    - - 46
+      - 6
+    - - 47
+      - 5
+    - - 48
+      - 1
+    - - 49
+      - 8
+    - - 50
+      - 6
+    - - 0
+      - 4
+    - - 1
+      - 0
+    - - 2
+      - 3
+    - - 3
+      - 1
+    - - 4
+      - 3
+    - - 5
+      - 7
+    - - 6
+      - 4
+    - - 7
+      - 7
+    - - 8
+      - 6
+    - - 9
+      - 4
+    - - 10
+      - 8
+    - - 11
+      - 8
+    - - 12
+      - 8
+    - - 13
+      - 7
+    - - 14
+      - 2
+    - - 15
+      - 0
+    - - 16
+      - 4
+    - - 17
+      - 6
+    - - 18
+      - 5
+    - - 19
+      - 7
+    - - 20
+      - 4
+    - - 21
+      - 8
+    - - 22
+      - 6
+    - - 23
+      - 5
+    - - 24
+      - 7
+    - - 25
+      - 2
+    - - 26
+      - 2
+    - - 27
+      - 4
+    - - 28
+      - 1
+    - - 29
+      - 6
+    - - 30
+      - 5
+    - - 31
+      - 8
+    - - 32
+      - 5
+    - - 33
+      - 1
+    - - 34
+      - 7
+    - - 35
+      - 3
+    - - 36
+      - 2
+    - - 37
+      - 6
+    - - 38
+      - 5
+    - - 39
+      - 5
+    - - 40
+      - 2
+    - - 41
+      - 8
+    - - 42
+      - 1
+    - - 43
+      - 1
+    - - 44
+      - 3
+    - - 45
+      - 6
+    - - 46
+      - 2
+    - - 47
+      - 0
+    - - 48
+      - 3
+    - - 49
+      - 3
+    - - 50
+      - 1
+    excluded_flat_pairs:
+    - - white_square_platter
+      - bin_01_0197f4c2
+    held_out_pairs:
+    - - 0
+      - 0
+    - - 1
+      - 1
+    - - 2
+      - 2
+    - - 3
+      - 3
+    - - 4
+      - 4
+    - - 5
+      - 5
+    - - 6
+      - 6
+    - - 8
+      - 8
+    - - 9
+      - 0
+    - - 10
+      - 1
+    - - 11
+      - 2
+    - - 12
+      - 3
+    - - 13
+      - 4
+    - - 14
+      - 5
+    - - 15
+      - 6
+    - - 16
+      - 7
+    - - 17
+      - 8
+    - - 18
+      - 0
+    - - 19
+      - 1
+    - - 20
+      - 2
+    - - 21
+      - 3
+    - - 22
+      - 4
+    - - 24
+      - 6
+    - - 25
+      - 7
+    - - 26
+      - 8
+    - - 27
+      - 0
+    - - 29
+      - 2
+    - - 30
+      - 3
+    - - 31
+      - 4
+    - - 33
+      - 6
+    - - 35
+      - 8
+    - - 36
+      - 0
+    - - 38
+      - 2
+    - - 39
+      - 3
+    - - 41
+      - 5
+    - - 42
+      - 6
+    - - 43
+      - 7
+    - - 44
+      - 8
+    - - 45
+      - 0
+    - - 46
+      - 1
+    - - 47
+      - 2
+    - - 49
+      - 4
+    - - 50
+      - 5
+    - - 0
+      - 1
+    - - 1
+      - 2
+    - - 3
+      - 4
+    - - 4
+      - 5
+    - - 8
+      - 0
+    - - 10
+      - 2
+    - - 11
+      - 3
+    - - 12
+      - 4
+    - - 13
+      - 5
+    - - 14
+      - 6
+    - - 15
+      - 7
+    - - 16
+      - 8
+    - - 17
+      - 0
+    - - 18
+      - 1
+    - - 19
+      - 2
+    - - 20
+      - 3
+    - - 21
+      - 4
+    - - 22
+      - 5
+    - - 23
+      - 6
+    - - 25
+      - 8
+    - - 26
+      - 0
+    - - 29
+      - 3
+    - - 30
+      - 4
+    - - 31
+      - 5
+    - - 32
+      - 6
+    - - 33
+      - 7
+    - - 34
+      - 8
+    - - 35
+      - 0
+    - - 36
+      - 1
+    - - 37
+      - 2
+    - - 39
+      - 4
+    - - 40
+      - 5
+    - - 41
+      - 6
+    - - 42
+      - 7
+    - - 43
+      - 8
+    - - 44
+      - 0
+    - - 45
+      - 1
+    - - 47
+      - 3
+    - - 48
+      - 4
+    - - 49
+      - 5
+    - - 0
+      - 2
+    - - 4
+      - 6
+    - - 6
+      - 8
+    - - 7
+      - 0
+    - - 8
+      - 1
+    - - 9
+      - 2
+    - - 10
+      - 3
+    - - 11
+      - 4
+    - - 12
+      - 5
+    - - 13
+      - 6
+    - - 15
+      - 8
+    - - 16
+      - 0
+    - - 17
+      - 1
+    - - 18
+      - 2
+    - - 19
+      - 3
+    - - 21
+      - 5
+    - - 23
+      - 7
+    - - 24
+      - 8
+    - - 25
+      - 0
+    - - 26
+      - 1
+    - - 27
+      - 2
+    - - 28
+      - 3
+    - - 31
+      - 6
+    - - 32
+      - 7
+    - - 33
+      - 8
+    - - 34
+      - 0
+    - - 35
+      - 1
+    - - 37
+      - 3
+    - - 38
+      - 4
+    - - 40
+      - 6
+    - - 41
+      - 7
+    - - 42
+      - 8
+    - - 44
+      - 1
+    - - 45
+      - 2
+    - - 46
+      - 3
+    - - 47
+      - 4
+    - - 48
+      - 5
+    - - 49
+      - 6
+    - - 50
+      - 7
+    - - 0
+      - 3
+    - - 1
+      - 4
+    - - 2
+      - 5
+    - - 3
+      - 6
+    - - 5
+      - 8
+    - - 6
+      - 0
+    - - 7
+      - 1
+    - - 8
+      - 2
+    - - 9
+      - 3
+    - - 10
+      - 4
+    - - 11
+      - 5
+    - - 14
+      - 8
+    - - 16
+      - 1
+    - - 18
+      - 3
+    - - 19
+      - 4
+    - - 20
+      - 5
+    - - 21
+      - 6
+    - - 23
+      - 8
+    - - 24
+      - 0
+    - - 25
+      - 1
+    - - 27
+      - 3
+    - - 28
+      - 4
+    - - 29
+      - 5
+    - - 30
+      - 6
+    - - 31
+      - 7
+    - - 32
+      - 8
+    - - 33
+      - 0
+    - - 34
+      - 1
+    - - 35
+      - 2
+    - - 36
+      - 3
+    - - 37
+      - 4
+    - - 39
+      - 6
+    - - 40
+      - 7
+    - - 42
+      - 0
+    - - 44
+      - 2
+    - - 45
+      - 3
+    - - 46
+      - 4
+    - - 48
+      - 6
+    - - 49
+      - 7
+    - - 50
+      - 8
+    - - 1
+      - 5
+    - - 2
+      - 6
+    - - 3
+      - 7
+    - - 4
+      - 8
+    - - 5
+      - 0
+    - - 6
+      - 1
+    - - 7
+      - 2
+    - - 8
+      - 3
+    - - 10
+      - 5
+    - - 11
+      - 6
+    - - 12
+      - 7
+    - - 13
+      - 8
+    - - 14
+      - 0
+    - - 15
+      - 1
+    - - 16
+      - 2
+    - - 17
+      - 3
+    - - 19
+      - 5
+    - - 20
+      - 6
+    - - 22
+      - 8
+    - - 23
+      - 0
+    - - 28
+      - 5
+    - - 30
+      - 7
+    - - 32
+      - 0
+    - - 37
+      - 5
+    - - 38
+      - 6
+    - - 39
+      - 7
+    - - 40
+      - 8
+    - - 41
+      - 0
+    - - 43
+      - 2
+    - - 45
+      - 4
+    - - 46
+      - 5
+    - - 47
+      - 6
+    - - 48
+      - 7
+    - - 50
+      - 0
+    - - 1
+      - 6
+    - - 2
+      - 7
+    - - 3
+      - 8
+    - - 4
+      - 0
+    - - 5
+      - 1
+    - - 6
+      - 2
+    - - 7
+      - 3
+    - - 8
+      - 4
+    - - 9
+      - 5
+    - - 11
+      - 7
+    - - 14
+      - 1
+    - - 16
+      - 3
+    - - 17
+      - 4
+    - - 19
+      - 6
+    - - 20
+      - 7
+    - - 22
+      - 0
+    - - 23
+      - 1
+    - - 24
+      - 2
+    - - 25
+      - 3
+    - - 26
+      - 4
+    - - 27
+      - 5
+    - - 28
+      - 6
+    - - 29
+      - 7
+    - - 30
+      - 8
+    - - 32
+      - 1
+    - - 33
+      - 2
+    - - 34
+      - 3
+    - - 35
+      - 4
+    - - 36
+      - 5
+    - - 38
+      - 7
+    - - 39
+      - 8
+    - - 40
+      - 0
+    - - 41
+      - 1
+    - - 42
+      - 2
+    - - 43
+      - 3
+    - - 45
+      - 5
+    - - 47
+      - 7
+    - - 48
+      - 8
+    - - 49
+      - 0
+    - - 0
+      - 6
+    - - 1
+      - 7
+    - - 2
+      - 8
+    - - 3
+      - 0
+    - - 4
+      - 1
+    - - 5
+      - 2
+    - - 6
+      - 3
+    - - 7
+      - 4
+    - - 8
+      - 5
+    - - 9
+      - 6
+    - - 10
+      - 7
+    - - 12
+      - 0
+    - - 13
+      - 1
+    - - 15
+      - 3
+    - - 17
+      - 5
+    - - 18
+      - 6
+    - - 20
+      - 8
+    - - 21
+      - 0
+    - - 22
+      - 1
+    - - 23
+      - 2
+    - - 24
+      - 3
+    - - 25
+      - 4
+    - - 26
+      - 5
+    - - 27
+      - 6
+    - - 28
+      - 7
+    - - 29
+      - 8
+    - - 31
+      - 1
+    - - 34
+      - 4
+    - - 35
+      - 5
+    - - 36
+      - 6
+    - - 37
+      - 7
+    - - 38
+      - 8
+    - - 39
+      - 0
+    - - 40
+      - 1
+    - - 41
+      - 2
+    - - 42
+      - 3
+    - - 43
+      - 4
+    - - 44
+      - 5
+    - - 46
+      - 7
+    - - 47
+      - 8
+    - - 48
+      - 0
+    - - 49
+      - 1
+    - - 50
+      - 2
+    - - 0
+      - 7
+    - - 1
+      - 8
+    - - 2
+      - 0
+    - - 4
+      - 2
+    - - 5
+      - 3
+    - - 7
+      - 5
+    - - 9
+      - 7
+    - - 12
+      - 1
+    - - 13
+      - 2
+    - - 14
+      - 3
+    - - 15
+      - 4
+    - - 18
+      - 7
+    - - 19
+      - 8
+    - - 20
+      - 0
+    - - 21
+      - 1
+    - - 22
+      - 2
+    - - 24
+      - 4
+    - - 26
+      - 6
+    - - 27
+      - 7
+    - - 28
+      - 8
+    - - 29
+      - 0
+    - - 30
+      - 1
+    - - 31
+      - 2
+    - - 32
+      - 3
+    - - 33
+      - 4
+    - - 34
+      - 5
+    - - 36
+      - 7
+    - - 37
+      - 8
+    - - 38
+      - 0
+    - - 39
+      - 1
+    - - 42
+      - 4
+    - - 43
+      - 5
+    - - 44
+      - 6
+    - - 45
+      - 7
+    - - 46
+      - 8
+    - - 49
+      - 2
+    - - 50
+      - 3
+    - - 0
+      - 8
+    - - 2
+      - 1
+    - - 3
+      - 2
+    - - 5
+      - 4
+    - - 6
+      - 5
+    - - 7
+      - 6
+    - - 9
+      - 8
+    - - 10
+      - 0
+    - - 11
+      - 1
+    - - 12
+      - 2
+    - - 13
+      - 3
+    - - 14
+      - 4
+    - - 15
+      - 5
+    - - 16
+      - 6
+    - - 17
+      - 7
+    - - 18
+      - 8
+    - - 21
+      - 2
+    - - 22
+      - 3
+    - - 23
+      - 4
+    - - 24
+      - 5
+    - - 25
+      - 6
+    - - 26
+      - 7
+    - - 27
+      - 8
+    - - 28
+      - 0
+    - - 29
+      - 1
+    - - 30
+      - 2
+    - - 31
+      - 3
+    - - 32
+      - 4
+    - - 33
+      - 5
+    - - 34
+      - 6
+    - - 35
+      - 7
+    - - 36
+      - 8
+    - - 37
+      - 0
+    - - 38
+      - 1
+    - - 40
+      - 3
+    - - 41
+      - 4
+    - - 43
+      - 6
+    - - 44
+      - 7
+    - - 47
+      - 1
+    - - 48
+      - 2
+    - - 50
+      - 4
+    pairing:
+      strategy: balanced_coverage
+      bins_per_plate: 2
+  dish_ids:
+  - black_marble_pink_plate
+  - black_marble_teal_leaf_plate
+  - black_marble_yellow_plate
+  - blue_ornate_saucer
+  - blue_square_floral_plate
+  - blue_table_floral_plate
+  - cream_blue_round_plate
+  - cream_deep_dish
+  - fruit_graphic_plate
+  - gray_orange_woven_square
+  - gray_teal_scallop_plate
+  - gray_yellow_woven_plate
+  - jasper_blue_dotted_plate
+  - jasper_blue_lettered_plate
+  - jasper_fruit_plate
+  - jasper_white_floral_dish
+  - leaf_blue_floral_plate
+  - leaf_blue_split_plate
+  - leaf_brown_rim_dish
+  - leaf_fruit_plate
+  - marble_blue_plate
+  - marble_gold_saucer
+  - marble_white_deep_dish
+  - marble_white_rim_plate
+  - marble_yellow_sunflower_dish
+  - olive_pale_rim_plate
+  - olive_small_floral_dish
+  - olive_watermelon_plate
+  - orange_square_dish
+  - red_cream_plate
+  - red_lettered_plate
+  - sky_blue_plate
+  - speckle_orange_floral_dish
+  - speckled_black_radial_plate
+  - speckled_blue_split_plate
+  - speckled_cream_plate
+  - speckled_teal_plate
+  - speckled_yellow_plate
+  - stone_blue_plate
+  - stone_gray_plate
+  - stone_white_square_dish
+  - turquoise_dot_plate
+  - white_beige_woven_plate
+  - white_marble_yellow_saucer
+  - white_red_blue_landscape_plate
+  - white_small_flower_dish
+  - white_square_platter
+  - wood_brown_rim_dish
+  - wood_fruit_plate
+  - wood_lime_plate
+  - wood_pale_split_plate
+  bin_ids:
+  - bin_01_0197f4c2
+  - bin_02_0197f53a
+  - bin_02_0197f8c5
+  - bin_03_0197f5a7
+  - bin_03_01980fd8
+  - bin_04_0197f615
+  - bin_04_01981217
+  - bin_05_0197f75e
+  - bin_05_0199d4ee
+model:
+  actor:
+    cloud_hidden: 256
+    cloud_embedding: 128
+    proprio_embedding: 150
+    width: 256
+    blocks: 2
+    expansion: 4
+    weight_init: xavier_uniform
+    output_gain: 0.01
+    init_std: 0.5
+    min_std: 0.1
+    max_std: 1.0
+    mean_limit: 2.0
+  critic:
+    cloud_hidden: 256
+    cloud_embedding: 128
+    proprio_embedding: 150
+    width: 256
+    blocks: 2
+    expansion: 4
+    weight_init: xavier_uniform
+    output_gain: 1.0
+curriculum:
+  bank: ${R2S2R_BANKS}/delivery_single_dish/reset_bank_all_plates_bins_reach_coverage.pt
+  families:
+  - placement
+  - transport_horizontal
+  - transport_vertical
+  - near_grasp
+  - reach
+  - ordinary
+  history: 100
+  floor: 0.0001
+  success_offset: 0.05
+  uniform: false
+  uniform_mix: 0.2
+  entries_per_pair_arm: 4
+  procedural_families:
+  - ordinary
+  success_estimator: hierarchical
+  pair_refine_min_episodes: 32
+  generation_envs_per_pair: 2
+  focus_incomplete_pairs: true
+  bank_layout_max_arm_reach_xy: 0.42
+  bank_layout_max_attempts: 4096
+  max_generation_attempts: 500
+  grasp_offset_xy:
+  - -0.055
+  - 0.055
+  grasp_offset_scales:
+  - 1.0
+  - 0.85
+  - 0.65
+  - 1.15
+  grasp_offset_jitter: 0.018
+  grasp_height_fraction: 0.82
+  grasp_pad_z_offset: -0.008
+  grasp_pad_z_offsets:
+  - -0.008
+  - -0.002
+  lift_height: 0.24
+  placement_clearance: 0.13
+  placement_clearances:
+  - 0.13
+  - 0.2
+  transport_height_margin: 0.04
+  reach_height: 0.13
+  reach_position_tolerance: 0.04
+  held_validation_seconds: 0.4
+  held_validation_permutations: 2
+  validate_release: true
+  max_held_drift: 0.018
+  pre_lift_table_tolerance: 0.015
+  ik_joint_target_offset: 0.06
+  align_seconds: 2.0
+training:
+  total_updates: 100000
+  init_checkpoint: null
+  rollout_steps: 32
+  log_every_updates: 20
+  max_learning_rate: 0.0001
+  learning_rate_schedule:
+    kind: cosine
+    min_learning_rate: 1.0e-05
+    decay_updates: 25000
+    restart_on_curriculum_progress: true
+    restart_success_rate: 0.05
+    restart_min_episodes: 8
+    restart_min_successes: 2
+    restart_confirmations: 2
+logging:
+  console: compact
+  progress_bar: true
+algorithm:
+  optimizer: adam
+  num_learning_epochs: 5
+  num_mini_batches: 4
+  learning_rate: 0.0001
+  schedule: fixed
+  desired_kl: 0.01
+  gamma: 0.999
+  lam: 0.99
+  clip_param: 0.2
+  value_loss_coef: 1.0
+  entropy_coef: 0.0
+  max_grad_norm: 1.0
+  use_clipped_value_loss: true
+  normalize_advantage_per_mini_batch: false
+checkpoint:
+  root: ${CKPT}
+  every_updates: 10000
+wandb:
+  mode: online
+  project: mvp_dish_rl
+  entity: stanford-qianzhong
+  name: null
+  group: alphanist_single_dish
+  tags:
+  - alphanist
+  - ppo
+  - sgs
+  - pointcloud
+  - env4096
+evaluation:
+  output_root: ${OUTPUT}/mvp_dish/rl
+  algorithm_name: alphanist
+  every_updates: 5000
+  periodic:
+    distributions:
+    - balanced_bank
+    - ordinary
+    num_envs: 48
+    trajectories: 48
+    action_mode: stochastic
+    video_distributions:
+    - placement
+    - transport_horizontal
+    - transport_vertical
+    - near_grasp
+    - reach
+    - ordinary
+    video_trajectories: 1
+    video_num_envs: 2
+    vary_video_seed: true
+    upload_videos: false
+  at_end: true
+  num_envs: 4
+  trajectories: 16
+  seed: 100000
+  record_video: true
+  fps: 25
